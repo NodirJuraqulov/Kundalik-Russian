@@ -1,0 +1,219 @@
+@import 'tailwindcss';
+@import '@fontsource-variable/nunito/wght.css';
+@import '@fontsource-variable/bricolage-grotesque/wght.css';
+
+@custom-variant dark (&:where(.dark, .dark *));
+
+/* ---------- Dizayn tokenlari ----------
+ * 1-rang — to'q yashil: fon hamma joyda bir xil (#0C3A22), kartalar undan chuqurroq qarag'ay yashili (#0A301D) — ingichka och chegara bilan ajraladi.
+ * 2-rang — oq: matn va faol tanlovlar. 3-rang — mandarin: asosiy tugmalar, aksent va faol menyu.
+ */
+:root {
+  color-scheme: dark;
+  --bg: #0c3a22;
+  --bg-deep: #082c19;
+  --surface: #0a301d;
+  --surface-2: rgb(255 255 255 / 0.07);
+  --surface-3: rgb(255 255 255 / 0.16);
+  --ink: #ffffff;
+  --ink-2: rgb(255 255 255 / 0.88);
+  --ink-3: rgb(255 255 255 / 0.8);
+  --line: rgb(255 255 255 / 0.12);
+  --line-strong: rgb(255 255 255 / 0.26);
+
+  --brand: #f28c28;
+  --brand-hover: #f79a3e;
+  --brand-soft: rgb(242 140 40 / 0.18);
+  --brand-ink: #ffcf9e;
+  --on-brand: #2a1400;
+  --brand-edge: #b35a0c;
+  --frame: #0c3a22;
+  --frame-ink: #ffffff;
+  --frame-ink-2: rgb(255 255 255 / 0.8);
+
+  --cta: #f28c28;
+  --cta-hover: #f79a3e;
+  --cta-ink: #2a1400;
+  --cta-edge: #b35a0c;
+
+  --leaf: #46c97f;
+  --leaf-soft: #1f6b42;
+  --leaf-ink: #c2f5d6;
+  --sun: #f7a04b;
+  --sun-soft: #5c3812;
+  --sun-ink: #ffd3a8;
+  --sky: #86baf5;
+  --sky-soft: #1d4a6b;
+  --sky-ink: #cfe4fb;
+  --berry: #ff8a9e;
+  --berry-soft: #6b2635;
+  --berry-ink: #ffd0d8;
+  --plum: #c3a2f5;
+  --plum-soft: #46315f;
+  --plum-ink: #e6d7fc;
+
+  --shadow-sm: 0 1px 2px rgb(2 20 10 / 0.3);
+  --shadow-md: 0 1px 2px rgb(2 20 10 / 0.25), 0 10px 26px -10px rgb(2 20 10 / 0.55);
+  --shadow-lg: 0 2px 6px rgb(2 20 10 / 0.3), 0 26px 50px -16px rgb(2 20 10 / 0.7);
+  --ring: #ffb15c;
+}
+
+/* Tungi rejim — xuddi shu uslub, biroz xiraroq */
+.dark {
+  --bg: #082d1a;
+  --bg-deep: #062313;
+  --surface: #062213;
+  --frame: #082d1a;
+}
+
+@theme inline {
+  --font-sans: 'Nunito Variable', ui-rounded, system-ui, -apple-system, 'Segoe UI', sans-serif;
+  --font-display: 'Bricolage Grotesque Variable', 'Nunito Variable', system-ui, sans-serif;
+
+  --color-bg: var(--bg);
+  --color-frame: var(--frame);
+  --color-cta: var(--cta);
+  --color-cta-hover: var(--cta-hover);
+  --color-cta-ink: var(--cta-ink);
+  --color-frame-ink: var(--frame-ink);
+  --color-frame-ink-2: var(--frame-ink-2);
+  --color-bg-deep: var(--bg-deep);
+  --color-surface: var(--surface);
+  --color-surface-2: var(--surface-2);
+  --color-surface-3: var(--surface-3);
+  --color-ink: var(--ink);
+  --color-ink-2: var(--ink-2);
+  --color-ink-3: var(--ink-3);
+  --color-line: var(--line);
+  --color-line-strong: var(--line-strong);
+  --color-brand: var(--brand);
+  --color-brand-hover: var(--brand-hover);
+  --color-brand-soft: var(--brand-soft);
+  --color-brand-ink: var(--brand-ink);
+  --color-on-brand: var(--on-brand);
+  --color-leaf: var(--leaf);
+  --color-leaf-soft: var(--leaf-soft);
+  --color-leaf-ink: var(--leaf-ink);
+  --color-sun: var(--sun);
+  --color-sun-soft: var(--sun-soft);
+  --color-sun-ink: var(--sun-ink);
+  --color-sky: var(--sky);
+  --color-sky-soft: var(--sky-soft);
+  --color-sky-ink: var(--sky-ink);
+  --color-berry: var(--berry);
+  --color-berry-soft: var(--berry-soft);
+  --color-berry-ink: var(--berry-ink);
+  --color-plum: var(--plum);
+  --color-plum-soft: var(--plum-soft);
+  --color-plum-ink: var(--plum-ink);
+
+  --radius-sm: 10px;
+  --radius-md: 14px;
+  --radius-lg: 20px;
+  --radius-xl: 28px;
+
+  --shadow-sm: var(--shadow-sm);
+  --shadow-md: var(--shadow-md);
+  --shadow-lg: var(--shadow-lg);
+
+  --ease-out-soft: cubic-bezier(0.22, 1, 0.36, 1);
+  --ease-spring: cubic-bezier(0.34, 1.56, 0.64, 1);
+
+  --animate-pop: pop 360ms var(--ease-spring) both;
+  --animate-rise: rise 420ms var(--ease-out-soft) both;
+  --animate-fade: fade 240ms ease-out both;
+  --animate-shake: shake 420ms ease-in-out both;
+  --animate-sheet: sheet 320ms var(--ease-out-soft) both;
+  --animate-flame: flame 1.6s ease-in-out infinite;
+}
+
+@keyframes pop {
+  0% { transform: scale(0.86); opacity: 0; }
+  100% { transform: scale(1); opacity: 1; }
+}
+@keyframes rise {
+  0% { transform: translateY(10px); opacity: 0; }
+  100% { transform: translateY(0); opacity: 1; }
+}
+@keyframes fade {
+  0% { opacity: 0; }
+  100% { opacity: 1; }
+}
+@keyframes shake {
+  0%, 100% { transform: translateX(0); }
+  20% { transform: translateX(-7px); }
+  40% { transform: translateX(6px); }
+  60% { transform: translateX(-4px); }
+  80% { transform: translateX(3px); }
+}
+@keyframes sheet {
+  0% { transform: translateY(100%); }
+  100% { transform: translateY(0); }
+}
+@keyframes flame {
+  0%, 100% { transform: scale(1) rotate(-2deg); }
+  50% { transform: scale(1.08) rotate(2deg); }
+}
+
+/* ---------- Asos ---------- */
+@layer base {
+  html {
+    -webkit-text-size-adjust: 100%;
+    text-size-adjust: 100%;
+    background: var(--frame);
+  }
+  body {
+    @apply text-ink font-sans antialiased;
+    background: var(--frame);
+    font-size: 16px;
+    line-height: 1.5;
+    min-height: 100dvh;
+    overflow-x: hidden;
+    -webkit-tap-highlight-color: transparent;
+    font-feature-settings: 'kern', 'liga';
+  }
+  h1, h2, h3, h4 {
+    @apply font-display text-ink;
+    letter-spacing: -0.015em;
+    text-wrap: balance;
+  }
+  p { text-wrap: pretty; }
+  input, textarea, select, button { font: inherit; color: inherit; }
+  input, textarea, select { font-size: max(16px, 1em); }
+  :focus-visible {
+    outline: 3px solid var(--ring);
+    outline-offset: 2px;
+    border-radius: 6px;
+  }
+  ::selection { background: var(--brand-soft); color: var(--ink); }
+  [hidden] { display: none !important; }
+}
+
+@layer utilities {
+  .pt-safe { padding-top: env(safe-area-inset-top); }
+  .pb-safe { padding-bottom: env(safe-area-inset-bottom); }
+  .pl-safe { padding-left: env(safe-area-inset-left); }
+  .pr-safe { padding-right: env(safe-area-inset-right); }
+  .h-dvh-full { height: 100vh; height: 100dvh; }
+  .min-h-dvh-full { min-height: 100vh; min-height: 100dvh; }
+  .no-scrollbar::-webkit-scrollbar { display: none; }
+  .no-scrollbar { scrollbar-width: none; }
+  .tabular { font-variant-numeric: tabular-nums; }
+  .text-balance { text-wrap: balance; }
+  .bg-dots {
+    background-image: radial-gradient(color-mix(in srgb, var(--ink) 9%, transparent) 1px, transparent 1px);
+    background-size: 18px 18px;
+  }
+  .card-grain {
+    background-image: linear-gradient(160deg, color-mix(in srgb, var(--surface) 92%, var(--brand) 8%), var(--surface) 60%);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 1ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 1ms !important;
+    scroll-behavior: auto !important;
+  }
+}

@@ -1,0 +1,17 @@
+node_modules
+dist
+dev-dist
+.env
+.env.local
+.env.*.local
+test-results
+playwright-report
+audit/*.png
+!audit/.gitkeep
+.wrangler
+*.log
+.DS_Store
+node_modules/.tmp
+.vercel
+.env*
+.idea
