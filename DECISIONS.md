@@ -4,9 +4,20 @@ Spetsifikatsiyada ochiq qolgan joylar bo‘yicha qabul qilingan qarorlar va ular
 
 ## Loyiha va jarayon
 
-1. **Papka.** Ishchi katalog (`/Users/admin`) bo‘sh emas edi, shuning uchun loyiha alohida `kundalik-ingliz/` papkasida yaratildi va o‘z git repozitoriysiga ega.
-2. **Deploy.** Dastlab deploy qilinmagan edi (talab bo‘yicha). Keyin foydalanuvchi so‘rovi bilan Vercel’ga joylandi: https://kundalik-ingliz.vercel.app. Netlify akkaunti bloklangani uchun Vercel tanlandi. Vercel GitHub repoga (`NodirJuraqulov/Kundalik-English`) ulangan: `main`ga push avtomatik production deploy. Sozlamalar `vercel.json` da; Cloudflare uchun `npm run deploy` va `_redirects` ham saqlangan.
+1. **Asos.** Ilova “Kundalik Ingliz” arxitekturasidan boshlangan, lekin alohida repo, alohida Vercel va alohida Supabase loyihasi. Ingliz loyihasi o‘zgartirilmagan. Kontent to‘liq yangi yozilgan.
+2. **Deploy.** Vercel GitHub repoga (`NodirJuraqulov/Kundalik-Russian`) ulangan: `main`ga push avtomatik production deploy. Shuning uchun har push oldidan testlar ishga tushiriladi.
 3. **Versiyalar.** Vite 8, React 19, TypeScript 5.9 (strict + `noUncheckedIndexedAccess`), Tailwind 4 (CSS tokenlari + `@theme inline`), vite-plugin-pwa 2 (`injectManifest`), Zustand 5, idb 8, React Router 7, Vitest, Playwright.
+
+## Rus tiliga xos qarorlar
+
+- **Belgilar kontentning o‘zida.** Urg‘u — unlidan keyin U+0301 (`молоко́`), jins — `{был|была́}` (chapda erkak, o‘ngda ayol). Belgilar faqat “chetda” ochiladi: ekranda `<Ru>`, ovozda `plainRu`, javob tekshiruvida `genderVariants`. Shu sababli kontent bitta joyda, sozlama o‘zgarsa hamma joy birdan yangilanadi.
+- **Javob tekshiruvi** urg‘u, katta-kichik harf va tinish belgisiga qaramaydi, `ё = е`. Ikkala jins shakli to‘g‘ri. Og‘zaki shakllar (`щас`, `чё`, `ваще`…) to‘liq shaklga teng. Fe’lning aspekt jufti yozilsa — to‘g‘ri hisoblanadi, lekin izoh chiqadi.
+- **Urg‘u va grammatika manbasi.** Jins, kelishik, tuslanish, aspekt jufti va urg‘u OpenRussian lug‘ati (CC BY-SA 4.0) bilan to‘ldirilgan. Lug‘atda bir nechta variant bo‘lgan so‘zlar (`сто́ит / стои́т`, `ру́ки / руки́`) gap ma’nosiga qarab qo‘lda tanlangan.
+- **Bo‘sh joy mashqi** so‘zning gapdagi haqiqiy shaklini so‘raydi (`на ку́хне`), chalg‘ituvchi variantlar ham shu shaklga o‘xshash.
+- **Gap studiyasi** so‘zni o‘zi turlaydi: `{x:gen}`, `{x:acc}`, `{x:pf}`, moslashuv `{agr:ну́жен|нужна́|…}`, predlog `{vna}`. Har bir otda ma’no belgisi bor (`thing / own / person / place`), shunda “Дайте субботу” kabi bema’ni gap taklif qilinmaydi.
+- **Ekrandagi klaviatura** — ЙЦУКЕН, tugma balandligi 48px. Bir qatorda 12 ta harf bo‘lgani uchun telefonda eni 44px bo‘la olmaydi (360px ekranda ~30px). Buning o‘rniga tugmalar orasida “o‘lik” joy qoldirilmagan. Planshet va kompyuterda eni ham 44px dan katta. “Telefon klaviaturasi” tugmasi bilan o‘chiriladi.
+- **Id’lar** kirilldan lotinga o‘giriladi; `ь → j`, shunda `брат` (brat) va `брать` (bratj) to‘qnashmaydi.
+- **“Phrasal fe’llar” o‘rniga “Harakat fe’llari”** mavzusi: идти/ходить, ехать/ездить va old qo‘shimchali fe’llar.
 
 ## Arxitektura (qatlamlar)
 
@@ -44,15 +55,15 @@ Foydalanuvchi “professional arxitektura” so‘ragani uchun qatlamlar qat’i
   - “Bilaman” tugmasi so‘zni darhol 21 kunlik intervalga o‘tkazadi.
   - Muddat 4 soatlik ehtiyot oralig‘i bilan hisoblanadi, shuning uchun ertalabki karta kechqurun ham chiqadi.
 - **Sessiya.** Quruvchi sof funksiya: seed, rejim va kontekst asosida qadamlar ro‘yxatini tuzadi. Sessiya IndexedDB’ga saqlanadi (davom ettirish uchun). Xato javob bergan qadam bir marta, 3 qadamdan keyin qaytariladi.
-- **Mashq turlari** (11 + 3 yordamchi): flashcard, ko‘p tanlov, tinglab tanlash, yozish, juftlash, so‘z tartibi, bo‘sh joy, UZ→EN (chip), EN→UZ, mini dialog, ovoz chiqarib aytish, shuningdek andoza tanishtiruvi, “o‘z gapingiz” va sahna savoli.
+- **Mashq turlari** (11 + 3 yordamchi): flashcard, ko‘p tanlov, tinglab tanlash, yozish, juftlash, so‘z tartibi, bo‘sh joy, UZ→RU (chip), RU→UZ, mini dialog, ovoz chiqarib aytish, shuningdek andoza tanishtiruvi, “o‘z gapingiz” va sahna savoli.
 - **Ovoz chiqarib aytish** pog‘onali ishlaydi:
   1. SpeechRecognition bor bo‘lsa — o‘xshashlik foizi bilan baho.
   2. Yo‘q bo‘lsa — MediaRecorder bilan yozib, qayta eshitish.
   3. U ham bo‘lmasa — “Aytdim” tugmasi bilan o‘z-o‘zini baholash.
 
   Hech qachon xato bilan to‘xtab qolmaydi.
-- **TTS:** brauzerning `speechSynthesis`, en-US/en-GB ovozlari. Har bir audio tugmada 1x va sekin (0.7x) tezlik bor. Ovoz topilmasa, tushunarli xabar chiqadi.
-- **Apostroflar:** kontentda oddiy `'` yoziladi, build vaqtida o‘zbekcha `o‘ g‘` (U+2018) va tutuq belgisi `’` ga keltiriladi. Javob tekshiruvida barcha apostrof turlari bir xil hisoblanadi, qisqartmalar yoyiladi (`I'm` = `I am`).
+- **TTS:** brauzerning `speechSynthesis`, eng yaxshi ru-RU ovozi, matn urg‘u belgisiz yuboriladi. Har bir audio tugmada 1x va sekin (0.7x) tezlik bor. Ovoz topilmasa, tushunarli xabar chiqadi.
+- **Apostroflar:** kontentda oddiy `'` yoziladi, build vaqtida o‘zbekcha `o‘ g‘` (U+2018) va tutuq belgisi `’` ga keltiriladi. Javob tekshiruvida barcha apostrof turlari bir xil hisoblanadi.
 - **Gap studiyasi:** andoza shabloni + so‘z tanlash (fe’l / ot / sifat sloti) + erkin to‘ldirish. Saqlangan gap “Mening gaplarim” daftariga tushadi va SRS’ga qo‘shiladi.
 
 ## Rag‘bat (faqat ijobiy)
@@ -72,7 +83,7 @@ Foydalanuvchi “professional arxitektura” so‘ragani uchun qatlamlar qat’i
   | Boss | 40 |
 
   Bonus raundda XP ×2. Daraja: keyingi darajaga `100 + 60·(n−1)` XP; darajalarning o‘zbekcha hazilomuz nomlari bor.
-- **Qamrov foizi:** o‘rganilgan so‘zlar foydalilik tartibida Zipf og‘irligi (`1/(rank+8)`) bilan qo‘shiladi, maksimum 85% (1000 so‘z oilasi og‘zaki nutqning ~80–85% ini qamraydi). UI’da “taxminan” deb ko‘rsatiladi.
+- **Qamrov foizi:** o‘rganilgan so‘zlar foydalilik tartibida Zipf og‘irligi (`1/(rank+8)`) bilan qo‘shiladi, maksimum 75%. Rus tilida so‘z shakllari ko‘p, shuning uchun 1000 so‘z inglizchadagidan kamroq qoplaydi va chegara pastroq olingan. UI’da “taxminan” deb ko‘rsatiladi.
 - **Boss quiz:** mavzudan kamida 10 ta so‘z o‘rganilgach ochiladi, o‘tish chegarasi 80%.
 - **Ovoz effektlari** standart o‘chiq, **haptika** yoqiq, **eslatma** standart o‘chiq. Eslatma yoqilsa — kuniga ko‘pi bilan bir marta, 9:00–21:00 oralig‘ida, faqat mashq qilinmagan kunlari.
 - “Endi siz shularni ayta olasiz” ro‘yxati sessiya oxirida va “Men” sahifasida ko‘rsatiladi.
@@ -106,15 +117,7 @@ Foydalanuvchi “professional arxitektura” so‘ragani uchun qatlamlar qat’i
 ## Tekshiruv natijalari (oxirgi ishga tushirish)
 
 - `typecheck`, `lint` (0 ogohlantirish), `build`, `content:check` — o‘tdi.
-- Vitest: 9 fayl, 75 test — o‘tdi.
-- Playwright e2e: 7/7.
-- Responsiv audit: 6 o‘lcham × 9 sahifa + sessiya + tungi rejim, gorizontal siljish yo‘q, tugmalar o‘lchami tekshirilgan. Skrinshotlar `audit/` da ko‘zdan kechirildi va topilgan muammolar tuzatildi:
-  - 768px’da gorizontal siljish;
-  - kichik “Batafsil” havolasi;
-  - kichik switch;
-  - oq kartadagi oq sarlavhalar.
-- Lighthouse (mobil, sekinlashtirilgan tarmoq): Performance 90–93, Accessibility 100, Best Practices 100, SEO 100.
-- **Kontent tanqidiy ko‘rib chiqildi:**
-  - 23 ta idiomatik so‘z 4-darajaga o‘tkazildi.
-  - Lug‘atda yo‘q bo‘lgan 10 ta asosiy fe’l (*listen, study, write, watch, wait, walk, sit, stand, close, run*) kam ishlatiladigan so‘zlar (*iron, stretch, trailer, documentary, camping, overtime, retire, vacuum, landlord, heating*) o‘rniga dastlabki darslarga qo‘shildi.
-  - 3 ta sahnadagi g‘ayritabiiy ibora tuzatildi.
+- Vitest: 10 fayl, 88 test.
+- Playwright e2e: 8 ta asosiy oqim va 2 ta jonli sinxronlash testi.
+- Responsiv audit: 6 o‘lcham × 9 sahifa + sessiya + tungi rejim. Skrinshotlar ko‘zdan kechirilib tuzatildi: mavzu sahifasidagi filtr yorliqlari ustma-ust tushishi, dars nomlarining kesilishi, Studiyada so‘zning lug‘at shaklida ko‘rinishi, ikonadagi qiyshiq pufak.
+- Kontent ko‘rib chiqildi: urg‘u xatolari (`никому́`, `полчаса́`, `спало́сь`, `высыпа́юсь`), erkak shaklida qolib ketgan gaplar va studiyadagi bema’ni birikmalar tuzatildi.

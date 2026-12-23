@@ -97,9 +97,9 @@ export default function TodayPage() {
                       {info.emoji}
                     </span>
                     <span className="min-w-0 flex-1">
-                      <span className="flex items-baseline gap-2">
+                      <span className="flex flex-wrap items-baseline gap-x-2">
                         <span className="font-display text-xl font-extrabold">{info.title}</span>
-                        <span className="text-sm font-bold text-ink-3">{info.minutes}</span>
+                        <span className="whitespace-nowrap text-sm font-bold text-ink-3">{info.minutes}</span>
                       </span>
                       <span className="mt-0.5 block text-[0.9375rem] leading-snug text-ink-2">{text}</span>
                     </span>
@@ -144,14 +144,13 @@ export default function TodayPage() {
           <div className="grid gap-5 sm:grid-cols-2">
             {daily.word && (
               <Card className="p-5">
-                <SectionTitle>Kun so‘zi</SectionTitle>
+                <SectionTitle action={<AudioButton text={daily.word.ru} size="sm" />}>Kun so‘zi</SectionTitle>
                 <div className="flex items-center gap-3">
                   <span className="text-4xl" aria-hidden>{daily.word.emoji}</span>
                   <div className="min-w-0 flex-1">
-                    <p className="text-xl font-extrabold" lang="ru"><Ru>{daily.word.ru}</Ru></p>
+                    <p className="text-xl font-extrabold [overflow-wrap:anywhere]" lang="ru"><Ru>{daily.word.ru}</Ru></p>
                     <p className="text-ink-2">{daily.word.uz}</p>
                   </div>
-                  <AudioButton text={daily.word.ru} size="sm" />
                 </div>
                 <p className="mt-3 text-[0.9375rem] font-semibold" lang="ru"><Ru>{daily.word.exampleRu}</Ru></p>
                 <p className="text-sm text-ink-2">{daily.word.exampleUz}</p>

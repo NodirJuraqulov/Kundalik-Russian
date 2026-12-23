@@ -9,7 +9,7 @@ Loyiha: `kundalik-russian` (Frankfurt, bepul reja). O‘zgartirish kiritish:
 
 ```bash
 npx supabase login                         # bir marta
-npx supabase link --project-ref ghdtpfuboekbctwpncox
+npx supabase link --project-ref soxibeurdiygqugdynzq
 npx supabase migration new <nom>           # yangi migratsiya
 SUPABASE_DB_PASSWORD=... npx supabase db push --remote
 npx supabase config diff && npx supabase config push
