@@ -3,7 +3,7 @@ import { MultipleChoice, Listening } from './exercises/Choice'
 import { Flashcard } from './exercises/Flashcard'
 import { Match } from './exercises/Match'
 import { PatternIntro, Produce, SceneExercise } from './exercises/PatternSteps'
-import { Dialogue, EnToUz, Gap, UzToEn, WordOrder } from './exercises/Sentences'
+import { Dialogue, RuToUz, Gap, UzToRu, WordOrder } from './exercises/Sentences'
 import { Speak } from './exercises/Speak'
 import { TypeAnswer } from './exercises/TypeAnswer'
 import type { Submission } from './exercises/types'
@@ -25,10 +25,10 @@ export function StepView({ step, submit, locked }: { step: Step; submit: (s: Sub
       return <WordOrder step={step} {...p} />
     case 'gap':
       return <Gap step={step} {...p} />
-    case 'uz-en':
-      return <UzToEn step={step} {...p} />
-    case 'en-uz':
-      return <EnToUz step={step} {...p} />
+    case 'uz-ru':
+      return <UzToRu step={step} {...p} />
+    case 'ru-uz':
+      return <RuToUz step={step} {...p} />
     case 'dialogue':
       return <Dialogue step={step} {...p} />
     case 'speak':

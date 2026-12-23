@@ -14,6 +14,7 @@ import { EmptyState, Page, PageHeader } from '../../ui/Page'
 import { RouteFallback } from '../../app/Splash'
 import { GaplarNav } from './GaplarNav'
 import { PatternView } from './PatternView'
+import { Ru } from '../../ui/Ru'
 
 const LEVEL_TITLES = ['', 'Birinchi qadamlar', 'Kundalik gaplar', 'Erkin suhbat', 'Ona tilidagidek']
 
@@ -38,7 +39,7 @@ function PatternsList({ patterns, selected, wide }: { patterns: Pattern[]; selec
   const filtered = useMemo(() => {
     const n = normalize(q)
     if (!n) return patterns
-    return patterns.filter((p) => normalize(`${p.title} ${p.formula} ${p.examples.map((e) => e.en).join(' ')}`).includes(n))
+    return patterns.filter((p) => normalize(`${p.title} ${p.formula} ${p.examples.map((e) => e.ru).join(' ')}`).includes(n))
   }, [patterns, q])
   const levels = [1, 2, 3, 4].map((lv) => ({ lv, items: filtered.filter((p) => p.level === lv) })).filter((g) => g.items.length)
   const practiced = patterns.filter((p) => d.cards[`p:${p.id}`]).length
@@ -81,7 +82,7 @@ function PatternsList({ patterns, selected, wide }: { patterns: Pattern[]; selec
                         </span>
                         <span className="min-w-0 flex-1">
                           <span className="block truncate font-extrabold">{p.title}</span>
-                          <span className="block truncate text-sm text-ink-2" lang="en">{p.formula}</span>
+                          <span className="block truncate text-sm text-ink-2" lang="ru"><Ru>{p.formula}</Ru></span>
                         </span>
                         <ChevronRight className="size-5 shrink-0 text-ink-3" aria-hidden />
                       </button>

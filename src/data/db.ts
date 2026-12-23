@@ -1,22 +1,22 @@
 import { openDB, type DBSchema, type IDBPDatabase } from 'idb'
 import type { Item } from '../core/items'
 
-interface KiSchema extends DBSchema {
+interface KrSchema extends DBSchema {
   items: { key: string; value: Item }
   local: { key: string; value: unknown }
   audio: { key: string; value: Blob }
 }
 
-export const DB_NAME = 'kundalik-ingliz'
+export const DB_NAME = 'kundalik-rus'
 const DB_VERSION = 1
 
-let dbPromise: Promise<IDBPDatabase<KiSchema>> | null = null
+let dbPromise: Promise<IDBPDatabase<KrSchema>> | null = null
 /** Ochilgan baza — yozish tranzaksiyasini kutmasdan, shu zahoti boshlash uchun. */
-let openDb: IDBPDatabase<KiSchema> | null = null
+let openDb: IDBPDatabase<KrSchema> | null = null
 
-export function getDb(): Promise<IDBPDatabase<KiSchema>> {
+export function getDb(): Promise<IDBPDatabase<KrSchema>> {
   if (!dbPromise) {
-    dbPromise = openDB<KiSchema>(DB_NAME, DB_VERSION, {
+    dbPromise = openDB<KrSchema>(DB_NAME, DB_VERSION, {
       upgrade(db) {
         if (!db.objectStoreNames.contains('items')) db.createObjectStore('items', { keyPath: 'key' })
         if (!db.objectStoreNames.contains('local')) db.createObjectStore('local')

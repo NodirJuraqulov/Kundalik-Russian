@@ -1,0 +1,757 @@
+[
+ {
+  "id": "boljshoy",
+  "ru": "большо́й",
+  "uz": "katta",
+  "partOfSpeech": "adjective",
+  "topic": "describing",
+  "level": 1,
+  "emoji": "🐘",
+  "exampleRu": "У них большо́й дом.",
+  "exampleUz": "Ularning uyi katta.",
+  "adj": [
+   "больша́я",
+   "большо́е",
+   "больши́е"
+  ]
+ },
+ {
+  "id": "malenjkiy",
+  "ru": "ма́ленький",
+  "uz": "kichkina",
+  "partOfSpeech": "adjective",
+  "topic": "describing",
+  "level": 1,
+  "emoji": "🐜",
+  "exampleRu": "Э́то моя́ ма́ленькая сестра́.",
+  "exampleUz": "Bu mening kichkina singlim.",
+  "adj": [
+   "ма́ленькая",
+   "ма́ленькое",
+   "ма́ленькие"
+  ]
+ },
+ {
+  "id": "khoroshiy",
+  "ru": "хоро́ший",
+  "uz": "yaxshi",
+  "partOfSpeech": "adjective",
+  "topic": "describing",
+  "level": 1,
+  "emoji": "👍",
+  "exampleRu": "У нас сего́дня хоро́шие но́вости.",
+  "exampleUz": "Bugun yaxshi yangiliklarimiz bor.",
+  "adj": [
+   "хоро́шая",
+   "хоро́шее",
+   "хоро́шие"
+  ]
+ },
+ {
+  "id": "plokhoy",
+  "ru": "плохо́й",
+  "uz": "yomon",
+  "partOfSpeech": "adjective",
+  "topic": "describing",
+  "level": 1,
+  "emoji": "👎",
+  "exampleRu": "Э́то плоха́я привы́чка.",
+  "exampleUz": "Bu yomon odat.",
+  "adj": [
+   "плоха́я",
+   "плохо́е",
+   "плохи́е"
+  ]
+ },
+ {
+  "id": "novyy",
+  "ru": "но́вый",
+  "uz": "yangi",
+  "partOfSpeech": "adjective",
+  "topic": "describing",
+  "level": 1,
+  "emoji": "✨",
+  "exampleRu": "Мне ну́жен но́вый телефо́н.",
+  "exampleUz": "Menga yangi telefon kerak.",
+  "adj": [
+   "но́вая",
+   "но́вое",
+   "но́вые"
+  ]
+ },
+ {
+  "id": "staryy",
+  "ru": "ста́рый",
+  "uz": "eski, qari",
+  "partOfSpeech": "adjective",
+  "topic": "describing",
+  "level": 1,
+  "emoji": "📻",
+  "exampleRu": "Э́то о́чень ста́рое зда́ние.",
+  "exampleUz": "Bu juda eski bino.",
+  "adj": [
+   "ста́рая",
+   "ста́рое",
+   "ста́рые"
+  ]
+ },
+ {
+  "id": "krasivyy",
+  "ru": "краси́вый",
+  "uz": "chiroyli",
+  "partOfSpeech": "adjective",
+  "topic": "describing",
+  "level": 1,
+  "emoji": "🌹",
+  "exampleRu": "Кака́я краси́вая улы́бка!",
+  "exampleUz": "Qanday chiroyli tabassum!",
+  "adj": [
+   "краси́вая",
+   "краси́вое",
+   "краси́вые"
+  ]
+ },
+ {
+  "id": "dorogoy",
+  "ru": "дорого́й",
+  "uz": "qimmat; aziz",
+  "partOfSpeech": "adjective",
+  "topic": "describing",
+  "level": 1,
+  "emoji": "💎",
+  "exampleRu": "Э́то сли́шком дорого́й пода́рок.",
+  "exampleUz": "Bu juda qimmat sovg'a.",
+  "adj": [
+   "дорога́я",
+   "дорого́е",
+   "дороги́е"
+  ]
+ },
+ {
+  "id": "deshyovyy",
+  "ru": "дешёвый",
+  "uz": "arzon",
+  "partOfSpeech": "adjective",
+  "topic": "describing",
+  "level": 1,
+  "emoji": "🪙",
+  "exampleRu": "Тут са́мые дешёвые фру́кты.",
+  "exampleUz": "Bu yerda eng arzon mevalar.",
+  "adj": [
+   "дешёвая",
+   "дешёвое",
+   "дешёвые"
+  ]
+ },
+ {
+  "id": "bystro",
+  "ru": "бы́стро",
+  "uz": "tez",
+  "partOfSpeech": "adverb",
+  "topic": "describing",
+  "level": 1,
+  "emoji": "⚡",
+  "exampleRu": "Вы о́чень бы́стро говори́те.",
+  "exampleUz": "Siz juda tez gapiryapsiz."
+ },
+ {
+  "id": "medlenno",
+  "ru": "ме́дленно",
+  "uz": "sekin",
+  "partOfSpeech": "adverb",
+  "topic": "describing",
+  "level": 1,
+  "emoji": "🐢",
+  "exampleRu": "Интерне́т рабо́тает о́чень ме́дленно.",
+  "exampleUz": "Internet juda sekin ishlayapti."
+ },
+ {
+  "id": "mnogo",
+  "ru": "мно́го",
+  "uz": "ko'p",
+  "partOfSpeech": "adverb",
+  "topic": "describing",
+  "level": 1,
+  "emoji": "📚",
+  "exampleRu": "У меня́ сего́дня мно́го рабо́ты.",
+  "exampleUz": "Bugun ishim ko'p.",
+  "note": "много + Genitiv: много людей, много воды."
+ },
+ {
+  "id": "malo",
+  "ru": "ма́ло",
+  "uz": "kam, oz",
+  "partOfSpeech": "adverb",
+  "topic": "describing",
+  "level": 1,
+  "emoji": "🤏",
+  "exampleRu": "У нас ма́ло вре́мени.",
+  "exampleUz": "Vaqtimiz kam."
+ },
+ {
+  "id": "belyy",
+  "ru": "бе́лый",
+  "uz": "oq",
+  "partOfSpeech": "adjective",
+  "topic": "describing",
+  "level": 1,
+  "emoji": "⚪",
+  "exampleRu": "Покажи́те мне бе́лую руба́шку.",
+  "exampleUz": "Menga oq ko'ylakni ko'rsating.",
+  "adj": [
+   "бе́лая",
+   "бе́лое",
+   "бе́лые"
+  ]
+ },
+ {
+  "id": "chyornyy",
+  "ru": "чёрный",
+  "uz": "qora",
+  "partOfSpeech": "adjective",
+  "topic": "describing",
+  "level": 1,
+  "emoji": "⚫",
+  "exampleRu": "Чёрный цвет тебе́ идёт.",
+  "exampleUz": "Qora rang senga yarashadi.",
+  "adj": [
+   "чёрная",
+   "чёрное",
+   "чёрные"
+  ]
+ },
+ {
+  "id": "krasnyy",
+  "ru": "кра́сный",
+  "uz": "qizil",
+  "partOfSpeech": "adjective",
+  "topic": "describing",
+  "level": 1,
+  "emoji": "🔴",
+  "exampleRu": "Сто́йте, кра́сный свет!",
+  "exampleUz": "To'xtang, qizil chiroq!",
+  "adj": [
+   "кра́сная",
+   "кра́сное",
+   "кра́сные"
+  ]
+ },
+ {
+  "id": "siniy",
+  "ru": "си́ний",
+  "uz": "ko'k",
+  "partOfSpeech": "adjective",
+  "topic": "describing",
+  "level": 1,
+  "emoji": "🔵",
+  "exampleRu": "У неё си́няя маши́на.",
+  "exampleUz": "Uning mashinasi ko'k.",
+  "adj": [
+   "си́няя",
+   "си́нее",
+   "си́ние"
+  ]
+ },
+ {
+  "id": "zelyonyy",
+  "ru": "зелёный",
+  "uz": "yashil",
+  "partOfSpeech": "adjective",
+  "topic": "describing",
+  "level": 1,
+  "emoji": "🟢",
+  "exampleRu": "Я пью то́лько зелёный чай.",
+  "exampleUz": "Faqat ko'k choy ichaman.",
+  "adj": [
+   "зелёная",
+   "зелёное",
+   "зелёные"
+  ]
+ },
+ {
+  "id": "zhyoltyy",
+  "ru": "жёлтый",
+  "uz": "sariq",
+  "partOfSpeech": "adjective",
+  "topic": "describing",
+  "level": 2,
+  "emoji": "🟡",
+  "exampleRu": "Такси́ здесь жёлтого цве́та.",
+  "exampleUz": "Bu yerda taksilar sariq rangda.",
+  "adj": [
+   "жёлтая",
+   "жёлтое",
+   "жёлтые"
+  ]
+ },
+ {
+  "id": "dlinnyy",
+  "ru": "дли́нный",
+  "uz": "uzun",
+  "partOfSpeech": "adjective",
+  "topic": "describing",
+  "level": 2,
+  "emoji": "📏",
+  "exampleRu": "У неё дли́нные во́лосы.",
+  "exampleUz": "Sochlari uzun.",
+  "adj": [
+   "дли́нная",
+   "дли́нное",
+   "дли́нные"
+  ]
+ },
+ {
+  "id": "korotkiy",
+  "ru": "коро́ткий",
+  "uz": "qisqa",
+  "partOfSpeech": "adjective",
+  "topic": "describing",
+  "level": 2,
+  "emoji": "✂️",
+  "exampleRu": "Э́то о́чень коро́ткое пла́тье.",
+  "exampleUz": "Bu juda kalta ko'ylak.",
+  "adj": [
+   "коро́ткая",
+   "коро́ткое",
+   "коро́ткие"
+  ]
+ },
+ {
+  "id": "vysokiy",
+  "ru": "высо́кий",
+  "uz": "baland, novcha",
+  "partOfSpeech": "adjective",
+  "topic": "describing",
+  "level": 1,
+  "emoji": "🗼",
+  "exampleRu": "Твой брат тако́й высо́кий!",
+  "exampleUz": "Akang shunaqa novchaki!",
+  "adj": [
+   "высо́кая",
+   "высо́кое",
+   "высо́кие"
+  ]
+ },
+ {
+  "id": "nizkiy",
+  "ru": "ни́зкий",
+  "uz": "past",
+  "partOfSpeech": "adjective",
+  "topic": "describing",
+  "level": 2,
+  "emoji": "⬇️",
+  "exampleRu": "Тут ни́зкий потоло́к, осторо́жно.",
+  "exampleUz": "Bu yerda shift past, ehtiyot bo'l.",
+  "adj": [
+   "ни́зкая",
+   "ни́зкое",
+   "ни́зкие"
+  ]
+ },
+ {
+  "id": "tyazhyolyy",
+  "ru": "тяжёлый",
+  "uz": "og'ir",
+  "partOfSpeech": "adjective",
+  "topic": "describing",
+  "level": 1,
+  "emoji": "🏋️",
+  "exampleRu": "Су́мка тяжёлая, дава́й помогу́.",
+  "exampleUz": "Sumka og'ir, kel yordamlashaman.",
+  "adj": [
+   "тяжёлая",
+   "тяжёлое",
+   "тяжёлые"
+  ]
+ },
+ {
+  "id": "lyogkiy",
+  "ru": "лёгкий",
+  "uz": "yengil, oson",
+  "partOfSpeech": "adjective",
+  "topic": "describing",
+  "level": 1,
+  "emoji": "🪶",
+  "exampleRu": "Э́то был лёгкий экза́мен.",
+  "exampleUz": "Bu oson imtihon edi.",
+  "adj": [
+   "лёгкая",
+   "лёгкое",
+   "лёгкие"
+  ]
+ },
+ {
+  "id": "trudno",
+  "ru": "тру́дно",
+  "uz": "qiyin",
+  "partOfSpeech": "adverb",
+  "topic": "describing",
+  "level": 1,
+  "emoji": "😓",
+  "exampleRu": "Мне тру́дно бы́стро говори́ть.",
+  "exampleUz": "Menga tez gapirish qiyin."
+ },
+ {
+  "id": "prosto",
+  "ru": "про́сто",
+  "uz": "oddiy, shunchaki",
+  "partOfSpeech": "adverb",
+  "topic": "describing",
+  "level": 1,
+  "emoji": "🙂",
+  "exampleRu": "Э́то о́чень про́сто.",
+  "exampleUz": "Bu juda oddiy."
+ },
+ {
+  "id": "vazhnyy",
+  "ru": "ва́жный",
+  "uz": "muhim",
+  "partOfSpeech": "adjective",
+  "topic": "describing",
+  "level": 1,
+  "emoji": "❗",
+  "exampleRu": "Э́то о́чень ва́жный разгово́р.",
+  "exampleUz": "Bu juda muhim suhbat.",
+  "adj": [
+   "ва́жная",
+   "ва́жное",
+   "ва́жные"
+  ]
+ },
+ {
+  "id": "interesnyy",
+  "ru": "интере́сный",
+  "uz": "qiziqarli",
+  "partOfSpeech": "adjective",
+  "topic": "describing",
+  "level": 1,
+  "emoji": "🤓",
+  "exampleRu": "Он рассказа́л интере́сную исто́рию.",
+  "exampleUz": "U qiziqarli voqea aytib berdi.",
+  "adj": [
+   "интере́сная",
+   "интере́сное",
+   "интере́сные"
+  ]
+ },
+ {
+  "id": "umnyy",
+  "ru": "у́мный",
+  "uz": "aqlli",
+  "partOfSpeech": "adjective",
+  "topic": "describing",
+  "level": 1,
+  "emoji": "🧠",
+  "exampleRu": "У вас о́чень у́мная дочь.",
+  "exampleUz": "Qizingiz juda aqlli.",
+  "adj": [
+   "у́мная",
+   "у́мное",
+   "у́мные"
+  ]
+ },
+ {
+  "id": "dobryy",
+  "ru": "до́брый",
+  "uz": "mehribon",
+  "partOfSpeech": "adjective",
+  "topic": "describing",
+  "level": 1,
+  "emoji": "💗",
+  "exampleRu": "На́ша учи́тельница о́чень до́брая.",
+  "exampleUz": "O'qituvchimiz juda mehribon.",
+  "adj": [
+   "до́брая",
+   "до́брое",
+   "до́брые"
+  ]
+ },
+ {
+  "id": "siljnyy",
+  "ru": "си́льный",
+  "uz": "kuchli",
+  "partOfSpeech": "adjective",
+  "topic": "describing",
+  "level": 1,
+  "emoji": "💪",
+  "exampleRu": "Он си́льный и сме́лый.",
+  "exampleUz": "U kuchli va jasur.",
+  "adj": [
+   "си́льная",
+   "си́льное",
+   "си́льные"
+  ]
+ },
+ {
+  "id": "slabyy",
+  "ru": "сла́бый",
+  "uz": "kuchsiz, zaif",
+  "partOfSpeech": "adjective",
+  "topic": "describing",
+  "level": 2,
+  "emoji": "🍃",
+  "exampleRu": "Тут сла́бый интерне́т.",
+  "exampleUz": "Bu yerda internet kuchsiz.",
+  "adj": [
+   "сла́бая",
+   "сла́бое",
+   "сла́бые"
+  ]
+ },
+ {
+  "id": "chistyy",
+  "ru": "чи́стый",
+  "uz": "toza",
+  "partOfSpeech": "adjective",
+  "topic": "describing",
+  "level": 1,
+  "emoji": "🧼",
+  "exampleRu": "Возьми́ чи́стую таре́лку.",
+  "exampleUz": "Toza tarelka ol.",
+  "adj": [
+   "чи́стая",
+   "чи́стое",
+   "чи́стые"
+  ]
+ },
+ {
+  "id": "gryaznyy",
+  "ru": "гря́зный",
+  "uz": "iflos, kir",
+  "partOfSpeech": "adjective",
+  "topic": "describing",
+  "level": 2,
+  "emoji": "🟤",
+  "exampleRu": "Сними́ гря́зную о́бувь.",
+  "exampleUz": "Iflos oyoq kiyimingni yech.",
+  "adj": [
+   "гря́зная",
+   "гря́зное",
+   "гря́зные"
+  ]
+ },
+ {
+  "id": "drugoy",
+  "ru": "друго́й",
+  "uz": "boshqa",
+  "partOfSpeech": "adjective",
+  "topic": "describing",
+  "level": 1,
+  "emoji": "🔀",
+  "exampleRu": "Покажи́те, пожа́луйста, друго́й цвет.",
+  "exampleUz": "Boshqa rangini ko'rsating, iltimos.",
+  "adj": [
+   "друга́я",
+   "друго́е",
+   "други́е"
+  ]
+ },
+ {
+  "id": "takoy-zhe",
+  "ru": "тако́й же",
+  "uz": "xuddi shunday",
+  "partOfSpeech": "phrase",
+  "topic": "describing",
+  "level": 2,
+  "emoji": "🟰",
+  "exampleRu": "Я хочу́ тако́й же телефо́н.",
+  "exampleUz": "Men ham xuddi shunday telefon xohlayman."
+ },
+ {
+  "id": "posledniy",
+  "ru": "после́дний",
+  "uz": "oxirgi",
+  "partOfSpeech": "adjective",
+  "topic": "describing",
+  "level": 1,
+  "emoji": "🔚",
+  "exampleRu": "Э́то после́дний авто́бус.",
+  "exampleUz": "Bu oxirgi avtobus.",
+  "adj": [
+   "после́дняя",
+   "после́днее",
+   "после́дние"
+  ]
+ },
+ {
+  "id": "sleduyuschiy",
+  "ru": "сле́дующий",
+  "uz": "keyingi",
+  "partOfSpeech": "adjective",
+  "topic": "describing",
+  "level": 1,
+  "emoji": "⏭️",
+  "exampleRu": "Сле́дующая остано́вка — ры́нок.",
+  "exampleUz": "Keyingi bekat — bozor.",
+  "adj": [
+   "сле́дующая",
+   "сле́дующее",
+   "сле́дующие"
+  ]
+ },
+ {
+  "id": "pervyy",
+  "ru": "пе́рвый",
+  "uz": "birinchi",
+  "partOfSpeech": "adjective",
+  "topic": "describing",
+  "level": 1,
+  "emoji": "🥇",
+  "exampleRu": "Я здесь пе́рвый раз.",
+  "exampleUz": "Bu yerda birinchi martaman.",
+  "adj": [
+   "пе́рвая",
+   "пе́рвое",
+   "пе́рвые"
+  ]
+ },
+ {
+  "id": "tsvet",
+  "ru": "цвет",
+  "uz": "rang",
+  "partOfSpeech": "noun",
+  "topic": "describing",
+  "level": 1,
+  "emoji": "🎨",
+  "exampleRu": "Како́й цвет тебе́ нра́вится?",
+  "exampleUz": "Senga qaysi rang yoqadi?",
+  "gender": "m",
+  "cases": [
+   "цве́та",
+   "цве́ту",
+   "цвет",
+   "цве́том",
+   "цве́те"
+  ],
+  "plural": "цвета́"
+ },
+ {
+  "id": "gromko",
+  "ru": "гро́мко",
+  "uz": "baland ovozda",
+  "partOfSpeech": "adverb",
+  "topic": "describing",
+  "level": 2,
+  "emoji": "📢",
+  "exampleRu": "Не говори́ так гро́мко.",
+  "exampleUz": "Bunchalik baland gapirma."
+ },
+ {
+  "id": "pochti",
+  "ru": "почти́",
+  "uz": "deyarli",
+  "partOfSpeech": "adverb",
+  "topic": "describing",
+  "level": 2,
+  "emoji": "🎯",
+  "exampleRu": "Я почти́ {гото́в|гото́ва}.",
+  "exampleUz": "Men deyarli tayyorman."
+ },
+ {
+  "id": "slishkom",
+  "ru": "сли́шком",
+  "uz": "haddan tashqari",
+  "partOfSpeech": "adverb",
+  "topic": "describing",
+  "level": 2,
+  "emoji": "🌡️",
+  "exampleRu": "Здесь сли́шком шу́мно.",
+  "exampleUz": "Bu yer haddan tashqari shovqinli."
+ },
+ {
+  "id": "myagkiy",
+  "ru": "мя́гкий",
+  "uz": "yumshoq",
+  "partOfSpeech": "adjective",
+  "topic": "describing",
+  "level": 2,
+  "emoji": "🧸",
+  "exampleRu": "Хлеб ещё тёплый и мя́гкий.",
+  "exampleUz": "Non hali iliq va yumshoq.",
+  "adj": [
+   "мя́гкая",
+   "мя́гкое",
+   "мя́гкие"
+  ]
+ },
+ {
+  "id": "uzkiy",
+  "ru": "у́зкий",
+  "uz": "tor",
+  "partOfSpeech": "adjective",
+  "topic": "describing",
+  "level": 3,
+  "emoji": "↔️",
+  "exampleRu": "В ста́ром го́роде у́зкие у́лицы.",
+  "exampleUz": "Eski shaharda ko'chalar tor.",
+  "adj": [
+   "у́зкая",
+   "у́зкое",
+   "у́зкие"
+  ]
+ },
+ {
+  "id": "udobnyy",
+  "ru": "удо́бный",
+  "uz": "qulay",
+  "partOfSpeech": "adjective",
+  "topic": "describing",
+  "level": 2,
+  "emoji": "👟",
+  "exampleRu": "Мне нужна́ удо́бная о́бувь.",
+  "exampleUz": "Menga qulay oyoq kiyim kerak.",
+  "adj": [
+   "удо́бная",
+   "удо́бное",
+   "удо́бные"
+  ]
+ },
+ {
+  "id": "obychnyy",
+  "ru": "обы́чный",
+  "uz": "oddiy, odatiy",
+  "partOfSpeech": "adjective",
+  "topic": "describing",
+  "level": 2,
+  "emoji": "⚪",
+  "exampleRu": "Э́то был обы́чный рабо́чий день.",
+  "exampleUz": "Bu oddiy ish kuni edi.",
+  "adj": [
+   "обы́чная",
+   "обы́чное",
+   "обы́чные"
+  ]
+ },
+ {
+  "id": "poleznyy",
+  "ru": "поле́зный",
+  "uz": "foydali",
+  "partOfSpeech": "adjective",
+  "topic": "describing",
+  "level": 2,
+  "emoji": "🥦",
+  "exampleRu": "Спаси́бо за поле́зный сове́т.",
+  "exampleUz": "Foydali maslahat uchun rahmat.",
+  "adj": [
+   "поле́зная",
+   "поле́зное",
+   "поле́зные"
+  ]
+ },
+ {
+  "id": "vezhlivyy",
+  "ru": "ве́жливый",
+  "uz": "xushmuomala, odobli",
+  "partOfSpeech": "adjective",
+  "topic": "describing",
+  "level": 3,
+  "emoji": "🎩",
+  "exampleRu": "Он всегда́ ве́жливый с клие́нтами.",
+  "exampleUz": "U mijozlar bilan doim xushmuomala.",
+  "adj": [
+   "ве́жливая",
+   "ве́жливое",
+   "ве́жливые"
+  ]
+ }
+]

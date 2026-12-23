@@ -1,9 +1,11 @@
 import { Snail, Volume2 } from 'lucide-react'
+import { useRu } from '../hooks/useRu'
 import { useSpeak, useVoiceStatus } from '../hooks/useSpeak'
+import { stripStress } from '../core/text'
 import { toast } from '../stores/ui'
 import { cn } from './cn'
 
-export const NO_VOICE_MESSAGE = 'Bu qurilmada inglizcha ovoz topilmadi. iPhone: Sozlamalar → Maxsus imkoniyatlar → Jonli nutq → Ovozlar; Mac: Tizim sozlamalari → Maxsus imkoniyatlar → Nutq orqali ingliz ovozini yuklab oling.'
+export const NO_VOICE_MESSAGE = 'Bu qurilmada ruscha ovoz topilmadi. iPhone: Sozlamalar → Maxsus imkoniyatlar → Jonli nutq → Ovozlar; Mac: Tizim sozlamalari → Maxsus imkoniyatlar → Nutq → Tizim ovozi; Android: Sozlamalar → Matnni ovozga aylantirish orqali rus ovozini yuklab oling.'
 
 export function AudioButton({
   text,
@@ -22,6 +24,7 @@ export function AudioButton({
 }) {
   const { say, speakingText } = useSpeak()
   const status = useVoiceStatus()
+  const spoken = stripStress(useRu()(text))
   const play = (slow: boolean) => {
     if (status === 'unsupported' || status === 'no-voice') {
       toast(NO_VOICE_MESSAGE, 'error')
@@ -39,7 +42,7 @@ export function AudioButton({
           e.stopPropagation()
           play(false)
         }}
-        aria-label={label ?? `Tinglash: ${text}`}
+        aria-label={label ?? `Tinglash: ${spoken}`}
         title="Tinglash (R)"
         className={cn('grid place-items-center rounded-full bg-sky-soft text-sky-ink transition-transform hover:brightness-95 active:scale-95 dark:hover:brightness-110', dims, active && 'ring-4 ring-sky/25')}
       >
@@ -52,7 +55,7 @@ export function AudioButton({
             e.stopPropagation()
             play(true)
           }}
-          aria-label={`Sekin tinglash: ${text}`}
+          aria-label={`Sekin tinglash: ${spoken}`}
           title="Sekin (S)"
           className={cn('grid place-items-center rounded-full bg-surface-2 text-ink-2 transition-transform hover:bg-surface-3 active:scale-95', size === 'lg' ? 'size-12 [&>svg]:size-6' : 'size-11 [&>svg]:size-5')}
         >

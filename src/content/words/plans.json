@@ -1,0 +1,839 @@
+[
+ {
+  "id": "plan",
+  "ru": "план",
+  "uz": "reja",
+  "partOfSpeech": "noun",
+  "topic": "plans",
+  "level": 1,
+  "emoji": "🗓️",
+  "exampleRu": "Каки́е у тебя́ пла́ны на ве́чер?",
+  "exampleUz": "Kechqurunga qanday rejalaring bor?",
+  "gender": "m",
+  "cases": [
+   "пла́на",
+   "пла́ну",
+   "план",
+   "пла́ном",
+   "пла́не"
+  ]
+ },
+ {
+  "id": "vstretitjsya",
+  "ru": "встре́титься",
+  "uz": "uchrashmoq",
+  "partOfSpeech": "verb",
+  "topic": "plans",
+  "level": 1,
+  "emoji": "🤝",
+  "exampleRu": "Дава́й встре́тимся у метро́.",
+  "exampleUz": "Kel, metro yonida uchrashamiz.",
+  "aspect": "pf",
+  "pair": "встреча́ться",
+  "forms": [
+   "встре́чусь",
+   "встре́тишься",
+   "встре́тятся"
+  ]
+ },
+ {
+  "id": "svobodnyy",
+  "ru": "свобо́дный",
+  "uz": "bo'sh, erkin",
+  "partOfSpeech": "adjective",
+  "topic": "plans",
+  "level": 1,
+  "emoji": "🆓",
+  "exampleRu": "Вы за́втра свобо́дны?",
+  "exampleUz": "Ertaga bo'shmisiz?",
+  "adj": [
+   "свобо́дная",
+   "свобо́дное",
+   "свобо́дные"
+  ]
+ },
+ {
+  "id": "priglasitj",
+  "ru": "пригласи́ть",
+  "uz": "taklif qilmoq (mehmonga)",
+  "partOfSpeech": "verb",
+  "topic": "plans",
+  "level": 1,
+  "emoji": "💌",
+  "exampleRu": "Хочу́ пригласи́ть вас на у́жин.",
+  "exampleUz": "Sizni kechki ovqatga taklif qilmoqchiman.",
+  "aspect": "pf",
+  "pair": "приглаша́ть",
+  "forms": [
+   "приглашу́",
+   "пригласи́шь",
+   "приглася́т"
+  ]
+ },
+ {
+  "id": "priglashenie",
+  "ru": "приглаше́ние",
+  "uz": "taklif, taklifnoma",
+  "partOfSpeech": "noun",
+  "topic": "plans",
+  "level": 2,
+  "emoji": "✉️",
+  "exampleRu": "Спаси́бо за приглаше́ние!",
+  "exampleUz": "Taklifingiz uchun rahmat!",
+  "gender": "n",
+  "cases": [
+   "приглаше́ния",
+   "приглаше́нию",
+   "приглаше́ние",
+   "приглаше́нием",
+   "приглаше́нии"
+  ]
+ },
+ {
+  "id": "obeschatj",
+  "ru": "обеща́ть",
+  "uz": "va'da bermoq",
+  "partOfSpeech": "verb",
+  "topic": "plans",
+  "level": 1,
+  "emoji": "🤞",
+  "exampleRu": "Я обеща́ю, что приду́.",
+  "exampleUz": "Kelaman, va'da beraman.",
+  "aspect": "ipf",
+  "pair": "пообеща́ть",
+  "forms": [
+   "обеща́ю",
+   "обеща́ешь",
+   "обеща́ют"
+  ]
+ },
+ {
+  "id": "predupreditj",
+  "ru": "предупреди́ть",
+  "uz": "ogohlantirmoq",
+  "partOfSpeech": "verb",
+  "topic": "plans",
+  "level": 2,
+  "emoji": "⚠️",
+  "exampleRu": "Е́сли опозда́ешь, предупреди́ меня́.",
+  "exampleUz": "Kechiksang, meni ogohlantir.",
+  "aspect": "pf",
+  "pair": "предупрежда́ть",
+  "forms": [
+   "предупрежу́",
+   "предупреди́шь",
+   "предупредя́т"
+  ],
+  "also": [
+   "предупреди"
+  ]
+ },
+ {
+  "id": "otmenitj",
+  "ru": "отмени́ть",
+  "uz": "bekor qilmoq",
+  "partOfSpeech": "verb",
+  "topic": "plans",
+  "level": 2,
+  "emoji": "❌",
+  "exampleRu": "Встре́чу пришло́сь отмени́ть.",
+  "exampleUz": "Uchrashuvni bekor qilishga to'g'ri keldi.",
+  "aspect": "pf",
+  "pair": "отменя́ть",
+  "forms": [
+   "отменю́",
+   "отме́нишь",
+   "отме́нят"
+  ]
+ },
+ {
+  "id": "perenesti",
+  "ru": "перенести́",
+  "uz": "boshqa vaqtga ko'chirmoq",
+  "partOfSpeech": "verb",
+  "topic": "plans",
+  "level": 2,
+  "emoji": "📆",
+  "exampleRu": "Мо́жно перенести́ встре́чу на за́втра?",
+  "exampleUz": "Uchrashuvni ertaga ko'chirsa bo'ladimi?",
+  "aspect": "pf",
+  "pair": "переноси́ть",
+  "forms": [
+   "перенесу́",
+   "перенесёшь",
+   "перенесу́т"
+  ]
+ },
+ {
+  "id": "planirovatj",
+  "ru": "плани́ровать",
+  "uz": "rejalashtirmoq",
+  "partOfSpeech": "verb",
+  "topic": "plans",
+  "level": 2,
+  "emoji": "🧠",
+  "exampleRu": "Мы плани́руем пое́хать на мо́ре.",
+  "exampleUz": "Dengizga borishni rejalashtiryapmiz.",
+  "aspect": "ipf",
+  "pair": "заплани́ровать",
+  "forms": [
+   "плани́рую",
+   "плани́руешь",
+   "плани́руют"
+  ]
+ },
+ {
+  "id": "poprositj",
+  "ru": "попроси́ть",
+  "uz": "iltimos qilmoq",
+  "partOfSpeech": "verb",
+  "topic": "plans",
+  "level": 1,
+  "emoji": "🙏",
+  "exampleRu": "Мо́жно попроси́ть вас об одно́м?",
+  "exampleUz": "Sizdan bir narsani iltimos qilsam bo'ladimi?",
+  "aspect": "pf",
+  "pair": "проси́ть",
+  "forms": [
+   "попрошу́",
+   "попро́сишь",
+   "попро́сят"
+  ]
+ },
+ {
+  "id": "vmeste",
+  "ru": "вме́сте",
+  "uz": "birga",
+  "partOfSpeech": "adverb",
+  "topic": "plans",
+  "level": 1,
+  "emoji": "👫",
+  "exampleRu": "Пойдём вме́сте, веселе́е бу́дет.",
+  "exampleUz": "Birga boramiz, maroqliroq bo'ladi."
+ },
+ {
+  "id": "luchshe",
+  "ru": "лу́чше",
+  "uz": "yaxshiroq",
+  "partOfSpeech": "adverb",
+  "topic": "plans",
+  "level": 1,
+  "emoji": "⭐",
+  "exampleRu": "Лу́чше позвони́ зара́нее.",
+  "exampleUz": "Yaxshisi, oldindan qo'ng'iroq qil."
+ },
+ {
+  "id": "podgotovitjsya",
+  "ru": "подгото́виться",
+  "uz": "tayyorlanmoq",
+  "partOfSpeech": "verb",
+  "topic": "plans",
+  "level": 2,
+  "emoji": "📚",
+  "exampleRu": "На́до хорошо́ подгото́виться к экза́мену.",
+  "exampleUz": "Imtihonga yaxshi tayyorlanish kerak.",
+  "aspect": "pf",
+  "pair": "гото́виться",
+  "forms": [
+   "подгото́влюсь",
+   "подгото́вишься",
+   "подгото́вятся"
+  ]
+ },
+ {
+  "id": "ideya",
+  "ru": "иде́я",
+  "uz": "g'oya, fikr",
+  "partOfSpeech": "noun",
+  "topic": "plans",
+  "level": 1,
+  "emoji": "💡",
+  "exampleRu": "Отли́чная иде́я, я за!",
+  "exampleUz": "Zo'r fikr, men roziman!",
+  "gender": "f",
+  "cases": [
+   "иде́и",
+   "иде́е",
+   "иде́ю",
+   "иде́ей",
+   "иде́е"
+  ]
+ },
+ {
+  "id": "poluchitjsya",
+  "ru": "получи́ться",
+  "uz": "o'xshamoq, chiqmoq (natija)",
+  "partOfSpeech": "verb",
+  "topic": "plans",
+  "level": 2,
+  "emoji": "🎉",
+  "exampleRu": "У тебя́ обяза́тельно полу́чится.",
+  "exampleUz": "Senda albatta o'xshaydi.",
+  "aspect": "pf",
+  "pair": "получа́ться",
+  "forms": [
+   "получу́сь",
+   "полу́чишься",
+   "полу́чатся"
+  ]
+ },
+ {
+  "id": "tselj",
+  "ru": "цель",
+  "uz": "maqsad",
+  "partOfSpeech": "noun",
+  "topic": "plans",
+  "level": 2,
+  "emoji": "🎯",
+  "exampleRu": "Моя́ цель — говори́ть без оши́бок.",
+  "exampleUz": "Maqsadim — xatosiz gapirish.",
+  "gender": "f",
+  "cases": [
+   "це́ли",
+   "це́ли",
+   "цель",
+   "це́лью",
+   "це́ли"
+  ]
+ },
+ {
+  "id": "mechta",
+  "ru": "мечта́",
+  "uz": "orzu",
+  "partOfSpeech": "noun",
+  "topic": "plans",
+  "level": 2,
+  "emoji": "🌠",
+  "exampleRu": "Э́то была́ моя́ мечта́.",
+  "exampleUz": "Bu mening orzuim edi.",
+  "gender": "f",
+  "cases": [
+   "мечты́",
+   "мечте́",
+   "мечту́",
+   "мечто́й",
+   "мечте́"
+  ]
+ },
+ {
+  "id": "obyazateljno",
+  "ru": "обяза́тельно",
+  "uz": "albatta",
+  "partOfSpeech": "adverb",
+  "topic": "plans",
+  "level": 1,
+  "emoji": "❗",
+  "exampleRu": "Я обяза́тельно приду́.",
+  "exampleUz": "Men albatta kelaman."
+ },
+ {
+  "id": "vozmozhno",
+  "ru": "возмо́жно",
+  "uz": "ehtimol",
+  "partOfSpeech": "adverb",
+  "topic": "plans",
+  "level": 2,
+  "emoji": "🤷",
+  "exampleRu": "Возмо́жно, мы перее́дем весно́й.",
+  "exampleUz": "Ehtimol, bahorda ko'chamiz."
+ },
+ {
+  "id": "vdvoyom",
+  "ru": "вдвоём",
+  "uz": "ikkalasi, ikkovlon",
+  "partOfSpeech": "adverb",
+  "topic": "plans",
+  "level": 3,
+  "emoji": "👥",
+  "exampleRu": "Мы пойдём туда́ вдвоём.",
+  "exampleUz": "U yerga ikkovlon boramiz."
+ },
+ {
+  "id": "podarok",
+  "ru": "пода́рок",
+  "uz": "sovg'a",
+  "partOfSpeech": "noun",
+  "topic": "plans",
+  "level": 1,
+  "emoji": "🎁",
+  "exampleRu": "Э́то тебе́ пода́рок от нас.",
+  "exampleUz": "Bu senga bizdan sovg'a.",
+  "gender": "m",
+  "cases": [
+   "пода́рка",
+   "пода́рку",
+   "пода́рок",
+   "пода́рком",
+   "пода́рке"
+  ],
+  "plural": "пода́рки",
+  "genitive": "пода́рка"
+ },
+ {
+  "id": "denj-rozhdeniya",
+  "ru": "день рожде́ния",
+  "uz": "tug'ilgan kun",
+  "partOfSpeech": "phrase",
+  "topic": "plans",
+  "level": 1,
+  "emoji": "🎂",
+  "exampleRu": "Когда́ у тебя́ день рожде́ния?",
+  "exampleUz": "Tug'ilgan kuning qachon?"
+ },
+ {
+  "id": "pozdravitj",
+  "ru": "поздра́вить",
+  "uz": "tabriklamoq",
+  "partOfSpeech": "verb",
+  "topic": "plans",
+  "level": 2,
+  "emoji": "🎊",
+  "exampleRu": "Хочу́ поздра́вить вас с пра́здником.",
+  "exampleUz": "Sizni bayram bilan tabriklamoqchiman.",
+  "aspect": "pf",
+  "pair": "поздравля́ть",
+  "forms": [
+   "поздра́влю",
+   "поздра́вишь",
+   "поздра́вят"
+  ]
+ },
+ {
+  "id": "prinesti",
+  "ru": "принести́",
+  "uz": "olib kelmoq",
+  "partOfSpeech": "verb",
+  "topic": "plans",
+  "level": 1,
+  "emoji": "🛍️",
+  "exampleRu": "Что нам принести́ к столу́?",
+  "exampleUz": "Dasturxonga nima olib kelaylik?",
+  "aspect": "pf",
+  "pair": "приноси́ть",
+  "forms": [
+   "принесу́",
+   "принесёшь",
+   "принесу́т"
+  ]
+ },
+ {
+  "id": "ostatjsya",
+  "ru": "оста́ться",
+  "uz": "qolmoq",
+  "partOfSpeech": "verb",
+  "topic": "plans",
+  "level": 1,
+  "emoji": "🏠",
+  "exampleRu": "Оста́нься ещё на ча́сик.",
+  "exampleUz": "Yana bir soatcha qol.",
+  "aspect": "pf",
+  "pair": "остава́ться",
+  "forms": [
+   "оста́нусь",
+   "оста́нешься",
+   "оста́нутся"
+  ],
+  "also": [
+   "останься"
+  ]
+ },
+ {
+  "id": "zayti-za",
+  "ru": "зайти́ за",
+  "uz": "olib ketgani kirmoq",
+  "partOfSpeech": "verb",
+  "topic": "plans",
+  "level": 3,
+  "emoji": "🚪",
+  "exampleRu": "Я зайду́ за тобо́й в шесть.",
+  "exampleUz": "Oltida seni olib ketgani kiraman.",
+  "aspect": "pf",
+  "pair": "заходи́ть за",
+  "forms": [
+   "зайду́",
+   "зайдёшь",
+   "зайду́т"
+  ]
+ },
+ {
+  "id": "napomnitj",
+  "ru": "напо́мнить",
+  "uz": "eslatmoq",
+  "partOfSpeech": "verb",
+  "topic": "plans",
+  "level": 2,
+  "emoji": "⏰",
+  "exampleRu": "Напо́мни мне про встре́чу.",
+  "exampleUz": "Uchrashuvni menga eslat.",
+  "aspect": "pf",
+  "pair": "напомина́ть",
+  "forms": [
+   "напо́мню",
+   "напо́мнишь",
+   "напо́мнят"
+  ]
+ },
+ {
+  "id": "zapisatj",
+  "ru": "записа́ть",
+  "uz": "yozib qo'ymoq",
+  "partOfSpeech": "verb",
+  "topic": "plans",
+  "level": 2,
+  "emoji": "📝",
+  "exampleRu": "Сейча́с запишу́, что́бы не забы́ть.",
+  "exampleUz": "Unutmaslik uchun hozir yozib qo'yaman.",
+  "aspect": "pf",
+  "pair": "запи́сывать",
+  "forms": [
+   "запишу́",
+   "запи́шешь",
+   "запи́шут"
+  ]
+ },
+ {
+  "id": "soglasitjsya",
+  "ru": "согласи́ться",
+  "uz": "rozi bo'lmoq",
+  "partOfSpeech": "verb",
+  "topic": "plans",
+  "level": 2,
+  "emoji": "👍",
+  "exampleRu": "Он сра́зу согласи́лся помо́чь.",
+  "exampleUz": "U darrov yordam berishga rozi bo'ldi.",
+  "aspect": "pf",
+  "pair": "соглаша́ться",
+  "forms": [
+   "соглашу́сь",
+   "согласи́шься",
+   "соглася́тся"
+  ]
+ },
+ {
+  "id": "otkazatjsya",
+  "ru": "отказа́ться",
+  "uz": "rad etmoq, bosh tortmoq",
+  "partOfSpeech": "verb",
+  "topic": "plans",
+  "level": 2,
+  "emoji": "🙅",
+  "exampleRu": "Неудо́бно отказа́ться от приглаше́ния.",
+  "exampleUz": "Taklifni rad etish noqulay.",
+  "aspect": "pf",
+  "pair": "отка́зываться",
+  "forms": [
+   "откажу́сь",
+   "отка́жешься",
+   "отка́жутся"
+  ]
+ },
+ {
+  "id": "peredumatj",
+  "ru": "переду́мать",
+  "uz": "fikridan qaytmoq",
+  "partOfSpeech": "verb",
+  "topic": "plans",
+  "level": 3,
+  "emoji": "🔄",
+  "exampleRu": "Я {переду́мал|переду́мала}, пое́ду с ва́ми.",
+  "exampleUz": "Fikrimdan qaytdim, siz bilan boraman.",
+  "aspect": "pf",
+  "forms": [
+   "переду́маю",
+   "переду́маешь",
+   "переду́мают"
+  ]
+ },
+ {
+  "id": "kompaniya",
+  "ru": "компа́ния",
+  "uz": "davra; kompaniya",
+  "partOfSpeech": "noun",
+  "topic": "plans",
+  "level": 2,
+  "emoji": "👯",
+  "exampleRu": "У нас весёлая компа́ния.",
+  "exampleUz": "Davramiz quvnoq.",
+  "gender": "f",
+  "cases": [
+   "компа́нии",
+   "компа́нии",
+   "компа́нию",
+   "компа́нией",
+   "компа́нии"
+  ]
+ },
+ {
+  "id": "variant",
+  "ru": "вариа́нт",
+  "uz": "variant",
+  "partOfSpeech": "noun",
+  "topic": "plans",
+  "level": 2,
+  "emoji": "🔢",
+  "exampleRu": "Есть ещё оди́н вариа́нт.",
+  "exampleUz": "Yana bitta variant bor.",
+  "gender": "m",
+  "cases": [
+   "вариа́нта",
+   "вариа́нту",
+   "вариа́нт",
+   "вариа́нтом",
+   "вариа́нте"
+  ]
+ },
+ {
+  "id": "udobno",
+  "ru": "удо́бно",
+  "uz": "qulay",
+  "partOfSpeech": "adverb",
+  "topic": "plans",
+  "level": 1,
+  "emoji": "🛋️",
+  "exampleRu": "Вам удо́бно в три часа́?",
+  "exampleUz": "Sizga soat uch qulaymi?"
+ },
+ {
+  "id": "podozhdatj",
+  "ru": "подожда́ть",
+  "uz": "kutib turmoq",
+  "partOfSpeech": "verb",
+  "topic": "plans",
+  "level": 1,
+  "emoji": "⏳",
+  "exampleRu": "Мо́жете подожда́ть па́ру мину́т?",
+  "exampleUz": "Bir-ikki daqiqa kutib tura olasizmi?",
+  "aspect": "pf",
+  "pair": "ждать",
+  "forms": [
+   "подожду́",
+   "подождёшь",
+   "подожду́т"
+  ]
+ },
+ {
+  "id": "otlozhitj",
+  "ru": "отложи́ть",
+  "uz": "keyinga surmoq",
+  "partOfSpeech": "verb",
+  "topic": "plans",
+  "level": 3,
+  "emoji": "📌",
+  "exampleRu": "Дава́й отло́жим э́то на пото́м.",
+  "exampleUz": "Kel, buni keyinga suramiz.",
+  "aspect": "pf",
+  "pair": "откла́дывать",
+  "forms": [
+   "отложу́",
+   "отло́жишь",
+   "отло́жат"
+  ]
+ },
+ {
+  "id": "rasschityvatj",
+  "ru": "рассчи́тывать",
+  "uz": "ishonmoq, umid qilmoq",
+  "partOfSpeech": "verb",
+  "topic": "plans",
+  "level": 3,
+  "emoji": "🤝",
+  "exampleRu": "Вы мо́жете на меня́ рассчи́тывать.",
+  "exampleUz": "Menga ishonsangiz bo'ladi.",
+  "aspect": "ipf",
+  "forms": [
+   "рассчи́тываю",
+   "рассчи́тываешь",
+   "рассчи́тывают"
+  ]
+ },
+ {
+  "id": "ekzamen",
+  "ru": "экза́мен",
+  "uz": "imtihon",
+  "partOfSpeech": "noun",
+  "topic": "plans",
+  "level": 2,
+  "emoji": "📝",
+  "exampleRu": "Экза́мен бу́дет в ию́не.",
+  "exampleUz": "Imtihon iyunda bo'ladi.",
+  "gender": "m",
+  "cases": [
+   "экза́мена",
+   "экза́мену",
+   "экза́мен",
+   "экза́меном",
+   "экза́мене"
+  ],
+  "place": "на"
+ },
+ {
+  "id": "pereekhatj",
+  "ru": "перее́хать",
+  "uz": "ko'chib o'tmoq",
+  "partOfSpeech": "verb",
+  "topic": "plans",
+  "level": 2,
+  "emoji": "📦",
+  "exampleRu": "Мы хоти́м перее́хать побли́же к рабо́те.",
+  "exampleUz": "Ishga yaqinroq ko'chmoqchimiz.",
+  "aspect": "pf",
+  "pair": "переезжа́ть",
+  "forms": [
+   "перее́ду",
+   "перее́дешь",
+   "перее́дут"
+  ]
+ },
+ {
+  "id": "vecherinka",
+  "ru": "вечери́нка",
+  "uz": "bazm, ziyofat",
+  "partOfSpeech": "noun",
+  "topic": "plans",
+  "level": 2,
+  "emoji": "🎈",
+  "exampleRu": "Вечери́нка бу́дет у меня́ дома́.",
+  "exampleUz": "Bazm menikida bo'ladi.",
+  "gender": "f",
+  "cases": [
+   "вечери́нки",
+   "вечери́нке",
+   "вечери́нку",
+   "вечери́нкой",
+   "вечери́нке"
+  ],
+  "place": "на"
+ },
+ {
+  "id": "nadetj",
+  "ru": "наде́ть",
+  "uz": "kiymoq (kiyim)",
+  "partOfSpeech": "verb",
+  "topic": "plans",
+  "level": 2,
+  "emoji": "👕",
+  "exampleRu": "Что мне наде́ть на сва́дьбу?",
+  "exampleUz": "To'yga nima kiysam ekan?",
+  "aspect": "pf",
+  "pair": "надева́ть",
+  "forms": [
+   "наде́ну",
+   "наде́нешь",
+   "наде́нут"
+  ]
+ },
+ {
+  "id": "nayti-vremya",
+  "ru": "найти́ вре́мя",
+  "uz": "vaqt topmoq",
+  "partOfSpeech": "phrase",
+  "topic": "plans",
+  "level": 3,
+  "emoji": "⌛",
+  "exampleRu": "На́до найти́ вре́мя для себя́.",
+  "exampleUz": "O'zing uchun vaqt topish kerak."
+ },
+ {
+  "id": "ne-poluchitsya",
+  "ru": "не полу́чится",
+  "uz": "bo'lmaydi, iloji yo'q",
+  "partOfSpeech": "phrase",
+  "topic": "plans",
+  "level": 2,
+  "emoji": "😕",
+  "exampleRu": "Сего́дня, к сожале́нию, не полу́чится.",
+  "exampleUz": "Afsuski, bugun iloji yo'q."
+ },
+ {
+  "id": "posovetovatj",
+  "ru": "посове́товать",
+  "uz": "maslahat bermoq",
+  "partOfSpeech": "verb",
+  "topic": "plans",
+  "level": 2,
+  "emoji": "💬",
+  "exampleRu": "Что вы мо́жете посове́товать?",
+  "exampleUz": "Nima maslahat bera olasiz?",
+  "aspect": "pf",
+  "pair": "сове́товать",
+  "forms": [
+   "посове́тую",
+   "посове́туешь",
+   "посове́туют"
+  ]
+ },
+ {
+  "id": "vyyti-zamuzh",
+  "ru": "вы́йти за́муж",
+  "uz": "turmushga chiqmoq",
+  "partOfSpeech": "phrase",
+  "topic": "plans",
+  "level": 3,
+  "emoji": "👰",
+  "exampleRu": "Она́ выхо́дит за́муж весно́й.",
+  "exampleUz": "U bahorda turmushga chiqyapti.",
+  "also": [
+   "выходит"
+  ]
+ },
+ {
+  "id": "zhenitjsya",
+  "ru": "жени́ться",
+  "uz": "uylanmoq",
+  "partOfSpeech": "verb",
+  "topic": "plans",
+  "level": 3,
+  "emoji": "🤵",
+  "exampleRu": "Мой брат же́нится в ма́е.",
+  "exampleUz": "Akam mayda uylanyapti.",
+  "aspect": "both",
+  "forms": [
+   "женю́сь",
+   "же́нишься",
+   "же́нятся"
+  ]
+ },
+ {
+  "id": "v-sile",
+  "ru": "в си́ле",
+  "uz": "kuchda bo'lmoq (kelishuv)",
+  "partOfSpeech": "phrase",
+  "topic": "plans",
+  "level": 4,
+  "emoji": "📌",
+  "exampleRu": "На́ша встре́ча в си́ле?",
+  "exampleUz": "Uchrashuvimiz o'z kuchidami?",
+  "also": [
+   "есть"
+  ]
+ },
+ {
+  "id": "kak-poluchitsya",
+  "ru": "как полу́чится",
+  "uz": "qanday chiqsa shunday",
+  "partOfSpeech": "phrase",
+  "topic": "plans",
+  "level": 4,
+  "emoji": "🎲",
+  "exampleRu": "Прие́ду в пять и́ли как полу́чится.",
+  "exampleUz": "Beshda boraman yoki sharoitga qarab."
+ },
+ {
+  "id": "sorvatjsya",
+  "ru": "сорва́ться",
+  "uz": "barbod bo'lmoq (reja)",
+  "partOfSpeech": "verb",
+  "topic": "plans",
+  "level": 4,
+  "emoji": "💥",
+  "exampleRu": "На́ши пла́ны опя́ть сорвали́сь.",
+  "exampleUz": "Rejalarimiz yana barbod bo'ldi.",
+  "aspect": "pf",
+  "pair": "срыва́ться",
+  "forms": [
+   "сорву́сь",
+   "сорвёшься",
+   "сорву́тся"
+  ]
+ }
+]

@@ -1,0 +1,4712 @@
+[
+ {
+  "id": "cafe-order",
+  "title": "Kafeda buyurtma",
+  "emoji": "☕",
+  "place": "Kafe, Toshkent",
+  "level": 1,
+  "speakers": [
+   {
+    "id": "A",
+    "name": "Официантка",
+    "voice": "a"
+   },
+   {
+    "id": "B",
+    "name": "Азиз",
+    "voice": "b"
+   }
+  ],
+  "lines": [
+   {
+    "speaker": "A",
+    "ru": "Здра́сьте! Что бу́дете зака́зывать?",
+    "uz": "Assalomu alaykum! Nima buyurtma qilasiz?"
+   },
+   {
+    "speaker": "B",
+    "ru": "До́брый день. Мне капучи́но, пожа́луйста.",
+    "uz": "Yaxshi kun. Menga kapuchino, iltimos."
+   },
+   {
+    "speaker": "A",
+    "ru": "Вам большо́й и́ли ма́ленький?",
+    "uz": "Kattasimi yoki kichigimi?"
+   },
+   {
+    "speaker": "B",
+    "ru": "Большо́й. И без са́хара.",
+    "uz": "Kattasi. Shakarsiz."
+   },
+   {
+    "speaker": "A",
+    "ru": "Хорошо́. А к ко́фе что-нибудь хоти́те?",
+    "uz": "Xo'p. Qahvaga biror narsa xohlaysizmi?"
+   },
+   {
+    "speaker": "B",
+    "ru": "А что посове́туете?",
+    "uz": "Nima maslahat berasiz?"
+   },
+   {
+    "speaker": "A",
+    "ru": "Возьми́те медови́к, он сего́дня све́жий.",
+    "uz": "Medovik oling, bugun yangi pishgan."
+   },
+   {
+    "speaker": "B",
+    "ru": "Ла́дно, дава́йте медови́к. С собо́й.",
+    "uz": "Mayli, medovik bo'la qolsin. Olib ketaman."
+   }
+  ],
+  "phrases": [
+   {
+    "ru": "Что бу́дете зака́зывать?",
+    "uz": "Nima buyurtma qilasiz?"
+   },
+   {
+    "ru": "А что посове́туете?",
+    "uz": "Nima maslahat berasiz?"
+   },
+   {
+    "ru": "С собо́й",
+    "uz": "Olib ketaman (o'zim bilan)"
+   }
+  ],
+  "reduced": [
+   {
+    "form": "здрасьте",
+    "full": "здра́вствуйте",
+    "example": "Здра́сьте! Что бу́дете зака́зывать?",
+    "uz": "«Здравствуйте» tez aytilganda shunday qisqaradi. Do'kon, kafe, qo'shnilar bilan odatiy; rasmiy joyda to'liq ayting."
+   },
+   {
+    "form": "ладно",
+    "full": "хорошо́",
+    "example": "Ла́дно, дава́йте медови́к.",
+    "uz": "«Mayli, bo'pti» — rozi bo'lishning eng oddiy so'zi."
+   }
+  ],
+  "quiz": [
+   {
+    "q": "Aziz qanday kofe oldi?",
+    "options": [
+     "Katta kapuchino, shakarsiz",
+     "Kichik kapuchino, shakar bilan",
+     "Qora kofe"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Ofitsiant nima maslahat berdi?",
+    "options": [
+     "Salat",
+     "Medovik",
+     "Muzqaymoq"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "«С собой» nima degani?",
+    "options": [
+     "Shu yerda ichaman",
+     "Do'stim bilan",
+     "Olib ketaman"
+    ],
+    "answer": 2
+   }
+  ]
+ },
+ {
+  "id": "taxi",
+  "title": "Haydovchi bilan gurung",
+  "emoji": "🚖",
+  "place": "Taksi, Toshkent",
+  "level": 2,
+  "speakers": [
+   {
+    "id": "B",
+    "name": "Водитель",
+    "voice": "b"
+   },
+   {
+    "id": "A",
+    "name": "Мадина",
+    "voice": "a"
+   }
+  ],
+  "lines": [
+   {
+    "speaker": "B",
+    "ru": "Здра́сьте. Вам на Чиланза́р?",
+    "uz": "Assalomu alaykum. Chilonzorgami?"
+   },
+   {
+    "speaker": "A",
+    "ru": "Да, к метро́. Ско́лько бу́дет е́хать?",
+    "uz": "Ha, metroga. Qancha yuramiz?"
+   },
+   {
+    "speaker": "B",
+    "ru": "Мину́т два́дцать, е́сли без про́бок.",
+    "uz": "Yigirma daqiqacha, tirbandlik bo'lmasa."
+   },
+   {
+    "speaker": "A",
+    "ru": "Ой, а побыстре́е ника́к? Я опа́здываю.",
+    "uz": "Voy, tezroq iloji yo'qmi? Kechikyapman."
+   },
+   {
+    "speaker": "B",
+    "ru": "Щас попро́буем че́рез дворы́.",
+    "uz": "Hozir hovlilar orqali o'tib ko'ramiz."
+   },
+   {
+    "speaker": "A",
+    "ru": "Спаси́бо! А ка́ртой мо́жно?",
+    "uz": "Rahmat! Karta bilan bo'ladimi?"
+   },
+   {
+    "speaker": "B",
+    "ru": "Не-а, то́лько нали́чные и́ли перево́д.",
+    "uz": "Yo'q, faqat naqd yoki o'tkazma."
+   },
+   {
+    "speaker": "A",
+    "ru": "Хорошо́, переведу́. Вот здесь останови́те.",
+    "uz": "Xo'p, o'tkazib beraman. Shu yerda to'xtating."
+   }
+  ],
+  "phrases": [
+   {
+    "ru": "е́сли без про́бок",
+    "uz": "tirbandlik bo'lmasa"
+   },
+   {
+    "ru": "А ка́ртой мо́жно?",
+    "uz": "Karta bilan bo'ladimi?"
+   },
+   {
+    "ru": "Вот здесь останови́те",
+    "uz": "Shu yerda to'xtating"
+   }
+  ],
+  "reduced": [
+   {
+    "form": "щас",
+    "full": "сейча́с",
+    "example": "Щас попро́буем че́рез дворы́.",
+    "uz": "«Сейчас» og'zaki nutqda deyarli doim «щас» bo'lib eshitiladi."
+   },
+   {
+    "form": "не-а",
+    "full": "нет",
+    "example": "Не-а, то́лько нали́чные.",
+    "uz": "Norasmiy «yo'q». Do'stlar orasida bo'ladi, boshliqqa aytmang."
+   }
+  ],
+  "quiz": [
+   {
+    "q": "Madina qayerga ketyapti?",
+    "options": [
+     "Aeroportga",
+     "Metroga",
+     "Bozorga"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Haydovchi nega hovlilar orqali yurdi?",
+    "options": [
+     "Yo'l qisqaroq va tirbandlik yo'q",
+     "Adashib qoldi",
+     "Benzin tugadi"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Qanday to'landi?",
+    "options": [
+     "Karta bilan",
+     "Naqd pul bilan",
+     "O'tkazma bilan"
+    ],
+    "answer": 2
+   }
+  ]
+ },
+ {
+  "id": "bazaar",
+  "title": "Bozorda savdolashuv",
+  "emoji": "🍉",
+  "place": "Chorsu bozori",
+  "level": 1,
+  "speakers": [
+   {
+    "id": "B",
+    "name": "Продавец",
+    "voice": "b"
+   },
+   {
+    "id": "A",
+    "name": "Лола",
+    "voice": "a"
+   }
+  ],
+  "lines": [
+   {
+    "speaker": "B",
+    "ru": "Подходи́те, де́вушка! Арбу́зы сла́дкие, как мёд!",
+    "uz": "Keling, qizim! Tarvuzlar asaldek shirin!"
+   },
+   {
+    "speaker": "A",
+    "ru": "Почём арбу́зы?",
+    "uz": "Tarvuz necha pul?"
+   },
+   {
+    "speaker": "B",
+    "ru": "Пять ты́сяч кило́. Для вас — четы́ре с полови́ной.",
+    "uz": "Kilosi besh ming. Siz uchun — to'rt yarim."
+   },
+   {
+    "speaker": "A",
+    "ru": "Дорогова́то. А за четы́ре отдади́те?",
+    "uz": "Qimmatroq-ku. To'rtga berasizmi?"
+   },
+   {
+    "speaker": "B",
+    "ru": "Ой, ну что вы! Я сам доро́же брал.",
+    "uz": "Voy, qo'ying-e! O'zim qimmatroqqa olganman."
+   },
+   {
+    "speaker": "A",
+    "ru": "Тогда́ я ещё похожу́, посмотрю́.",
+    "uz": "Unda yana aylanib, qarab ko'raman."
+   },
+   {
+    "speaker": "B",
+    "ru": "Ла́дно, ла́дно, бери́те за четы́ре!",
+    "uz": "Mayli, mayli, to'rtga oling!"
+   },
+   {
+    "speaker": "A",
+    "ru": "Вот спаси́бо! Вы́берите мне хоро́ший.",
+    "uz": "Mana rahmat! Menga yaxshisini tanlab bering."
+   }
+  ],
+  "phrases": [
+   {
+    "ru": "Почём арбу́зы?",
+    "uz": "Tarvuz necha pul?"
+   },
+   {
+    "ru": "А за четы́ре отдади́те?",
+    "uz": "To'rtga berasizmi?"
+   },
+   {
+    "ru": "Я ещё похожу́, посмотрю́",
+    "uz": "Yana aylanib ko'raman"
+   }
+  ],
+  "reduced": [
+   {
+    "form": "почём",
+    "full": "ско́лько сто́ит",
+    "example": "Почём арбу́зы?",
+    "uz": "Bozorda narx so'rashning qisqa yo'li. Do'konda «сколько стоит» deng."
+   },
+   {
+    "form": "кило",
+    "full": "килогра́мм",
+    "example": "Пять ты́сяч кило́.",
+    "uz": "«Килограмм» deyarli doim qisqa aytiladi va o'zgarmaydi: два кило."
+   }
+  ],
+  "quiz": [
+   {
+    "q": "Sotuvchi birinchi qanday narx aytdi?",
+    "options": [
+     "To'rt ming",
+     "Besh ming",
+     "Olti ming"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Lola narxni qanday tushirdi?",
+    "options": [
+     "Boshqa joyga ketmoqchi bo'ldi",
+     "Ikkita oldi",
+     "Janjallashdi"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Oxirida narx qancha bo'ldi?",
+    "options": [
+     "Besh ming",
+     "To'rt yarim ming",
+     "To'rt ming"
+    ],
+    "answer": 2
+   }
+  ]
+ },
+ {
+  "id": "station",
+  "title": "Vokzalda shoshilinch",
+  "emoji": "🚉",
+  "place": "Shimoliy vokzal, Toshkent",
+  "level": 2,
+  "speakers": [
+   {
+    "id": "A",
+    "name": "Кассир",
+    "voice": "a"
+   },
+   {
+    "id": "B",
+    "name": "Рустам",
+    "voice": "b"
+   }
+  ],
+  "lines": [
+   {
+    "speaker": "B",
+    "ru": "Де́вушка, оди́н биле́т до Самарка́нда на сего́дня.",
+    "uz": "Qizim, bugunga Samarqandgacha bitta chipta."
+   },
+   {
+    "speaker": "A",
+    "ru": "На у́тренний мест нет. Есть на вече́рний, в шесть.",
+    "uz": "Ertalabkisiga joy yo'q. Kechkisiga bor, oltida."
+   },
+   {
+    "speaker": "B",
+    "ru": "Чё, совсе́м ни одного́?",
+    "uz": "Nima, bittayam yo'qmi?"
+   },
+   {
+    "speaker": "A",
+    "ru": "Ни одного́. Выходны́е же.",
+    "uz": "Bittayam. Dam olish kuni-ku."
+   },
+   {
+    "speaker": "B",
+    "ru": "Ну ла́дно, дава́йте на вече́рний.",
+    "uz": "Mayli, kechkisiga bera qoling."
+   },
+   {
+    "speaker": "A",
+    "ru": "Туда́ и обра́тно и́ли в оди́н коне́ц?",
+    "uz": "Borib-kelishgami yoki bir tomongami?"
+   },
+   {
+    "speaker": "B",
+    "ru": "Туда́ и обра́тно. Обра́тно на воскресе́нье.",
+    "uz": "Borib-kelish. Qaytish yakshanbaga."
+   },
+   {
+    "speaker": "A",
+    "ru": "Па́спорт, пожа́луйста. Отправле́ние с пе́рвого пути́.",
+    "uz": "Pasport, iltimos. Birinchi yo'ldan jo'naydi."
+   }
+  ],
+  "phrases": [
+   {
+    "ru": "Мест нет",
+    "uz": "Joy yo'q"
+   },
+   {
+    "ru": "Туда́ и обра́тно",
+    "uz": "Borib-kelish"
+   },
+   {
+    "ru": "в оди́н коне́ц",
+    "uz": "bir tomonga"
+   }
+  ],
+  "reduced": [
+   {
+    "form": "чё",
+    "full": "что",
+    "example": "Чё, совсе́м ни одного́?",
+    "uz": "«Что» ning ko'cha varianti. Do'stlar orasida odatiy, idorada qo'pol eshitilishi mumkin."
+   }
+  ],
+  "quiz": [
+   {
+    "q": "Nega ertalabki poyezdga chipta yo'q?",
+    "options": [
+     "Poyezd buzilgan",
+     "Dam olish kuni, hammasi sotilgan",
+     "Kassa yopiq"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Rustam qanday chipta oldi?",
+    "options": [
+     "Bir tomonga",
+     "Borib-kelish",
+     "Faqat qaytishga"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Poyezd qayerdan jo'naydi?",
+    "options": [
+     "Birinchi yo'ldan",
+     "Oltinchi yo'ldan",
+     "Ikkinchi platformadan"
+    ],
+    "answer": 0
+   }
+  ]
+ },
+ {
+  "id": "bank-card",
+  "title": "Karta ishlamayapti",
+  "emoji": "💳",
+  "place": "Bank",
+  "level": 2,
+  "speakers": [
+   {
+    "id": "A",
+    "name": "Сотрудница",
+    "voice": "a"
+   },
+   {
+    "id": "B",
+    "name": "Санжар",
+    "voice": "b"
+   }
+  ],
+  "lines": [
+   {
+    "speaker": "A",
+    "ru": "Сле́дующий! Что у вас случи́лось?",
+    "uz": "Keyingisi! Nima bo'ldi?"
+   },
+   {
+    "speaker": "B",
+    "ru": "Ка́рта не рабо́тает. Банкома́т её не принима́ет.",
+    "uz": "Karta ishlamayapti. Bankomat qabul qilmayapti."
+   },
+   {
+    "speaker": "A",
+    "ru": "Да́йте, пожа́луйста, ка́рту и па́спорт.",
+    "uz": "Karta va pasportni bering, iltimos."
+   },
+   {
+    "speaker": "B",
+    "ru": "Вот. Я вчера́ три ра́за ввёл непра́вильный паро́ль.",
+    "uz": "Mana. Kecha parolni uch marta noto'g'ri kiritdim."
+   },
+   {
+    "speaker": "A",
+    "ru": "Поня́тно. Её про́сто заблоки́ровали.",
+    "uz": "Tushunarli. Shunchaki bloklab qo'yishgan."
+   },
+   {
+    "speaker": "B",
+    "ru": "Блин… И что тепе́рь де́лать?",
+    "uz": "Obbo... Endi nima qilish kerak?"
+   },
+   {
+    "speaker": "A",
+    "ru": "Ничего́ стра́шного. Сейча́с разблоки́рую.",
+    "uz": "Hechqisi yo'q. Hozir blokdan chiqaraman."
+   },
+   {
+    "speaker": "B",
+    "ru": "Огро́мное спаси́бо! Бо́льше не забу́ду.",
+    "uz": "Katta rahmat! Boshqa unutmayman."
+   }
+  ],
+  "phrases": [
+   {
+    "ru": "Что у вас случи́лось?",
+    "uz": "Sizga nima bo'ldi?"
+   },
+   {
+    "ru": "И что тепе́рь де́лать?",
+    "uz": "Endi nima qilish kerak?"
+   },
+   {
+    "ru": "Ничего́ стра́шного",
+    "uz": "Hechqisi yo'q"
+   }
+  ],
+  "reduced": [
+   {
+    "form": "блин",
+    "full": "кака́я доса́да",
+    "example": "Блин… И что тепе́рь де́лать?",
+    "uz": "«Obbo, attang». Qo'pol so'z emas, lekin rasmiy suhbatda ishlatmagan ma'qul."
+   },
+   {
+    "form": "понятно",
+    "full": "мне всё поня́тно",
+    "example": "Поня́тно. Её про́сто заблоки́ровали.",
+    "uz": "«Tushunarli» — to'liq gap o'rniga bitta so'z yetadi."
+   }
+  ],
+  "quiz": [
+   {
+    "q": "Karta nega ishlamadi?",
+    "options": [
+     "Muddati tugagan",
+     "Bloklangan",
+     "Pul yo'q"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Sanjar nima xato qildi?",
+    "options": [
+     "Parolni uch marta xato kiritdi",
+     "Kartani yo'qotdi",
+     "Boshqa bankka bordi"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Muammo qanday hal bo'ldi?",
+    "options": [
+     "Yangi karta berishdi",
+     "Ertaga kelishini aytishdi",
+     "Xodim blokdan chiqardi"
+    ],
+    "answer": 2
+   }
+  ]
+ },
+ {
+  "id": "landlord",
+  "title": "Uy egasi bilan suhbat",
+  "emoji": "🔑",
+  "place": "Ijaraga beriladigan kvartira, Moskva",
+  "level": 2,
+  "speakers": [
+   {
+    "id": "A",
+    "name": "Хозяйка",
+    "voice": "a"
+   },
+   {
+    "id": "B",
+    "name": "Бахтиёр",
+    "voice": "b"
+   }
+  ],
+  "lines": [
+   {
+    "speaker": "B",
+    "ru": "Здра́вствуйте, я звони́л вам насчёт кварти́ры.",
+    "uz": "Assalomu alaykum, kvartira haqida qo'ng'iroq qilgandim."
+   },
+   {
+    "speaker": "A",
+    "ru": "Да-да, проходи́те. Вот ко́мната, вот ку́хня.",
+    "uz": "Ha-ha, kiring. Mana xona, mana oshxona."
+   },
+   {
+    "speaker": "B",
+    "ru": "Хоро́шая. А коммуна́лка вхо́дит в це́ну?",
+    "uz": "Yaxshi ekan. Kommunal to'lovlar narxga kiradimi?"
+   },
+   {
+    "speaker": "A",
+    "ru": "Нет, свет и вода́ отде́льно. Э́то ты́щи три в ме́сяц.",
+    "uz": "Yo'q, svet va suv alohida. Oyiga uch mingcha."
+   },
+   {
+    "speaker": "B",
+    "ru": "А зало́г ну́жен?",
+    "uz": "Garov puli kerakmi?"
+   },
+   {
+    "speaker": "A",
+    "ru": "Да, за оди́н ме́сяц. И без живо́тных, пожа́луйста.",
+    "uz": "Ha, bir oylik. Hayvonlarsiz, iltimos."
+   },
+   {
+    "speaker": "B",
+    "ru": "Договори́лись. Когда́ мо́жно зае́хать?",
+    "uz": "Kelishdik. Qachon ko'chib kirsa bo'ladi?"
+   },
+   {
+    "speaker": "A",
+    "ru": "Да хоть за́втра!",
+    "uz": "Ertagayoq bo'laveradi!"
+   }
+  ],
+  "phrases": [
+   {
+    "ru": "Коммуна́лка вхо́дит в це́ну?",
+    "uz": "Kommunal to'lovlar narxga kiradimi?"
+   },
+   {
+    "ru": "А зало́г ну́жен?",
+    "uz": "Garov puli kerakmi?"
+   },
+   {
+    "ru": "Когда́ мо́жно зае́хать?",
+    "uz": "Qachon ko'chib kirsa bo'ladi?"
+   }
+  ],
+  "reduced": [
+   {
+    "form": "тыща",
+    "full": "ты́сяча",
+    "example": "Э́то ты́щи три в ме́сяц.",
+    "uz": "«Тысяча» ning og'zaki shakli. «Тыщи три» — taxminan uch ming."
+   },
+   {
+    "form": "коммуналка",
+    "full": "коммуна́льные услу́ги",
+    "example": "А коммуна́лка вхо́дит в це́ну?",
+    "uz": "Svet, suv, gaz to'lovlari — bitta so'z bilan."
+   }
+  ],
+  "quiz": [
+   {
+    "q": "Kommunal to'lovlar narxga kiradimi?",
+    "options": [
+     "Ha, hammasi",
+     "Yo'q, alohida",
+     "Faqat suv kiradi"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Uy egasining sharti nima?",
+    "options": [
+     "Hayvon bo'lmasin",
+     "Mehmon kelmasin",
+     "Chekilmasin"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Baxtiyor qachon ko'chib kira oladi?",
+    "options": [
+     "Bir oydan keyin",
+     "Bir haftadan keyin",
+     "Ertagayoq"
+    ],
+    "answer": 2
+   }
+  ]
+ },
+ {
+  "id": "pharmacy",
+  "title": "Dorixonada maslahat",
+  "emoji": "💊",
+  "place": "Dorixona",
+  "level": 1,
+  "speakers": [
+   {
+    "id": "A",
+    "name": "Аптекарь",
+    "voice": "a"
+   },
+   {
+    "id": "B",
+    "name": "Дильшод",
+    "voice": "b"
+   }
+  ],
+  "lines": [
+   {
+    "speaker": "B",
+    "ru": "Здра́вствуйте. Что-нибудь от го́рла есть?",
+    "uz": "Assalomu alaykum. Tomoqqa biror narsa bormi?"
+   },
+   {
+    "speaker": "A",
+    "ru": "Есть табле́тки и спрей. Давно́ боли́т?",
+    "uz": "Tabletka va sprey bor. Anchadan beri og'riyaptimi?"
+   },
+   {
+    "speaker": "B",
+    "ru": "Со вчера́шнего дня. И температу́ра небольша́я.",
+    "uz": "Kechadan beri. Ozgina isitma ham bor."
+   },
+   {
+    "speaker": "A",
+    "ru": "Возьми́те спрей, три ра́за в день по́сле еды́.",
+    "uz": "Spreyni oling, kuniga uch marta ovqatdan keyin."
+   },
+   {
+    "speaker": "B",
+    "ru": "А подеше́вле ничё нет?",
+    "uz": "Arzonrog'i yo'qmi?"
+   },
+   {
+    "speaker": "A",
+    "ru": "Есть наш, ме́стный. Он то́же хоро́ший.",
+    "uz": "O'zimizniki bor, mahalliy. U ham yaxshi."
+   },
+   {
+    "speaker": "B",
+    "ru": "Тогда́ дава́йте его́. Реце́пт не ну́жен?",
+    "uz": "Unda shuni bering. Retsept kerak emasmi?"
+   },
+   {
+    "speaker": "A",
+    "ru": "Не ну́жен. Но е́сли не пройдёт — к врачу́!",
+    "uz": "Kerak emas. Lekin o'tib ketmasa — shifokorga!"
+   }
+  ],
+  "phrases": [
+   {
+    "ru": "Что-нибудь от го́рла есть?",
+    "uz": "Tomoqqa biror narsa bormi?"
+   },
+   {
+    "ru": "три ра́за в день по́сле еды́",
+    "uz": "kuniga uch marta ovqatdan keyin"
+   },
+   {
+    "ru": "А подеше́вле ничё нет?",
+    "uz": "Arzonrog'i yo'qmi?"
+   }
+  ],
+  "reduced": [
+   {
+    "form": "ничё",
+    "full": "ничего́",
+    "example": "А подеше́вле ничё нет?",
+    "uz": "«Ничего» ning tez aytilishi. «Ничё» yana «yomon emas» degani ham bo'ladi."
+   }
+  ],
+  "quiz": [
+   {
+    "q": "Dilshodning nimasi og'riyapti?",
+    "options": [
+     "Boshi",
+     "Tomog'i",
+     "Tishi"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Dorini qanday ishlatish kerak?",
+    "options": [
+     "Kuniga uch marta, ovqatdan keyin",
+     "Kuniga bir marta, ertalab",
+     "Faqat kechasi"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "U qaysi dorini oldi?",
+    "options": [
+     "Eng qimmatini",
+     "Hech narsa olmadi",
+     "Arzonroq mahalliysini"
+    ],
+    "answer": 2
+   }
+  ]
+ },
+ {
+  "id": "neighbour-noise",
+  "title": "Qo'shni eshik qoqdi",
+  "emoji": "🚪",
+  "place": "Ko'p qavatli uy",
+  "level": 2,
+  "speakers": [
+   {
+    "id": "A",
+    "name": "Соседка",
+    "voice": "a"
+   },
+   {
+    "id": "B",
+    "name": "Тимур",
+    "voice": "b"
+   }
+  ],
+  "lines": [
+   {
+    "speaker": "A",
+    "ru": "До́брый ве́чер. Я сни́зу, из двена́дцатой.",
+    "uz": "Xayrli kech. Men pastdanman, o'n ikkinchidan."
+   },
+   {
+    "speaker": "B",
+    "ru": "Здра́сьте. Что-то случи́лось?",
+    "uz": "Assalomu alaykum. Biror narsa bo'ldimi?"
+   },
+   {
+    "speaker": "A",
+    "ru": "Вы не могли́ бы сде́лать му́зыку поти́ше?",
+    "uz": "Musiqani pasaytira olmaysizmi?"
+   },
+   {
+    "speaker": "B",
+    "ru": "Ой, извини́те! Ва́ще не заме́тил, что так гро́мко.",
+    "uz": "Voy, kechirasiz! Bunchalik balandligini umuman sezmabman."
+   },
+   {
+    "speaker": "A",
+    "ru": "Про́сто у меня́ ребёнок спит.",
+    "uz": "Bolam uxlayapti-da."
+   },
+   {
+    "speaker": "B",
+    "ru": "Всё, всё, уже́ выключа́ю.",
+    "uz": "Bo'ldi, bo'ldi, o'chiryapman."
+   },
+   {
+    "speaker": "A",
+    "ru": "Спаси́бо за понима́ние.",
+    "uz": "Tushunganingiz uchun rahmat."
+   },
+   {
+    "speaker": "B",
+    "ru": "Да не за что. Споко́йной но́чи!",
+    "uz": "Arzimaydi. Xayrli tun!"
+   }
+  ],
+  "phrases": [
+   {
+    "ru": "Вы не могли́ бы сде́лать му́зыку поти́ше?",
+    "uz": "Musiqani pasaytira olmaysizmi?"
+   },
+   {
+    "ru": "Про́сто у меня́ ребёнок спит",
+    "uz": "Bolam uxlayapti-da"
+   },
+   {
+    "ru": "Спаси́бо за понима́ние",
+    "uz": "Tushunganingiz uchun rahmat"
+   }
+  ],
+  "reduced": [
+   {
+    "form": "ваще",
+    "full": "вообще́",
+    "example": "Ва́ще не заме́тил.",
+    "uz": "«Вообще» — umuman. Yoshlar «ваще!» ni «zo'r!» ma'nosida ham aytadi."
+   }
+  ],
+  "quiz": [
+   {
+    "q": "Qo'shni nega keldi?",
+    "options": [
+     "Tuz so'rab",
+     "Musiqa baland edi",
+     "Tanishgani"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Uning uyida kim uxlayapti?",
+    "options": [
+     "Eri",
+     "Buvisi",
+     "Bolasi"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Temur nima qildi?",
+    "options": [
+     "Musiqani o'chirdi",
+     "Bahslashdi",
+     "Eshikni yopib oldi"
+    ],
+    "answer": 0
+   }
+  ]
+ },
+ {
+  "id": "lost-tourist",
+  "title": "Adashib qolgan sayyoh",
+  "emoji": "🗺️",
+  "place": "Registon yaqini, Samarqand",
+  "level": 1,
+  "speakers": [
+   {
+    "id": "B",
+    "name": "Турист",
+    "voice": "b"
+   },
+   {
+    "id": "A",
+    "name": "Зарина",
+    "voice": "a"
+   }
+  ],
+  "lines": [
+   {
+    "speaker": "B",
+    "ru": "Извини́те, вы не подска́жете, как пройти́ к Региста́ну?",
+    "uz": "Kechirasiz, Registonga qanday borishni aytib yubormaysizmi?"
+   },
+   {
+    "speaker": "A",
+    "ru": "Да тут ря́дом! Пря́мо и пото́м нале́во.",
+    "uz": "Shu yerda, yaqin! To'g'riga, keyin chapga."
+   },
+   {
+    "speaker": "B",
+    "ru": "А далеко́ пешко́м?",
+    "uz": "Piyoda uzoqmi?"
+   },
+   {
+    "speaker": "A",
+    "ru": "Мину́т де́сять, не бо́льше.",
+    "uz": "O'n daqiqacha, ko'p emas."
+   },
+   {
+    "speaker": "B",
+    "ru": "Отли́чно. А где там мо́жно вку́сно пое́сть?",
+    "uz": "Zo'r. U yerda qayerda mazali ovqat yesa bo'ladi?"
+   },
+   {
+    "speaker": "A",
+    "ru": "Во́зле пло́щади есть чайхана́. Плов — па́льчики обли́жешь!",
+    "uz": "Maydon yonida choyxona bor. Palovi — barmog'ingni yalaysan!"
+   },
+   {
+    "speaker": "B",
+    "ru": "Паси́б большо́е! Вы о́чень помогли́.",
+    "uz": "Katta rahmat! Juda yordam berdingiz."
+   },
+   {
+    "speaker": "A",
+    "ru": "Да пожа́луйста! Хоро́шей прогу́лки.",
+    "uz": "Arzimaydi! Yaxshi sayr qiling."
+   }
+  ],
+  "phrases": [
+   {
+    "ru": "Как пройти́ к Региста́ну?",
+    "uz": "Registonga qanday boriladi?"
+   },
+   {
+    "ru": "Пря́мо и пото́м нале́во",
+    "uz": "To'g'riga, keyin chapga"
+   },
+   {
+    "ru": "па́льчики обли́жешь",
+    "uz": "barmog'ingni yalaysan (juda mazali)"
+   }
+  ],
+  "reduced": [
+   {
+    "form": "пасиб",
+    "full": "спаси́бо",
+    "example": "Паси́б большо́е!",
+    "uz": "Tez va iliq aytilgan «спасибо». Yozishmalarda ham ko'p uchraydi."
+   }
+  ],
+  "quiz": [
+   {
+    "q": "Sayyoh qayerni qidiryapti?",
+    "options": [
+     "Registonni",
+     "Vokzalni",
+     "Mehmonxonani"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Qancha yurish kerak?",
+    "options": [
+     "Yarim soat",
+     "O'n daqiqa",
+     "Bir soat"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Zarina ovqat uchun nimani tavsiya qildi?",
+    "options": [
+     "Restoranni",
+     "Bozorni",
+     "Choyxonani"
+    ],
+    "answer": 2
+   }
+  ]
+ },
+ {
+  "id": "birthday-plan",
+  "title": "Tug'ilgan kun rejasi",
+  "emoji": "🎂",
+  "place": "Telefon suhbati",
+  "level": 2,
+  "speakers": [
+   {
+    "id": "A",
+    "name": "Катя",
+    "voice": "a"
+   },
+   {
+    "id": "B",
+    "name": "Жасур",
+    "voice": "b"
+   }
+  ],
+  "lines": [
+   {
+    "speaker": "A",
+    "ru": "Приве́т! Ты по́мнишь, что в суббо́ту у Ди́мы дню́ха?",
+    "uz": "Salom! Shanba kuni Dimaning tug'ilgan kuni ekani esingdami?"
+   },
+   {
+    "speaker": "B",
+    "ru": "То́чно! А что да́рим?",
+    "uz": "To'g'ri! Nima sovg'a qilamiz?"
+   },
+   {
+    "speaker": "A",
+    "ru": "Дава́й ски́немся на нау́шники. Он давно́ хоте́л.",
+    "uz": "Kel, quloqchinga pul yig'aylik. Anchadan beri xohlagan."
+   },
+   {
+    "speaker": "B",
+    "ru": "Норм иде́я. По ско́лько?",
+    "uz": "Zo'r fikr. Qanchadan?"
+   },
+   {
+    "speaker": "A",
+    "ru": "Нас пя́теро, по пятьсо́т выхо́дит.",
+    "uz": "Beshtamiz, besh yuzdan to'g'ri kelyapti."
+   },
+   {
+    "speaker": "B",
+    "ru": "Дава́й. А торт кто зака́жет?",
+    "uz": "Bo'pti. Tortni kim buyurtma qiladi?"
+   },
+   {
+    "speaker": "A",
+    "ru": "Торт на мне. А ты забери́ ша́рики.",
+    "uz": "Tort mendan. Sen sharlarni olib kel."
+   },
+   {
+    "speaker": "B",
+    "ru": "Замётано! До суббо́ты.",
+    "uz": "Kelishdik! Shanbagacha."
+   }
+  ],
+  "phrases": [
+   {
+    "ru": "А что да́рим?",
+    "uz": "Nima sovg'a qilamiz?"
+   },
+   {
+    "ru": "Дава́й ски́немся",
+    "uz": "Kel, pul yig'aylik"
+   },
+   {
+    "ru": "Торт на мне",
+    "uz": "Tort mendan"
+   }
+  ],
+  "reduced": [
+   {
+    "form": "днюха",
+    "full": "день рожде́ния",
+    "example": "В суббо́ту у Ди́мы дню́ха.",
+    "uz": "«Tug'ilgan kun» ning yoshlar tilidagi nomi."
+   },
+   {
+    "form": "норм",
+    "full": "норма́льно",
+    "example": "Норм иде́я.",
+    "uz": "«Нормально» ning qisqasi: yaxshi, bo'ladi. Asosan yozishma va do'stlar orasida."
+   }
+  ],
+  "quiz": [
+   {
+    "q": "Dimaga nima sovg'a qilishadi?",
+    "options": [
+     "Soat",
+     "Quloqchin",
+     "Kitob"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Har kim qanchadan qo'shadi?",
+    "options": [
+     "Besh yuzdan",
+     "Mingdan",
+     "Yuzdan"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Jasur nima qiladi?",
+    "options": [
+     "Tort buyurtma qiladi",
+     "Dimani olib keladi",
+     "Sharlarni olib keladi"
+    ],
+    "answer": 2
+   }
+  ]
+ },
+ {
+  "id": "dacha",
+  "title": "Dachada shashlik",
+  "emoji": "🍢",
+  "place": "Dacha, Moskva yaqini",
+  "level": 2,
+  "speakers": [
+   {
+    "id": "B",
+    "name": "Серёга",
+    "voice": "b"
+   },
+   {
+    "id": "A",
+    "name": "Нилуфар",
+    "voice": "a"
+   }
+  ],
+  "lines": [
+   {
+    "speaker": "B",
+    "ru": "О, прие́хали! Заходи́те, мя́со уже́ марину́ется.",
+    "uz": "O, kelishdi! Kiring, go'sht marinadda turibdi."
+   },
+   {
+    "speaker": "A",
+    "ru": "Приве́т! Мы о́вощи привезли́ и лепёшки.",
+    "uz": "Salom! Sabzavot va non olib keldik."
+   },
+   {
+    "speaker": "B",
+    "ru": "Вот э́то да! Настоя́щие узбе́кские?",
+    "uz": "Voy-bo'! Haqiqiy o'zbekchami?"
+   },
+   {
+    "speaker": "A",
+    "ru": "Ага́, ма́ма сама́ пекла́.",
+    "uz": "Ha, oyim o'zlari yopganlar."
+   },
+   {
+    "speaker": "B",
+    "ru": "Су́пер. Е́сли дождя́ не бу́дет, посиди́м на у́лице.",
+    "uz": "Zo'r. Yomg'ir yog'masa, tashqarida o'tiramiz."
+   },
+   {
+    "speaker": "A",
+    "ru": "А е́сли бу́дет?",
+    "uz": "Yog'sa-chi?"
+   },
+   {
+    "speaker": "B",
+    "ru": "Тогда́ на вера́нде. Слышь, помоги́ накры́ть на стол.",
+    "uz": "Unda verandada. Menga qara, dasturxon yozishga yordam ber."
+   },
+   {
+    "speaker": "A",
+    "ru": "Дава́й. Где у вас таре́лки?",
+    "uz": "Bo'pti. Tarelkalar qayerda?"
+   }
+  ],
+  "phrases": [
+   {
+    "ru": "мя́со уже́ марину́ется",
+    "uz": "go'sht allaqachon marinadda"
+   },
+   {
+    "ru": "Е́сли дождя́ не бу́дет, посиди́м на у́лице",
+    "uz": "Yomg'ir yog'masa, tashqarida o'tiramiz"
+   },
+   {
+    "ru": "помоги́ накры́ть на стол",
+    "uz": "dasturxon yozishga yordam ber"
+   }
+  ],
+  "reduced": [
+   {
+    "form": "ага",
+    "full": "да",
+    "example": "Ага́, ма́ма сама́ пекла́.",
+    "uz": "Norasmiy «ha». Ohangiga qarab kinoya ham bo'lishi mumkin: «Ага, конечно»."
+   },
+   {
+    "form": "вот это да",
+    "full": "как здо́рово, удиви́тельно",
+    "example": "Вот э́то да! Настоя́щие узбе́кские?",
+    "uz": "«Voy-bo'!» — hayrat va qoyil qolish."
+   },
+   {
+    "form": "слышь",
+    "full": "слы́шишь, послу́шай",
+    "example": "Слышь, помоги́ накры́ть на стол.",
+    "uz": "«Menga qara». Faqat juda yaqin odamga — begonaga qo'pol eshitiladi."
+   }
+  ],
+  "quiz": [
+   {
+    "q": "Mehmonlar nima olib kelishdi?",
+    "options": [
+     "Go'sht",
+     "Sabzavot va non",
+     "Ichimlik"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Yomg'ir yog'sa, qayerda o'tirishadi?",
+    "options": [
+     "Uyga qaytishadi",
+     "Mashinada",
+     "Verandada"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Seryoga Nilufardan nima so'radi?",
+    "options": [
+     "Dasturxon yozishga yordam",
+     "Go'sht pishirishni",
+     "Suv olib kelishni"
+    ],
+    "answer": 0
+   }
+  ]
+ },
+ {
+  "id": "late-colleague",
+  "title": "Kechikkan hamkasb",
+  "emoji": "🏃",
+  "place": "Ofis",
+  "level": 1,
+  "speakers": [
+   {
+    "id": "A",
+    "name": "Начальница",
+    "voice": "a"
+   },
+   {
+    "id": "B",
+    "name": "Олег",
+    "voice": "b"
+   }
+  ],
+  "lines": [
+   {
+    "speaker": "A",
+    "ru": "Оле́г, планёрка начала́сь два́дцать мину́т наза́д.",
+    "uz": "Oleg, yig'ilish yigirma daqiqa oldin boshlandi."
+   },
+   {
+    "speaker": "B",
+    "ru": "Извини́те, что опозда́л. Попа́л в про́бку.",
+    "uz": "Kechikkanim uchun uzr. Tirbandlikka tushib qoldim."
+   },
+   {
+    "speaker": "A",
+    "ru": "Опя́ть про́бка? Уже́ тре́тий раз за неде́лю.",
+    "uz": "Yana tirbandlikmi? Bir haftada uchinchi marta."
+   },
+   {
+    "speaker": "B",
+    "ru": "Че́стное сло́во! На мосту́ ава́рия была́.",
+    "uz": "Rost so'zim! Ko'prikda avariya bo'lgan ekan."
+   },
+   {
+    "speaker": "A",
+    "ru": "Мог бы хоть позвони́ть.",
+    "uz": "Hech bo'lmasa qo'ng'iroq qilsang bo'lardi."
+   },
+   {
+    "speaker": "B",
+    "ru": "Телефо́н сел. Бо́льше не повтори́тся.",
+    "uz": "Telefon o'chib qoldi. Boshqa takrorlanmaydi."
+   },
+   {
+    "speaker": "A",
+    "ru": "Ну смотри́. Сади́сь, расска́зывай про отчёт.",
+    "uz": "Qara-ya. O'tir, hisobot haqida gapir."
+   }
+  ],
+  "phrases": [
+   {
+    "ru": "Попа́л в про́бку",
+    "uz": "Tirbandlikka tushib qoldim"
+   },
+   {
+    "ru": "Бо́льше не повтори́тся",
+    "uz": "Boshqa takrorlanmaydi"
+   },
+   {
+    "ru": "Мог бы хоть позвони́ть",
+    "uz": "Hech bo'lmasa qo'ng'iroq qilsang bo'lardi"
+   }
+  ],
+  "reduced": [
+   {
+    "form": "планёрка",
+    "full": "рабо́чее совеща́ние",
+    "example": "Планёрка начала́сь два́дцать мину́т наза́д.",
+    "uz": "Ishxonadagi qisqa kundalik yig'ilish — jonli tilda shunday deyiladi."
+   },
+   {
+    "form": "ну смотри",
+    "full": "я тебя́ предупреди́ла",
+    "example": "Ну смотри́. Сади́сь.",
+    "uz": "«Qara-ya, ogohlantirdim» — yumshoq tanbeh."
+   }
+  ],
+  "quiz": [
+   {
+    "q": "Oleg qancha kechikdi?",
+    "options": [
+     "Yigirma daqiqa",
+     "Bir soat",
+     "Besh daqiqa"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "U nega kechikdi?",
+    "options": [
+     "Uxlab qolgan",
+     "Avariya tufayli tirbandlik",
+     "Avtobus kelmagan"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Nega qo'ng'iroq qilmadi?",
+    "options": [
+     "Unutgan",
+     "Raqamni bilmagan",
+     "Telefoni o'chib qolgan"
+    ],
+    "answer": 2
+   }
+  ]
+ },
+ {
+  "id": "clinic-call",
+  "title": "Qabulga yozilish",
+  "emoji": "📞",
+  "place": "Poliklinika, telefon",
+  "level": 1,
+  "speakers": [
+   {
+    "id": "A",
+    "name": "Регистратура",
+    "voice": "a"
+   },
+   {
+    "id": "B",
+    "name": "Фарход",
+    "voice": "b"
+   }
+  ],
+  "lines": [
+   {
+    "speaker": "A",
+    "ru": "Поликли́ника, слу́шаю вас.",
+    "uz": "Poliklinika, eshitaman."
+   },
+   {
+    "speaker": "B",
+    "ru": "Здра́вствуйте. Мо́жно записа́ться к зубно́му?",
+    "uz": "Assalomu alaykum. Tish shifokoriga yozilsa bo'ladimi?"
+   },
+   {
+    "speaker": "A",
+    "ru": "О́страя боль и́ли на осмо́тр?",
+    "uz": "O'tkir og'riqmi yoki ko'rikkami?"
+   },
+   {
+    "speaker": "B",
+    "ru": "Боли́т, но терпе́ть мо́жно.",
+    "uz": "Og'riyapti, lekin chidasa bo'ladi."
+   },
+   {
+    "speaker": "A",
+    "ru": "Есть за́втра в де́сять и в четве́рг в три.",
+    "uz": "Ertaga o'nda va payshanba kuni uchda bor."
+   },
+   {
+    "speaker": "B",
+    "ru": "Дава́йте за́втра. Что взять с собо́й?",
+    "uz": "Ertaga bo'la qolsin. Nima olib kelay?"
+   },
+   {
+    "speaker": "A",
+    "ru": "Па́спорт и по́лис. Ва́ша фами́лия?",
+    "uz": "Pasport va polis. Familiyangiz?"
+   },
+   {
+    "speaker": "B",
+    "ru": "Кари́мов. Че́рез «К». Спаси́бо!",
+    "uz": "Karimov. «K» bilan. Rahmat!"
+   }
+  ],
+  "phrases": [
+   {
+    "ru": "Мо́жно записа́ться к зубно́му?",
+    "uz": "Tish shifokoriga yozilsa bo'ladimi?"
+   },
+   {
+    "ru": "терпе́ть мо́жно",
+    "uz": "chidasa bo'ladi"
+   },
+   {
+    "ru": "Что взять с собо́й?",
+    "uz": "O'zim bilan nima olay?"
+   }
+  ],
+  "reduced": [
+   {
+    "form": "зубной",
+    "full": "стомато́лог",
+    "example": "Мо́жно записа́ться к зубно́му?",
+    "uz": "«Зубной врач» ning qisqasi. «Врач» so'zi tushib qoladi."
+   }
+  ],
+  "quiz": [
+   {
+    "q": "Farhod qaysi shifokorga yozildi?",
+    "options": [
+     "Tish shifokoriga",
+     "Ko'z shifokoriga",
+     "Terapevtga"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "U qachon boradi?",
+    "options": [
+     "Payshanba uchda",
+     "Ertaga o'nda",
+     "Bugun kechqurun"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Nima olib borish kerak?",
+    "options": [
+     "Pul va karta",
+     "Hech narsa",
+     "Pasport va polis"
+    ],
+    "answer": 2
+   }
+  ]
+ },
+ {
+  "id": "make-peace",
+  "title": "Yarashib olamiz",
+  "emoji": "🫂",
+  "place": "Uy",
+  "level": 3,
+  "speakers": [
+   {
+    "id": "A",
+    "name": "Света",
+    "voice": "a"
+   },
+   {
+    "id": "B",
+    "name": "Паша",
+    "voice": "b"
+   }
+  ],
+  "lines": [
+   {
+    "speaker": "B",
+    "ru": "Свет, ты чего́ молчи́шь? Оби́делась?",
+    "uz": "Sveta, nega jimsan? Xafa bo'ldingmi?"
+   },
+   {
+    "speaker": "A",
+    "ru": "А ты как ду́маешь?",
+    "uz": "O'zing nima deb o'ylaysan?"
+   },
+   {
+    "speaker": "B",
+    "ru": "Ну прости́. Я был непра́в, погорячи́лся.",
+    "uz": "Kechir. Nohaq edim, qizishib ketdim."
+   },
+   {
+    "speaker": "A",
+    "ru": "Ты да́же не дослу́шал меня́!",
+    "uz": "Gapimni oxirigacha eshitmading ham!"
+   },
+   {
+    "speaker": "B",
+    "ru": "Зна́ю. Ти́па уста́л на рабо́те, но э́то не оправда́ние.",
+    "uz": "Bilaman. Ishda charchagandim, lekin bu bahona emas."
+   },
+   {
+    "speaker": "A",
+    "ru": "Ла́дно. Прое́хали.",
+    "uz": "Mayli. O'tdi-ketdi."
+   },
+   {
+    "speaker": "B",
+    "ru": "Мир? Дава́й чай попьём.",
+    "uz": "Yarashdikmi? Kel, choy ichaylik."
+   },
+   {
+    "speaker": "A",
+    "ru": "Мир. Пора́ уже́ у́жинать, вообще́-то.",
+    "uz": "Yarashdik. Aslida, kechki ovqat vaqti bo'ldi."
+   }
+  ],
+  "phrases": [
+   {
+    "ru": "Я был непра́в",
+    "uz": "Men nohaq edim"
+   },
+   {
+    "ru": "Ты да́же не дослу́шал меня́",
+    "uz": "Gapimni oxirigacha eshitmading ham"
+   },
+   {
+    "ru": "Прое́хали",
+    "uz": "O'tdi-ketdi, unutdik"
+   }
+  ],
+  "reduced": [
+   {
+    "form": "типа",
+    "full": "вро́де, как бу́дто",
+    "example": "Ти́па уста́л на рабо́те.",
+    "uz": "«Go'yo, shunaqasi» — yoshlar nutqidagi to'ldiruvchi so'z. Ko'p ishlatmang."
+   },
+   {
+    "form": "проехали",
+    "full": "забу́дем об э́том",
+    "example": "Ла́дно. Прое́хали.",
+    "uz": "«O'tdi-ketdi» — mavzuni yopish."
+   },
+   {
+    "form": "ты чего",
+    "full": "почему́ ты, что с тобо́й",
+    "example": "Ты чего́ молчи́шь?",
+    "uz": "«Senga nima bo'ldi, nega?» — «почему» o'rniga."
+   }
+  ],
+  "quiz": [
+   {
+    "q": "Pasha nega uzr so'rayapti?",
+    "options": [
+     "Gapni oxirigacha eshitmagan",
+     "Kech kelgan",
+     "Tuxum sindirgan"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "«Проехали» bu yerda nima degani?",
+    "options": [
+     "Bekatdan o'tib ketdik",
+     "O'tdi-ketdi, unutdik",
+     "Yo'lga chiqdik"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Oxiri nima bilan tugadi?",
+    "options": [
+     "Sveta ketib qoldi",
+     "Yana janjal",
+     "Yarashishdi"
+    ],
+    "answer": 2
+   }
+  ]
+ },
+ {
+  "id": "metro",
+  "title": "Metroda",
+  "emoji": "🚇",
+  "place": "Moskva metrosi",
+  "level": 1,
+  "speakers": [
+   {
+    "id": "B",
+    "name": "Акмаль",
+    "voice": "b"
+   },
+   {
+    "id": "A",
+    "name": "Пассажирка",
+    "voice": "a"
+   }
+  ],
+  "lines": [
+   {
+    "speaker": "B",
+    "ru": "Извини́те, э́та ве́тка идёт до Комсомо́льской?",
+    "uz": "Kechirasiz, bu yo'nalish Komsomolskayagacha boradimi?"
+   },
+   {
+    "speaker": "A",
+    "ru": "Нет, вам нужна́ кра́сная. На́до сде́лать переса́дку.",
+    "uz": "Yo'q, sizga qizili kerak. Boshqa liniyaga o'tishingiz kerak."
+   },
+   {
+    "speaker": "B",
+    "ru": "А где пересе́сть?",
+    "uz": "Qayerda o'tiraman?"
+   },
+   {
+    "speaker": "A",
+    "ru": "На сле́дующей. Пото́м вверх по эскала́тору.",
+    "uz": "Keyingisida. Keyin eskalatorda yuqoriga."
+   },
+   {
+    "speaker": "B",
+    "ru": "Я́сно. А пото́м ско́лько остано́вок?",
+    "uz": "Tushunarli. Keyin nechta bekat?"
+   },
+   {
+    "speaker": "A",
+    "ru": "Кажи́сь, три. Там объя́вят.",
+    "uz": "Uchta shekilli. U yerda e'lon qilishadi."
+   },
+   {
+    "speaker": "B",
+    "ru": "Спаси́бо. Вы на сле́дующей выхо́дите?",
+    "uz": "Rahmat. Keyingisida tushasizmi?"
+   },
+   {
+    "speaker": "A",
+    "ru": "Да, пойдёмте, я покажу́.",
+    "uz": "Ha, yuring, ko'rsataman."
+   }
+  ],
+  "phrases": [
+   {
+    "ru": "На́до сде́лать переса́дку",
+    "uz": "Boshqa liniyaga o'tish kerak"
+   },
+   {
+    "ru": "А пото́м ско́лько остано́вок?",
+    "uz": "Keyin nechta bekat?"
+   },
+   {
+    "ru": "Вы на сле́дующей выхо́дите?",
+    "uz": "Keyingisida tushasizmi?"
+   }
+  ],
+  "reduced": [
+   {
+    "form": "кажись",
+    "full": "ка́жется",
+    "example": "Кажи́сь, три.",
+    "uz": "«Кажется» ning so'zlashuvdagi shakli — «shekilli»."
+   },
+   {
+    "form": "ясно",
+    "full": "мне всё я́сно",
+    "example": "Я́сно. А пото́м ско́лько остано́вок?",
+    "uz": "«Tushunarli» — «понятно» bilan bir xil."
+   }
+  ],
+  "quiz": [
+   {
+    "q": "Akmal qaysi liniyaga o'tishi kerak?",
+    "options": [
+     "Qizil",
+     "Yashil",
+     "Ko'k"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "U qayerda o'tiradi?",
+    "options": [
+     "Oxirgi bekatda",
+     "Keyingi bekatda",
+     "Shu bekatda"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Ayol qanday yordam berdi?",
+    "options": [
+     "Xarita berdi",
+     "Taksi chaqirdi",
+     "Birga borib ko'rsatadi"
+    ],
+    "answer": 2
+   }
+  ]
+ },
+ {
+  "id": "airport",
+  "title": "Aeroportda bagaj",
+  "emoji": "🛄",
+  "place": "Aeroport, Qozon",
+  "level": 2,
+  "speakers": [
+   {
+    "id": "B",
+    "name": "Сотрудник",
+    "voice": "b"
+   },
+   {
+    "id": "A",
+    "name": "Гульнора",
+    "voice": "a"
+   }
+  ],
+  "lines": [
+   {
+    "speaker": "A",
+    "ru": "Здра́вствуйте, мой чемода́н не прилете́л.",
+    "uz": "Assalomu alaykum, chamadonim kelmadi."
+   },
+   {
+    "speaker": "B",
+    "ru": "Каки́м ре́йсом вы лете́ли?",
+    "uz": "Qaysi reysda uchdingiz?"
+   },
+   {
+    "speaker": "A",
+    "ru": "Из Ташке́нта, у́тренним. Вот би́рка.",
+    "uz": "Toshkentdan, ertalabkisida. Mana yorlig'i."
+   },
+   {
+    "speaker": "B",
+    "ru": "Так, щас-щас, прове́рю. Како́го он цве́та?",
+    "uz": "Xo'sh, hozir-hozir, tekshiraman. Rangi qanday?"
+   },
+   {
+    "speaker": "A",
+    "ru": "Чёрный, с кра́сной ле́нтой на ру́чке.",
+    "uz": "Qora, dastasida qizil lenta bor."
+   },
+   {
+    "speaker": "B",
+    "ru": "Нашёл. Он оста́лся в Москве́, привезу́т за́втра.",
+    "uz": "Topdim. Moskvada qolib ketibdi, ertaga olib kelishadi."
+   },
+   {
+    "speaker": "A",
+    "ru": "А куда́ его́ доста́вят?",
+    "uz": "Qayerga yetkazib berishadi?"
+   },
+   {
+    "speaker": "B",
+    "ru": "Пря́мо в гости́ницу. Запо́лните вот э́ту фо́рму.",
+    "uz": "To'g'ri mehmonxonaga. Mana bu blankni to'ldiring."
+   }
+  ],
+  "phrases": [
+   {
+    "ru": "мой чемода́н не прилете́л",
+    "uz": "chamadonim kelmadi"
+   },
+   {
+    "ru": "Каки́м ре́йсом вы лете́ли?",
+    "uz": "Qaysi reysda uchdingiz?"
+   },
+   {
+    "ru": "Запо́лните вот э́ту фо́рму",
+    "uz": "Mana bu blankni to'ldiring"
+   }
+  ],
+  "reduced": [
+   {
+    "form": "щас-щас",
+    "full": "сейча́с, одну́ мину́ту",
+    "example": "Щас-щас, прове́рю.",
+    "uz": "Takrorlansa — «hozir, bir daqiqa sabr qiling»."
+   },
+   {
+    "form": "так",
+    "full": "ита́к, хорошо́",
+    "example": "Так, щас прове́рю.",
+    "uz": "Gap boshida «xo'sh» — o'ylash yoki ishga kirishish belgisi."
+   }
+  ],
+  "quiz": [
+   {
+    "q": "Gulnoraning muammosi nima?",
+    "options": [
+     "Reysga kechikdi",
+     "Chamadoni kelmadi",
+     "Pasporti yo'q"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Chamadon qayerda qolib ketibdi?",
+    "options": [
+     "Moskvada",
+     "Toshkentda",
+     "Samolyotda"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Uni qayerga olib kelishadi?",
+    "options": [
+     "Aeroportga",
+     "Uyiga",
+     "Mehmonxonaga"
+    ],
+    "answer": 2
+   }
+  ]
+ },
+ {
+  "id": "moving-day",
+  "title": "Ko'chib o'tish kuni",
+  "emoji": "📦",
+  "place": "Yangi kvartira",
+  "level": 2,
+  "speakers": [
+   {
+    "id": "A",
+    "name": "Лена",
+    "voice": "a"
+   },
+   {
+    "id": "B",
+    "name": "Ботир",
+    "voice": "b"
+   }
+  ],
+  "lines": [
+   {
+    "speaker": "A",
+    "ru": "Боти́р, коро́бки с посу́дой неси́ на ку́хню.",
+    "uz": "Botir, idishli qutilarni oshxonaga olib bor."
+   },
+   {
+    "speaker": "B",
+    "ru": "Оке́й. А дива́н куда́?",
+    "uz": "Bo'pti. Divan qayerga?"
+   },
+   {
+    "speaker": "A",
+    "ru": "К окну́. То́лько осторо́жно, там но́жка сло́мана.",
+    "uz": "Deraza oldiga. Faqat ehtiyot bo'l, oyog'i singan."
+   },
+   {
+    "speaker": "B",
+    "ru": "Тяжёлый, зара́за! Дай передохну́.",
+    "uz": "Og'ir ekan, la'nati! Nafasimni rostlay."
+   },
+   {
+    "speaker": "A",
+    "ru": "Че́рез час прие́дет ма́стер за интерне́том.",
+    "uz": "Bir soatdan keyin internet ustasi keladi."
+   },
+   {
+    "speaker": "B",
+    "ru": "Тогда́ дава́й снача́ла переку́сим.",
+    "uz": "Unda kel, avval tamaddi qilaylik."
+   },
+   {
+    "speaker": "A",
+    "ru": "Я пи́ццу заказа́ла полчаса́ наза́д.",
+    "uz": "Yarim soat oldin pitsa buyurtma qildim."
+   },
+   {
+    "speaker": "B",
+    "ru": "Ну ты даёшь! Лу́чшая!",
+    "uz": "Qoyilsan-da! Eng zo'risan!"
+   }
+  ],
+  "phrases": [
+   {
+    "ru": "А дива́н куда́?",
+    "uz": "Divan qayerga?"
+   },
+   {
+    "ru": "Дай передохну́",
+    "uz": "Nafasimni rostlay"
+   },
+   {
+    "ru": "Ну ты даёшь!",
+    "uz": "Qoyilsan-da!"
+   }
+  ],
+  "reduced": [
+   {
+    "form": "окей",
+    "full": "хорошо́",
+    "example": "Оке́й. А дива́н куда́?",
+    "uz": "Ingliz tilidan kirgan «OK» — rus tilida ham juda odatiy."
+   },
+   {
+    "form": "ну ты даёшь",
+    "full": "ты меня́ удиви́л(а)",
+    "example": "Ну ты даёшь! Лу́чшая!",
+    "uz": "«Qoyil!» — hayrat, maqtov yoki yengil hazil."
+   }
+  ],
+  "quiz": [
+   {
+    "q": "Divanni qayerga qo'yishadi?",
+    "options": [
+     "Eshik oldiga",
+     "Deraza oldiga",
+     "Oshxonaga"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Bir soatdan keyin kim keladi?",
+    "options": [
+     "Internet ustasi",
+     "Uy egasi",
+     "Do'stlari"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Lena yarim soat oldin nima qildi?",
+    "options": [
+     "Uxladi",
+     "Divan sotib oldi",
+     "Pitsa buyurtma qildi"
+    ],
+    "answer": 2
+   }
+  ]
+ },
+ {
+  "id": "clothes",
+  "title": "Kiyim tanlaymiz",
+  "emoji": "👗",
+  "place": "Kiyim do'koni",
+  "level": 1,
+  "speakers": [
+   {
+    "id": "A",
+    "name": "Консультант",
+    "voice": "a"
+   },
+   {
+    "id": "B",
+    "name": "Шерзод",
+    "voice": "b"
+   }
+  ],
+  "lines": [
+   {
+    "speaker": "A",
+    "ru": "Вам помо́чь и́ли вы про́сто смо́трите?",
+    "uz": "Yordam beraymi yoki shunchaki ko'ryapsizmi?"
+   },
+   {
+    "speaker": "B",
+    "ru": "Мне нужна́ ку́ртка на зи́му.",
+    "uz": "Menga qishga kurtka kerak."
+   },
+   {
+    "speaker": "A",
+    "ru": "Како́й у вас разме́р?",
+    "uz": "O'lchamingiz qanday?"
+   },
+   {
+    "speaker": "B",
+    "ru": "Пятидеся́тый, ка́жется.",
+    "uz": "Elliginchi, shekilli."
+   },
+   {
+    "speaker": "A",
+    "ru": "Вот э́та тёплая и лёгкая. Приме́рьте.",
+    "uz": "Mana bunisi issiq va yengil. Kiyib ko'ring."
+   },
+   {
+    "speaker": "B",
+    "ru": "Мне нра́вится. А в чёрном цве́те есть?",
+    "uz": "Menga yoqdi. Qora rangda bormi?"
+   },
+   {
+    "speaker": "A",
+    "ru": "Есть. И сего́дня на неё ски́дка два́дцать проце́нтов.",
+    "uz": "Bor. Bugun unga yigirma foiz chegirma."
+   },
+   {
+    "speaker": "B",
+    "ru": "Кру́то! Беру́.",
+    "uz": "Zo'r! Olaman."
+   }
+  ],
+  "phrases": [
+   {
+    "ru": "Вы про́сто смо́трите?",
+    "uz": "Shunchaki ko'ryapsizmi?"
+   },
+   {
+    "ru": "А в чёрном цве́те есть?",
+    "uz": "Qora rangda bormi?"
+   },
+   {
+    "ru": "Беру́",
+    "uz": "Olaman"
+   }
+  ],
+  "reduced": [
+   {
+    "form": "круто",
+    "full": "отли́чно",
+    "example": "Кру́то! Беру́.",
+    "uz": "«Zo'r!» — yosh-u qari ishlatadi, lekin norasmiy."
+   }
+  ],
+  "quiz": [
+   {
+    "q": "Sherzod nima qidiryapti?",
+    "options": [
+     "Qishki kurtka",
+     "Tufli",
+     "Ko'ylak"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "U qaysi rangni so'radi?",
+    "options": [
+     "Ko'k",
+     "Qora",
+     "Yashil"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Chegirma qancha?",
+    "options": [
+     "O'n foiz",
+     "Ellik foiz",
+     "Yigirma foiz"
+    ],
+    "answer": 2
+   }
+  ]
+ },
+ {
+  "id": "mountain-snow",
+  "title": "Tog'da kutilmagan qor",
+  "emoji": "🏔️",
+  "place": "Chimyon",
+  "level": 3,
+  "speakers": [
+   {
+    "id": "B",
+    "name": "Игорь",
+    "voice": "b"
+   },
+   {
+    "id": "A",
+    "name": "Севара",
+    "voice": "a"
+   }
+  ],
+  "lines": [
+   {
+    "speaker": "A",
+    "ru": "Смотри́, снег пошёл! В апре́ле!",
+    "uz": "Qara, qor yog'a boshladi! Aprelda!"
+   },
+   {
+    "speaker": "B",
+    "ru": "На́до бы́ло ку́ртки взять.",
+    "uz": "Kurtka olish kerak edi."
+   },
+   {
+    "speaker": "A",
+    "ru": "Я же говори́ла, в гора́х пого́да меня́ется.",
+    "uz": "Aytgandim-ku, tog'da ob-havo o'zgaradi deb."
+   },
+   {
+    "speaker": "B",
+    "ru": "Говори́ла, говори́ла. Капе́ц как хо́лодно!",
+    "uz": "Aytganding, aytganding. Dahshat sovuq-ku!"
+   },
+   {
+    "speaker": "A",
+    "ru": "Дава́й спу́стимся в кафе́, согре́емся.",
+    "uz": "Kel, kafega tushib isinamiz."
+   },
+   {
+    "speaker": "B",
+    "ru": "А кана́тка ещё рабо́тает?",
+    "uz": "Kanat yo'li hali ishlayaptimi?"
+   },
+   {
+    "speaker": "A",
+    "ru": "До пяти́. Успе́ем, е́сли поторо́пимся.",
+    "uz": "Beshgacha. Shoshilsak ulguramiz."
+   },
+   {
+    "speaker": "B",
+    "ru": "Погна́ли! Ста́влю чай с лимо́ном.",
+    "uz": "Ketdik! Limonli choy mendan."
+   }
+  ],
+  "phrases": [
+   {
+    "ru": "На́до бы́ло ку́ртки взять",
+    "uz": "Kurtka olish kerak edi"
+   },
+   {
+    "ru": "Я же говори́ла",
+    "uz": "Aytgandim-ku"
+   },
+   {
+    "ru": "Успе́ем, е́сли поторо́пимся",
+    "uz": "Shoshilsak ulguramiz"
+   }
+  ],
+  "reduced": [
+   {
+    "form": "капец",
+    "full": "у́жас, кошма́р",
+    "example": "Капе́ц как хо́лодно!",
+    "uz": "«Dahshat» — kuchli hissiyot. Yoshlar so'zi, katta yoshlilar oldida aytmang."
+   },
+   {
+    "form": "погнали",
+    "full": "пойдём, пое́хали",
+    "example": "Погна́ли! Ста́влю чай.",
+    "uz": "«Ketdik!» — quvnoq, do'stona chaqiriq."
+   }
+  ],
+  "quiz": [
+   {
+    "q": "Qor qaysi oyda yog'di?",
+    "options": [
+     "Yanvarda",
+     "Aprelda",
+     "Noyabrda"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Nimani olish kerak edi?",
+    "options": [
+     "Kurtka",
+     "Soyabon",
+     "Ovqat"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Ular qayerga tushishadi?",
+    "options": [
+     "Uyga",
+     "Mashinaga",
+     "Kafega"
+    ],
+    "answer": 2
+   }
+  ]
+ },
+ {
+  "id": "old-friend",
+  "title": "Tasodifiy uchrashuv",
+  "emoji": "😲",
+  "place": "Ko'cha, Toshkent",
+  "level": 2,
+  "speakers": [
+   {
+    "id": "B",
+    "name": "Андрей",
+    "voice": "b"
+   },
+   {
+    "id": "A",
+    "name": "Камила",
+    "voice": "a"
+   }
+  ],
+  "lines": [
+   {
+    "speaker": "B",
+    "ru": "Ками́ла? Ты, что ли? Ско́лько лет, ско́лько зим!",
+    "uz": "Kamila? Senmisan? Necha yil, necha qish!"
+   },
+   {
+    "speaker": "A",
+    "ru": "Андрю́ха! Вот так встре́ча! Ты где пропада́л?",
+    "uz": "Andryuxa! Qanday uchrashuv! Qayerlarda yurding?"
+   },
+   {
+    "speaker": "B",
+    "ru": "Я три го́да был в Пи́тере. Верну́лся в ма́е.",
+    "uz": "Uch yil Piterda edim. Mayda qaytdim."
+   },
+   {
+    "speaker": "A",
+    "ru": "И как там? Не хо́лодно бы́ло?",
+    "uz": "U yer qalay? Sovuq emasmidi?"
+   },
+   {
+    "speaker": "B",
+    "ru": "Норма́льно, привы́к. А ты как?",
+    "uz": "Yaxshi, ko'nikdim. O'zing-chi?"
+   },
+   {
+    "speaker": "A",
+    "ru": "Да потихо́ньку. За́муж вы́шла, до́чке два го́да.",
+    "uz": "Asta-sekin. Turmushga chiqdim, qizim ikki yoshda."
+   },
+   {
+    "speaker": "B",
+    "ru": "Ничего́ себе́! Поздравля́ю!",
+    "uz": "Voy-bo'! Tabriklayman!"
+   },
+   {
+    "speaker": "A",
+    "ru": "Спаси́бо! Слу́шай, я бегу́. Созвони́мся?",
+    "uz": "Rahmat! Qara, shoshyapman. Telefonlashamizmi?"
+   }
+  ],
+  "phrases": [
+   {
+    "ru": "Ско́лько лет, ско́лько зим!",
+    "uz": "Necha yil, necha qish! (anchadan beri ko'rishmadik)"
+   },
+   {
+    "ru": "Да потихо́ньку",
+    "uz": "Asta-sekin, yomon emas"
+   },
+   {
+    "ru": "Созвони́мся?",
+    "uz": "Telefonlashamizmi?"
+   }
+  ],
+  "reduced": [
+   {
+    "form": "питер",
+    "full": "Санкт-Петербу́рг",
+    "example": "Я три го́да был в Пи́тере.",
+    "uz": "Peterburgning kundalik nomi — hamma shunday deydi."
+   },
+   {
+    "form": "ничего себе",
+    "full": "удиви́тельно",
+    "example": "Ничего́ себе́! Поздравля́ю!",
+    "uz": "«Voy-bo'!» — hayrat. So'zma-so'z tarjima qilmang."
+   },
+   {
+    "form": "потихоньку",
+    "full": "норма́льно, понемно́гу",
+    "example": "Да потихо́ньку.",
+    "uz": "«Qalaysan?» ga kamtarin javob: «asta-sekin, yomon emas»."
+   }
+  ],
+  "quiz": [
+   {
+    "q": "Andrey uch yil qayerda edi?",
+    "options": [
+     "Peterburgda",
+     "Moskvada",
+     "Samarqandda"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Kamilaning hayotida nima yangilik?",
+    "options": [
+     "Yangi ish topdi",
+     "Turmushga chiqdi, qizi bor",
+     "Ko'chib ketdi"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Ular nima deb kelishishdi?",
+    "options": [
+     "Ertaga uchrashishga",
+     "Kafega borishga",
+     "Telefonlashishga"
+    ],
+    "answer": 2
+   }
+  ]
+ },
+ {
+  "id": "internet-support",
+  "title": "Internet yana yo'q",
+  "emoji": "📡",
+  "place": "Telefon, qo'llab-quvvatlash xizmati",
+  "level": 2,
+  "speakers": [
+   {
+    "id": "A",
+    "name": "Оператор",
+    "voice": "a"
+   },
+   {
+    "id": "B",
+    "name": "Улугбек",
+    "voice": "b"
+   }
+  ],
+  "lines": [
+   {
+    "speaker": "A",
+    "ru": "Техподде́ржка, Мари́на. Чем могу́ помо́чь?",
+    "uz": "Texnik yordam, Marina. Qanday yordam bera olaman?"
+   },
+   {
+    "speaker": "B",
+    "ru": "У меня́ с утра́ нет интерне́та.",
+    "uz": "Ertalabdan beri internetim yo'q."
+   },
+   {
+    "speaker": "A",
+    "ru": "Ро́утер включён? Каки́е ла́мпочки горя́т?",
+    "uz": "Router yoqilganmi? Qaysi chiroqlar yonyapti?"
+   },
+   {
+    "speaker": "B",
+    "ru": "Гори́т одна́ кра́сная.",
+    "uz": "Bitta qizili yonyapti."
+   },
+   {
+    "speaker": "A",
+    "ru": "Вы́ключите его́ на мину́ту и включи́те сно́ва.",
+    "uz": "Uni bir daqiqaga o'chirib, qayta yoqing."
+   },
+   {
+    "speaker": "B",
+    "ru": "Секу́нду… О, ине́т появи́лся!",
+    "uz": "Bir soniya... O, internet paydo bo'ldi!"
+   },
+   {
+    "speaker": "A",
+    "ru": "Отли́чно. Е́сли что, звони́те.",
+    "uz": "Zo'r. Biror narsa bo'lsa, qo'ng'iroq qiling."
+   },
+   {
+    "speaker": "B",
+    "ru": "Спаси́бо, вы меня́ вы́ручили.",
+    "uz": "Rahmat, meni qutqardingiz."
+   }
+  ],
+  "phrases": [
+   {
+    "ru": "У меня́ с утра́ нет интерне́та",
+    "uz": "Ertalabdan beri internetim yo'q"
+   },
+   {
+    "ru": "Чем могу́ помо́чь?",
+    "uz": "Qanday yordam bera olaman?"
+   },
+   {
+    "ru": "вы меня́ вы́ручили",
+    "uz": "meni qutqardingiz"
+   }
+  ],
+  "reduced": [
+   {
+    "form": "инет",
+    "full": "интерне́т",
+    "example": "О, ине́т появи́лся!",
+    "uz": "«Интернет» ning qisqasi — og'zaki va yozishmada."
+   },
+   {
+    "form": "если что",
+    "full": "е́сли что-нибудь случи́тся",
+    "example": "Е́сли что, звони́те.",
+    "uz": "«Biror narsa bo'lsa» — gapning qolgani aytilmaydi."
+   }
+  ],
+  "quiz": [
+   {
+    "q": "Qachondan beri internet yo'q?",
+    "options": [
+     "Kechadan",
+     "Ertalabdan",
+     "Bir haftadan"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Muammo qanday hal bo'ldi?",
+    "options": [
+     "Routerni o'chirib yoqdi",
+     "Usta keldi",
+     "Yangi router oldi"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Routerda qaysi chiroq yonib turgan edi?",
+    "options": [
+     "Yashil",
+     "Ko'k",
+     "Qizil"
+    ],
+    "answer": 2
+   }
+  ]
+ },
+ {
+  "id": "cancelled",
+  "title": "Bekor bo'lgan uchrashuv",
+  "emoji": "📆",
+  "place": "Telefon suhbati",
+  "level": 2,
+  "speakers": [
+   {
+    "id": "A",
+    "name": "Юля",
+    "voice": "a"
+   },
+   {
+    "id": "B",
+    "name": "Даврон",
+    "voice": "b"
+   }
+  ],
+  "lines": [
+   {
+    "speaker": "A",
+    "ru": "Давро́н, приве́т. Слу́шай, у меня́ плоха́я но́вость.",
+    "uz": "Davron, salom. Qara, yomon xabarim bor."
+   },
+   {
+    "speaker": "B",
+    "ru": "Что тако́е? Всё в поря́дке?",
+    "uz": "Nima gap? Hammasi joyidami?"
+   },
+   {
+    "speaker": "A",
+    "ru": "Ребёнок заболе́л, поэ́тому ве́чером не смогу́.",
+    "uz": "Bolam kasal bo'lib qoldi, shuning uchun kechqurun bora olmayman."
+   },
+   {
+    "speaker": "B",
+    "ru": "Ой, бе́дный. Температу́ра?",
+    "uz": "Voy, bechora. Isitmasi bormi?"
+   },
+   {
+    "speaker": "A",
+    "ru": "Да, три́дцать во́семь. Дава́й перенесём?",
+    "uz": "Ha, o'ttiz sakkiz. Boshqa kunga ko'chiramizmi?"
+   },
+   {
+    "speaker": "B",
+    "ru": "Коне́чно, без пробле́м! Мо́жет, в пя́тницу?",
+    "uz": "Albatta, muammo yo'q! Balki juma kuni?"
+   },
+   {
+    "speaker": "A",
+    "ru": "В пя́тницу отли́чно. Извини́, что так вы́шло.",
+    "uz": "Juma zo'r. Shunday bo'lgani uchun kechir."
+   },
+   {
+    "speaker": "B",
+    "ru": "Да брось! Пусть выздора́вливает.",
+    "uz": "Qo'ysang-chi! Tuzalib ketsin."
+   }
+  ],
+  "phrases": [
+   {
+    "ru": "Дава́й перенесём?",
+    "uz": "Boshqa kunga ko'chiramizmi?"
+   },
+   {
+    "ru": "Извини́, что так вы́шло",
+    "uz": "Shunday bo'lgani uchun kechir"
+   },
+   {
+    "ru": "Пусть выздора́вливает",
+    "uz": "Tuzalib ketsin"
+   }
+  ],
+  "reduced": [
+   {
+    "form": "да брось",
+    "full": "не пережива́й, ерунда́",
+    "example": "Да брось! Пусть выздора́вливает.",
+    "uz": "«Qo'ysang-chi» — uzrni yengillatish uchun."
+   },
+   {
+    "form": "что такое",
+    "full": "что случи́лось",
+    "example": "Что тако́е? Всё в поря́дке?",
+    "uz": "Bu yerda «bu nima?» emas, «nima bo'ldi?»."
+   }
+  ],
+  "quiz": [
+   {
+    "q": "Uchrashuv nega bekor bo'ldi?",
+    "options": [
+     "Bola kasal",
+     "Yulya ishda",
+     "Mashina buzilgan"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Yangi kun qaysi?",
+    "options": [
+     "Dushanba",
+     "Juma",
+     "Yakshanba"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Davron qanday qabul qildi?",
+    "options": [
+     "Xafa bo'ldi",
+     "Janjal qildi",
+     "Tushundi va tinchlantirdi"
+    ],
+    "answer": 2
+   }
+  ]
+ },
+ {
+  "id": "doctor",
+  "title": "Shifokor qabulida",
+  "emoji": "👩‍⚕️",
+  "place": "Poliklinika",
+  "level": 2,
+  "speakers": [
+   {
+    "id": "A",
+    "name": "Врач",
+    "voice": "a"
+   },
+   {
+    "id": "B",
+    "name": "Отабек",
+    "voice": "b"
+   }
+  ],
+  "lines": [
+   {
+    "speaker": "A",
+    "ru": "Проходи́те, сади́тесь. На что жа́луетесь?",
+    "uz": "Kiring, o'tiring. Nimadan shikoyatingiz bor?"
+   },
+   {
+    "speaker": "B",
+    "ru": "Спина́ боли́т, осо́бенно по утра́м.",
+    "uz": "Belim og'riyapti, ayniqsa ertalablari."
+   },
+   {
+    "speaker": "A",
+    "ru": "Давно́? Тя́жести поднима́ли?",
+    "uz": "Anchadan berimi? Og'ir narsa ko'tardingizmi?"
+   },
+   {
+    "speaker": "B",
+    "ru": "Неде́лю. Я помога́л дру́гу с перее́здом.",
+    "uz": "Bir haftadan beri. Do'stimga ko'chishga yordam bergandim."
+   },
+   {
+    "speaker": "A",
+    "ru": "Всё я́сно. Потяну́ли мы́шцу.",
+    "uz": "Tushunarli. Mushagingizni cho'zib yuboribsiz."
+   },
+   {
+    "speaker": "B",
+    "ru": "Э́то серьёзно, до́ктор?",
+    "uz": "Bu jiddiymi, doktor?"
+   },
+   {
+    "speaker": "A",
+    "ru": "Нет. Мазь два ра́за в день и никаки́х тя́жестей.",
+    "uz": "Yo'q. Kuniga ikki marta malham va og'ir narsa ko'tarmang."
+   },
+   {
+    "speaker": "B",
+    "ru": "Угу́, по́нял. Спаси́бо большо́е.",
+    "uz": "Xo'p, tushundim. Katta rahmat."
+   }
+  ],
+  "phrases": [
+   {
+    "ru": "На что жа́луетесь?",
+    "uz": "Nimadan shikoyatingiz bor?"
+   },
+   {
+    "ru": "осо́бенно по утра́м",
+    "uz": "ayniqsa ertalablari"
+   },
+   {
+    "ru": "Э́то серьёзно, до́ктор?",
+    "uz": "Bu jiddiymi, doktor?"
+   }
+  ],
+  "reduced": [
+   {
+    "form": "угу",
+    "full": "да, хорошо́",
+    "example": "Угу́, по́нял.",
+    "uz": "Og'iz yopiq holda aytiladigan «ha» — tinglayotganingizni bildiradi."
+   }
+  ],
+  "quiz": [
+   {
+    "q": "Otabekning nimasi og'riyapti?",
+    "options": [
+     "Boshi",
+     "Beli",
+     "Oyog'i"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Sababi nima?",
+    "options": [
+     "Og'ir narsa ko'targan",
+     "Shamollagan",
+     "Yiqilgan"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Shifokor nima buyurdi?",
+    "options": [
+     "Ukol",
+     "Operatsiya",
+     "Malham va dam"
+    ],
+    "answer": 2
+   }
+  ]
+ },
+ {
+  "id": "football",
+  "title": "Futbol tomoshasi",
+  "emoji": "⚽",
+  "place": "Do'stining uyi",
+  "level": 3,
+  "speakers": [
+   {
+    "id": "B",
+    "name": "Витя",
+    "voice": "b"
+   },
+   {
+    "id": "A",
+    "name": "Азиза",
+    "voice": "a"
+   }
+  ],
+  "lines": [
+   {
+    "speaker": "B",
+    "ru": "Ну дава́й, дава́й, бей! Эх, ми́мо!",
+    "uz": "Qani, qani, tep! Eh, xato!"
+   },
+   {
+    "speaker": "A",
+    "ru": "Мне ка́жется, на́ши сего́дня проигра́ют.",
+    "uz": "Menimcha, biznikilar bugun yutqazadi."
+   },
+   {
+    "speaker": "B",
+    "ru": "Да ла́дно тебе́! Ещё полчаса́ игра́ть.",
+    "uz": "Qo'ysang-chi! Hali yarim soat o'yin bor."
+   },
+   {
+    "speaker": "A",
+    "ru": "Врата́рь у них си́льный, ничего́ не ска́жешь.",
+    "uz": "Darvozabonlari kuchli, gap yo'q."
+   },
+   {
+    "speaker": "B",
+    "ru": "О-о-о, гол! Гол! Я же говори́л!",
+    "uz": "O-o-o, gol! Gol! Aytgandim-ku!"
+   },
+   {
+    "speaker": "A",
+    "ru": "Офиге́ть! На после́дних мину́тах!",
+    "uz": "Aqldan ozaman! Oxirgi daqiqalarda!"
+   },
+   {
+    "speaker": "B",
+    "ru": "Вот э́то матч! С тебя́ моро́женое.",
+    "uz": "Mana bu o'yin! Muzqaymoq sendan."
+   },
+   {
+    "speaker": "A",
+    "ru": "Ну всё, я проспо́рила.",
+    "uz": "Bo'ldi, garovni yutqazdim."
+   }
+  ],
+  "phrases": [
+   {
+    "ru": "Да ла́дно тебе́!",
+    "uz": "Qo'ysang-chi!"
+   },
+   {
+    "ru": "ничего́ не ска́жешь",
+    "uz": "gap yo'q (tan olaman)"
+   },
+   {
+    "ru": "С тебя́ моро́женое",
+    "uz": "Muzqaymoq sendan"
+   }
+  ],
+  "reduced": [
+   {
+    "form": "да ладно",
+    "full": "не мо́жет быть, переста́нь",
+    "example": "Да ла́дно тебе́!",
+    "uz": "Ohangiga qarab: «qo'ysang-chi» yoki «yo'g'-e!» (ishonmaslik)."
+   },
+   {
+    "form": "офигеть",
+    "full": "потряса́юще",
+    "example": "Офиге́ть! На после́дних мину́тах!",
+    "uz": "Kuchli hayrat. Do'stlar orasida — ha, ishda — yo'q."
+   }
+  ],
+  "quiz": [
+   {
+    "q": "Aziza boshida nima deb o'yladi?",
+    "options": [
+     "Biznikilar yutqazadi",
+     "Biznikilar yutadi",
+     "Durang bo'ladi"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Gol qachon urildi?",
+    "options": [
+     "Boshida",
+     "Oxirgi daqiqalarda",
+     "Tanaffusdan oldin"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Kim muzqaymoq oladi?",
+    "options": [
+     "Vitya",
+     "Darvozabon",
+     "Aziza"
+    ],
+    "answer": 2
+   }
+  ]
+ },
+ {
+  "id": "train",
+  "title": "Poyezd kupesida",
+  "emoji": "🚆",
+  "place": "Toshkent–Moskva poyezdi",
+  "level": 2,
+  "speakers": [
+   {
+    "id": "A",
+    "name": "Нина Петровна",
+    "voice": "a"
+   },
+   {
+    "id": "B",
+    "name": "Хасан",
+    "voice": "b"
+   }
+  ],
+  "lines": [
+   {
+    "speaker": "A",
+    "ru": "До́брый ве́чер. Я смотрю́, мы сосе́ди по купе́.",
+    "uz": "Xayrli kech. Qarasam, kupedosh ekanmiz."
+   },
+   {
+    "speaker": "B",
+    "ru": "До́брый ве́чер. Я Хаса́н, из Ферганы́.",
+    "uz": "Xayrli kech. Men Hasan, Farg'onadanman."
+   },
+   {
+    "speaker": "A",
+    "ru": "О́чень прия́тно, Ни́на Петро́вна. Домо́й е́дете?",
+    "uz": "Juda xursandman, Nina Petrovna. Uyga ketyapsizmi?"
+   },
+   {
+    "speaker": "B",
+    "ru": "Нет, к бра́ту в Москву́, в го́сти.",
+    "uz": "Yo'q, akamnikiga, Moskvaga mehmonga."
+   },
+   {
+    "speaker": "A",
+    "ru": "Угоща́йтесь, пирожки́ дома́шние.",
+    "uz": "Oling, uyda pishirilgan pirojkilar."
+   },
+   {
+    "speaker": "B",
+    "ru": "Спаси́бо! А у меня́ сухофру́кты, про́буйте.",
+    "uz": "Rahmat! Menda quruq mevalar bor, tatib ko'ring."
+   },
+   {
+    "speaker": "A",
+    "ru": "Ох, вкусноти́ща! Э́то курага́?",
+    "uz": "Oh, mazza! Bu turshakmi?"
+   },
+   {
+    "speaker": "B",
+    "ru": "Да, с на́шего са́да. Ча́йку принести́?",
+    "uz": "Ha, bog'imizdan. Choy olib kelaymi?"
+   }
+  ],
+  "phrases": [
+   {
+    "ru": "мы сосе́ди по купе́",
+    "uz": "kupedoshmiz"
+   },
+   {
+    "ru": "Угоща́йтесь",
+    "uz": "Oling, marhamat (mehmon qilish)"
+   },
+   {
+    "ru": "Ча́йку принести́?",
+    "uz": "Choy olib kelaymi?"
+   }
+  ],
+  "reduced": [
+   {
+    "form": "вкуснотища",
+    "full": "о́чень вку́сно",
+    "example": "Ох, вкусноти́ща!",
+    "uz": "«Mazza!» — ovqatni chin dildan maqtash."
+   },
+   {
+    "form": "чайку",
+    "full": "ча́ю",
+    "example": "Ча́йку принести́?",
+    "uz": "«Чай» ning erkalatma shakli: ozgina choy. Mehmondo'stlik ohangi."
+   }
+  ],
+  "quiz": [
+   {
+    "q": "Hasan qayerga ketyapti?",
+    "options": [
+     "Uyiga",
+     "Akasinikiga, Moskvaga",
+     "Ishga"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Nina Petrovna nima bilan mehmon qildi?",
+    "options": [
+     "Pirojki",
+     "Quruq meva",
+     "Choy"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Quruq mevalar qayerdan?",
+    "options": [
+     "Bozordan",
+     "Do'kondan",
+     "Hasanning bog'idan"
+    ],
+    "answer": 2
+   }
+  ]
+ },
+ {
+  "id": "interview",
+  "title": "Ishga qabul suhbati",
+  "emoji": "💼",
+  "place": "Kompaniya ofisi",
+  "level": 3,
+  "speakers": [
+   {
+    "id": "A",
+    "name": "Менеджер",
+    "voice": "a"
+   },
+   {
+    "id": "B",
+    "name": "Дониёр",
+    "voice": "b"
+   }
+  ],
+  "lines": [
+   {
+    "speaker": "A",
+    "ru": "Приса́живайтесь. Расскажи́те немно́го о себе́.",
+    "uz": "O'tiring. O'zingiz haqingizda ozgina aytib bering."
+   },
+   {
+    "speaker": "B",
+    "ru": "Меня́ зову́т Дониёр, я пять лет рабо́тал в прода́жах.",
+    "uz": "Ismim Doniyor, besh yil savdoda ishlaganman."
+   },
+   {
+    "speaker": "A",
+    "ru": "Почему́ ушли́ с про́шлого ме́ста?",
+    "uz": "Oldingi joyingizdan nega ketdingiz?"
+   },
+   {
+    "speaker": "B",
+    "ru": "Я хоте́л бы расти́ да́льше, а там не бы́ло возмо́жности.",
+    "uz": "Yanada o'smoqchi edim, u yerda imkon yo'q edi."
+   },
+   {
+    "speaker": "A",
+    "ru": "Понима́ю. Каку́ю зарпла́ту вы ожида́ете?",
+    "uz": "Tushunaman. Qancha maosh kutyapsiz?"
+   },
+   {
+    "speaker": "B",
+    "ru": "Я бы хоте́л обсуди́ть э́то по́сле испыта́тельного сро́ка.",
+    "uz": "Buni sinov muddatidan keyin gaplashmoqchi edim."
+   },
+   {
+    "speaker": "A",
+    "ru": "Хоро́ший отве́т. Когда́ смо́жете вы́йти?",
+    "uz": "Yaxshi javob. Qachon ishga chiqa olasiz?"
+   },
+   {
+    "speaker": "B",
+    "ru": "Хоть с понеде́льника.",
+    "uz": "Dushanbadan bo'lsa ham."
+   }
+  ],
+  "phrases": [
+   {
+    "ru": "Расскажи́те немно́го о себе́",
+    "uz": "O'zingiz haqingizda ozgina aytib bering"
+   },
+   {
+    "ru": "Я хоте́л бы расти́ да́льше",
+    "uz": "Yanada o'smoqchi edim"
+   },
+   {
+    "ru": "Когда́ смо́жете вы́йти?",
+    "uz": "Qachon ishga chiqa olasiz?"
+   }
+  ],
+  "reduced": [
+   {
+    "form": "хоть",
+    "full": "да́же, по кра́йней ме́ре",
+    "example": "Хоть с понеде́льника.",
+    "uz": "«…dan bo'lsa ham, …yoq»: tayyorlikni bildiradi."
+   },
+   {
+    "form": "выйти",
+    "full": "нача́ть рабо́тать",
+    "example": "Когда́ смо́жете вы́йти?",
+    "uz": "«Выйти на работу» — ishga chiqmoq; «на работу» aytilmaydi."
+   }
+  ],
+  "quiz": [
+   {
+    "q": "Doniyor qayerda ishlagan?",
+    "options": [
+     "Savdoda",
+     "Bankda",
+     "Maktabda"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "U nega oldingi ishidan ketdi?",
+    "options": [
+     "Janjallashgan",
+     "O'sish imkoni yo'q edi",
+     "Ofis uzoq edi"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "U qachon ish boshlay oladi?",
+    "options": [
+     "Bir oydan keyin",
+     "Yozda",
+     "Dushanbadan"
+    ],
+    "answer": 2
+   }
+  ]
+ },
+ {
+  "id": "work-call",
+  "title": "Ish yuzasidan qo'ng'iroq",
+  "emoji": "📞",
+  "place": "Telefon, ofis",
+  "level": 2,
+  "speakers": [
+   {
+    "id": "A",
+    "name": "Секретарь",
+    "voice": "a"
+   },
+   {
+    "id": "B",
+    "name": "Нодир",
+    "voice": "b"
+   }
+  ],
+  "lines": [
+   {
+    "speaker": "A",
+    "ru": "Компа́ния «Восто́к», до́брый день.",
+    "uz": "«Vostok» kompaniyasi, yaxshi kun."
+   },
+   {
+    "speaker": "B",
+    "ru": "Здра́вствуйте. Соедини́те, пожа́луйста, с О́льгой Ива́новной.",
+    "uz": "Assalomu alaykum. Olga Ivanovna bilan ulab bering, iltimos."
+   },
+   {
+    "speaker": "A",
+    "ru": "Она́ на совеща́нии. Что-то переда́ть?",
+    "uz": "U majlisda. Biror narsa yetkazaymi?"
+   },
+   {
+    "speaker": "B",
+    "ru": "Да, э́то Ноди́р, по по́воду догово́ра.",
+    "uz": "Ha, bu Nodir, shartnoma yuzasidan."
+   },
+   {
+    "speaker": "A",
+    "ru": "Мину́тку, запи́сываю. Ваш но́мер?",
+    "uz": "Bir daqiqa, yozib olyapman. Raqamingiz?"
+   },
+   {
+    "speaker": "B",
+    "ru": "Он у неё есть. Пусть перезвони́т, как освободи́тся.",
+    "uz": "Unda bor. Bo'shagach qayta qo'ng'iroq qilsin."
+   },
+   {
+    "speaker": "A",
+    "ru": "Хорошо́, переда́м. Всего́ до́брого.",
+    "uz": "Xo'p, yetkazaman. Yaxshi boring."
+   },
+   {
+    "speaker": "B",
+    "ru": "Спаси́бо, до свида́ния.",
+    "uz": "Rahmat, xayr."
+   }
+  ],
+  "phrases": [
+   {
+    "ru": "Что-то переда́ть?",
+    "uz": "Biror narsa yetkazaymi?"
+   },
+   {
+    "ru": "по по́воду догово́ра",
+    "uz": "shartnoma yuzasidan"
+   },
+   {
+    "ru": "Пусть перезвони́т, как освободи́тся",
+    "uz": "Bo'shagach qayta qo'ng'iroq qilsin"
+   }
+  ],
+  "reduced": [
+   {
+    "form": "минутку",
+    "full": "подожди́те мину́ту",
+    "example": "Мину́тку, запи́сываю.",
+    "uz": "«Bir daqiqa» — «подождите» aytilmasa ham tushunarli."
+   },
+   {
+    "form": "всего доброго",
+    "full": "жела́ю вам всего́ до́брого",
+    "example": "Хорошо́, переда́м. Всего́ до́брого.",
+    "uz": "Muloyim xayrlashuv, telefon va idorada."
+   }
+  ],
+  "quiz": [
+   {
+    "q": "Olga Ivanovna qayerda?",
+    "options": [
+     "Ta'tilda",
+     "Majlisda",
+     "Uyda"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Nodir nima haqida qo'ng'iroq qildi?",
+    "options": [
+     "Shartnoma",
+     "Ish haqi",
+     "Uchrashuv joyi"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Nodir nima so'radi?",
+    "options": [
+     "Ertaga kelishini",
+     "Xat yozishini",
+     "Qayta qo'ng'iroq qilishini"
+    ],
+    "answer": 2
+   }
+  ]
+ },
+ {
+  "id": "hotel",
+  "title": "Mehmonxonaga joylashish",
+  "emoji": "🏨",
+  "place": "Mehmonxona, Sankt-Peterburg",
+  "level": 2,
+  "speakers": [
+   {
+    "id": "A",
+    "name": "Администратор",
+    "voice": "a"
+   },
+   {
+    "id": "B",
+    "name": "Сардор",
+    "voice": "b"
+   }
+  ],
+  "lines": [
+   {
+    "speaker": "B",
+    "ru": "До́брый ве́чер. У меня́ бронь на фами́лию Али́ев.",
+    "uz": "Xayrli kech. Aliyev familiyasiga bronim bor."
+   },
+   {
+    "speaker": "A",
+    "ru": "Секу́ндочку. Да, двухме́стный но́мер на три но́чи.",
+    "uz": "Bir soniya. Ha, uch kechaga ikki kishilik xona."
+   },
+   {
+    "speaker": "B",
+    "ru": "А за́втрак включён?",
+    "uz": "Nonushta kiradimi?"
+   },
+   {
+    "speaker": "A",
+    "ru": "Да, с семи́ до десяти́, на пе́рвом этаже́.",
+    "uz": "Ha, yettidan o'ngacha, birinchi qavatda."
+   },
+   {
+    "speaker": "B",
+    "ru": "Мо́жно но́мер поти́ше, не на у́лицу?",
+    "uz": "Tinchroq xona bo'ladimi, ko'cha tomonga emas?"
+   },
+   {
+    "speaker": "A",
+    "ru": "Мо́жно. Пя́тый эта́ж, о́кна во двор.",
+    "uz": "Bo'ladi. Beshinchi qavat, derazalari hovliga."
+   },
+   {
+    "speaker": "B",
+    "ru": "Су́пер. А вай-фай есть?",
+    "uz": "Zo'r. Wi-Fi bormi?"
+   },
+   {
+    "speaker": "A",
+    "ru": "Коне́чно, паро́ль на ка́рточке. Прия́тного о́тдыха!",
+    "uz": "Albatta, parol kartochkada. Yaxshi dam oling!"
+   }
+  ],
+  "phrases": [
+   {
+    "ru": "У меня́ бронь на фами́лию Али́ев",
+    "uz": "Aliyev familiyasiga bronim bor"
+   },
+   {
+    "ru": "А за́втрак включён?",
+    "uz": "Nonushta narxga kiradimi?"
+   },
+   {
+    "ru": "о́кна во двор",
+    "uz": "derazalari hovliga qaraydi"
+   }
+  ],
+  "reduced": [
+   {
+    "form": "бронь",
+    "full": "брони́рование",
+    "example": "У меня́ бронь на фами́лию Али́ев.",
+    "uz": "«Бронирование» — rasmiy, «бронь» — kundalik."
+   },
+   {
+    "form": "секундочку",
+    "full": "подожди́те немно́го",
+    "example": "Секу́ндочку. Да, двухме́стный но́мер.",
+    "uz": "«Bir soniya» — xizmat xodimlarining yumshoq so'zi."
+   },
+   {
+    "form": "супер",
+    "full": "отли́чно",
+    "example": "Су́пер. А вай-фай есть?",
+    "uz": "«Zo'r!» — har qanday yoshda norasmiy maqtov."
+   }
+  ],
+  "quiz": [
+   {
+    "q": "Sardor necha kechaga keldi?",
+    "options": [
+     "Uch",
+     "Bir",
+     "Yetti"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "U qanday xona so'radi?",
+    "options": [
+     "Kattaroq",
+     "Tinchroq",
+     "Arzonroq"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Nonushta qayerda?",
+    "options": [
+     "Xonada",
+     "Beshinchi qavatda",
+     "Birinchi qavatda"
+    ],
+    "answer": 2
+   }
+  ]
+ },
+ {
+  "id": "office-smalltalk",
+  "title": "Kofe yonida gurung",
+  "emoji": "☕",
+  "place": "Ofis oshxonasi",
+  "level": 2,
+  "speakers": [
+   {
+    "id": "A",
+    "name": "Таня",
+    "voice": "a"
+   },
+   {
+    "id": "B",
+    "name": "Шухрат",
+    "voice": "b"
+   }
+  ],
+  "lines": [
+   {
+    "speaker": "A",
+    "ru": "О, Шухра́т! Как выходны́е?",
+    "uz": "O, Shuhrat! Dam olish kunlari qalay o'tdi?"
+   },
+   {
+    "speaker": "B",
+    "ru": "Коро́че, пое́хали на рыба́лку и ничего́ не пойма́ли!",
+    "uz": "Qisqasi, baliqqa bordik-u, hech narsa tutmadik!"
+   },
+   {
+    "speaker": "A",
+    "ru": "Ха-ха! Зато́ отдохну́ли.",
+    "uz": "Xa-xa! Lekin dam oldinglar."
+   },
+   {
+    "speaker": "B",
+    "ru": "Э́то да. А ты что де́лала?",
+    "uz": "Bu to'g'ri. O'zing nima qilding?"
+   },
+   {
+    "speaker": "A",
+    "ru": "Да ничего́ осо́бенного. Сериа́л смотре́ла до но́чи.",
+    "uz": "Hech qanday alohida narsa. Tungacha serial ko'rdim."
+   },
+   {
+    "speaker": "B",
+    "ru": "Опя́ть тот туре́цкий?",
+    "uz": "Yana o'sha turkchasimi?"
+   },
+   {
+    "speaker": "A",
+    "ru": "Угада́л! Ла́дно, побежа́ла, у меня́ отчёт гори́т.",
+    "uz": "Topding! Mayli, yugurdim, hisobotim qizib turibdi."
+   },
+   {
+    "speaker": "B",
+    "ru": "Дава́й! Уви́димся на обе́де.",
+    "uz": "Bo'pti, xayr! Tushlikda ko'rishamiz."
+   }
+  ],
+  "phrases": [
+   {
+    "ru": "Как выходны́е?",
+    "uz": "Dam olish kunlari qalay o'tdi?"
+   },
+   {
+    "ru": "Да ничего́ осо́бенного",
+    "uz": "Hech qanday alohida narsa"
+   },
+   {
+    "ru": "Уви́димся на обе́де",
+    "uz": "Tushlikda ko'rishamiz"
+   }
+  ],
+  "reduced": [
+   {
+    "form": "короче",
+    "full": "е́сли говори́ть ко́ротко",
+    "example": "Коро́че, пое́хали на рыба́лку.",
+    "uz": "«Qisqasi, xullas» — hikoya boshlash uchun. Ko'p ishlatilsa, parazit so'zga aylanadi."
+   },
+   {
+    "form": "давай",
+    "full": "пока́, до встре́чи",
+    "example": "Дава́й! Уви́димся на обе́де.",
+    "uz": "Suhbat oxirida «давай» — «bo'pti, xayr» degani, taklif emas."
+   }
+  ],
+  "quiz": [
+   {
+    "q": "Shuhrat dam olishda nima qildi?",
+    "options": [
+     "Baliq oviga bordi",
+     "Tog'ga chiqdi",
+     "Uyda qoldi"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Tanya nima qildi?",
+    "options": [
+     "Ishladi",
+     "Serial ko'rdi",
+     "Mehmonga bordi"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "«Давай!» bu yerda nima degani?",
+    "options": [
+     "Ber",
+     "Kel, boshlaymiz",
+     "Bo'pti, xayr"
+    ],
+    "answer": 2
+   }
+  ]
+ },
+ {
+  "id": "barber",
+  "title": "Sartaroshxonada",
+  "emoji": "💈",
+  "place": "Sartaroshxona",
+  "level": 2,
+  "speakers": [
+   {
+    "id": "A",
+    "name": "Мастер",
+    "voice": "a"
+   },
+   {
+    "id": "B",
+    "name": "Искандер",
+    "voice": "b"
+   }
+  ],
+  "lines": [
+   {
+    "speaker": "A",
+    "ru": "Проходи́те. Как бу́дем стри́чься?",
+    "uz": "Kiring. Qanday olamiz?"
+   },
+   {
+    "speaker": "B",
+    "ru": "По бока́м ко́ротко, а све́рху чуть-чуть.",
+    "uz": "Yonlarini kalta, tepasini ozgina."
+   },
+   {
+    "speaker": "A",
+    "ru": "Маши́нкой и́ли но́жницами?",
+    "uz": "Mashinkadami yoki qaychidami?"
+   },
+   {
+    "speaker": "B",
+    "ru": "Маши́нкой, тро́йкой.",
+    "uz": "Mashinkada, uchlikda."
+   },
+   {
+    "speaker": "A",
+    "ru": "Бо́роду подровня́ть?",
+    "uz": "Soqolni tekislaymi?"
+   },
+   {
+    "speaker": "B",
+    "ru": "Да, е́сли не тру́дно. То́лько не сли́шком ко́ротко.",
+    "uz": "Ha, qiyin bo'lmasa. Faqat juda kalta emas."
+   },
+   {
+    "speaker": "A",
+    "ru": "Гото́во. Смотри́те, как вам?",
+    "uz": "Tayyor. Qarang, qalay?"
+   },
+   {
+    "speaker": "B",
+    "ru": "Ого́нь! Ско́лько с меня́?",
+    "uz": "Zo'r! Mendan qancha?"
+   }
+  ],
+  "phrases": [
+   {
+    "ru": "По бока́м ко́ротко, а све́рху чуть-чуть",
+    "uz": "Yonlari kalta, tepasi ozgina"
+   },
+   {
+    "ru": "То́лько не сли́шком ко́ротко",
+    "uz": "Faqat juda kalta emas"
+   },
+   {
+    "ru": "Ско́лько с меня́?",
+    "uz": "Mendan qancha?"
+   }
+  ],
+  "reduced": [
+   {
+    "form": "огонь",
+    "full": "великоле́пно",
+    "example": "Ого́нь! Ско́лько с меня́?",
+    "uz": "«Olov!» — yoshlar maqtovi: a'lo darajada."
+   },
+   {
+    "form": "чуть-чуть",
+    "full": "немно́го",
+    "example": "А све́рху чуть-чуть.",
+    "uz": "«Ozgina, sal-pal» — «немного» dan ham kam."
+   }
+  ],
+  "quiz": [
+   {
+    "q": "Iskandar tepasini qanday oldirdi?",
+    "options": [
+     "Juda kalta",
+     "Ozgina",
+     "Umuman oldirmadi"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Usta nima bilan oldi?",
+    "options": [
+     "Mashinkada",
+     "Qaychida",
+     "Ustarada"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Yana nimani tekislashdi?",
+    "options": [
+     "Qoshni",
+     "Mo'ylovni",
+     "Soqolni"
+    ],
+    "answer": 2
+   }
+  ]
+ },
+ {
+  "id": "post-office",
+  "title": "Pochtada jo'natma",
+  "emoji": "📮",
+  "place": "Pochta",
+  "level": 2,
+  "speakers": [
+   {
+    "id": "A",
+    "name": "Сотрудница",
+    "voice": "a"
+   },
+   {
+    "id": "B",
+    "name": "Мухаммад",
+    "voice": "b"
+   }
+  ],
+  "lines": [
+   {
+    "speaker": "A",
+    "ru": "Кто сле́дующий?",
+    "uz": "Keyingi kim?"
+   },
+   {
+    "speaker": "B",
+    "ru": "Я. Хочу́ отпра́вить посы́лку в Бухару́.",
+    "uz": "Men. Buxoroga jo'natma yubormoqchiman."
+   },
+   {
+    "speaker": "A",
+    "ru": "Что внутри́? Ничего́ хру́пкого?",
+    "uz": "Ichida nima? Mo'rt narsa yo'qmi?"
+   },
+   {
+    "speaker": "B",
+    "ru": "Оде́жда и кни́ги.",
+    "uz": "Kiyim va kitoblar."
+   },
+   {
+    "speaker": "A",
+    "ru": "Ста́вьте на весы́. Обы́чной и́ли бы́строй?",
+    "uz": "Taroziga qo'ying. Oddiymi yoki tezkor?"
+   },
+   {
+    "speaker": "B",
+    "ru": "А кака́я ра́зница по вре́мени?",
+    "uz": "Vaqtda qanday farq bor?"
+   },
+   {
+    "speaker": "A",
+    "ru": "Обы́чная — неде́ля, бы́страя — два-три дня.",
+    "uz": "Oddiysi — bir hafta, tezkori — ikki-uch kun."
+   },
+   {
+    "speaker": "B",
+    "ru": "Мне не к спе́ху. Дава́йте обы́чной.",
+    "uz": "Shoshayotganim yo'q. Oddiysida bo'la qolsin."
+   }
+  ],
+  "phrases": [
+   {
+    "ru": "Хочу́ отпра́вить посы́лку в Бухару́",
+    "uz": "Buxoroga jo'natma yubormoqchiman"
+   },
+   {
+    "ru": "А кака́я ра́зница по вре́мени?",
+    "uz": "Vaqtda qanday farq bor?"
+   },
+   {
+    "ru": "Мне не к спе́ху",
+    "uz": "Shoshayotganim yo'q"
+   }
+  ],
+  "reduced": [
+   {
+    "form": "не к спеху",
+    "full": "не сро́чно",
+    "example": "Мне не к спе́ху.",
+    "uz": "«Shoshilinch emas» — turg'un ibora, jonli nutqda ko'p."
+   }
+  ],
+  "quiz": [
+   {
+    "q": "Muhammad nima yubordi?",
+    "options": [
+     "Oziq-ovqat",
+     "Kiyim va kitob",
+     "Telefon"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Oddiy jo'natma qancha yuradi?",
+    "options": [
+     "Bir hafta",
+     "Ikki kun",
+     "Bir oy"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "U qaysi turini tanladi?",
+    "options": [
+     "Tezkor",
+     "Samolyotda",
+     "Oddiy"
+    ],
+    "answer": 2
+   }
+  ]
+ },
+ {
+  "id": "gym",
+  "title": "Sport zalida",
+  "emoji": "🏋️",
+  "place": "Sport zali",
+  "level": 2,
+  "speakers": [
+   {
+    "id": "B",
+    "name": "Тренер",
+    "voice": "b"
+   },
+   {
+    "id": "A",
+    "name": "Наргиза",
+    "voice": "a"
+   }
+  ],
+  "lines": [
+   {
+    "speaker": "B",
+    "ru": "Пе́рвый раз у нас?",
+    "uz": "Bizda birinchi martamisiz?"
+   },
+   {
+    "speaker": "A",
+    "ru": "Да. Че́стно говоря́, я сто лет не занима́лась.",
+    "uz": "Ha. Rostini aytsam, yuz yildan beri shug'ullanmaganman."
+   },
+   {
+    "speaker": "B",
+    "ru": "Ничего́, начнём потихо́ньку. Кака́я цель?",
+    "uz": "Hechqisi yo'q, asta boshlaymiz. Maqsad nima?"
+   },
+   {
+    "speaker": "A",
+    "ru": "Хочу́, что́бы спина́ не боле́ла.",
+    "uz": "Belim og'rimasin deyman."
+   },
+   {
+    "speaker": "B",
+    "ru": "Пра́вильно. Тогда́ три ра́за в неде́лю.",
+    "uz": "To'g'ri. Unda haftada uch marta."
+   },
+   {
+    "speaker": "A",
+    "ru": "Ого́! А мо́жет, хотя́ бы два?",
+    "uz": "Oho! Balki, hech bo'lmasa ikki marta?"
+   },
+   {
+    "speaker": "B",
+    "ru": "Договори́лись, два. Но без прогу́лов!",
+    "uz": "Kelishdik, ikki. Lekin qoldirmasdan!"
+   },
+   {
+    "speaker": "A",
+    "ru": "Чессло́во!",
+    "uz": "Rost so'zim!"
+   }
+  ],
+  "phrases": [
+   {
+    "ru": "Пе́рвый раз у нас?",
+    "uz": "Bizda birinchi martamisiz?"
+   },
+   {
+    "ru": "хотя́ бы два",
+    "uz": "hech bo'lmasa ikkita"
+   },
+   {
+    "ru": "Но без прогу́лов!",
+    "uz": "Lekin qoldirmasdan!"
+   }
+  ],
+  "reduced": [
+   {
+    "form": "чесслово",
+    "full": "че́стное сло́во",
+    "example": "Чессло́во!",
+    "uz": "«Честное слово» tez aytilganda qo'shilib ketadi — «rost so'zim»."
+   },
+   {
+    "form": "сто лет",
+    "full": "о́чень давно́",
+    "example": "Я сто лет не занима́лась.",
+    "uz": "«Yuz yildan beri» — juda uzoq vaqt, mubolag'a."
+   },
+   {
+    "form": "ого",
+    "full": "как мно́го, удиви́тельно",
+    "example": "Ого́! А мо́жет, хотя́ бы два?",
+    "uz": "«Oho!» — hayrat."
+   }
+  ],
+  "quiz": [
+   {
+    "q": "Nargizaning maqsadi nima?",
+    "options": [
+     "Ozish",
+     "Beli og'rimasligi",
+     "Musobaqada qatnashish"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Necha martaga kelishishdi?",
+    "options": [
+     "Haftada ikki",
+     "Haftada uch",
+     "Har kuni"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "U oldin tez-tez shug'ullanganmi?",
+    "options": [
+     "Ha, har kuni",
+     "Ha, o'tgan oyda",
+     "Yo'q, anchadan beri shug'ullanmagan"
+    ],
+    "answer": 2
+   }
+  ]
+ },
+ {
+  "id": "school-meeting",
+  "title": "Maktabda majlis",
+  "emoji": "🏫",
+  "place": "Maktab",
+  "level": 2,
+  "speakers": [
+   {
+    "id": "A",
+    "name": "Учительница",
+    "voice": "a"
+   },
+   {
+    "id": "B",
+    "name": "Отец",
+    "voice": "b"
+   }
+  ],
+  "lines": [
+   {
+    "speaker": "A",
+    "ru": "Здра́вствуйте, вы па́па Тиму́ра?",
+    "uz": "Assalomu alaykum, siz Temurning dadasimisiz?"
+   },
+   {
+    "speaker": "B",
+    "ru": "Да. Как он у́чится?",
+    "uz": "Ha. Qanday o'qiyapti?"
+   },
+   {
+    "speaker": "A",
+    "ru": "Па́рень спосо́бный, но болта́ет на уро́ках.",
+    "uz": "Qobiliyatli bola, lekin darsda ko'p gapiradi."
+   },
+   {
+    "speaker": "B",
+    "ru": "Э́то он в ма́му! А с матема́тикой как?",
+    "uz": "Bu onasiga tortgan! Matematika qalay?"
+   },
+   {
+    "speaker": "A",
+    "ru": "По матема́тике пятёрка. А вот по ру́сскому тро́йка.",
+    "uz": "Matematikadan besh. Rus tilidan esa uch."
+   },
+   {
+    "speaker": "B",
+    "ru": "По́нял. Бу́дем бо́льше чита́ть дома́.",
+    "uz": "Tushundim. Uyda ko'proq o'qiymiz."
+   },
+   {
+    "speaker": "A",
+    "ru": "Пра́вильно. И хвали́те его́ поча́ще.",
+    "uz": "To'g'ri. Uni tez-tez maqtab turing."
+   }
+  ],
+  "phrases": [
+   {
+    "ru": "Как он у́чится?",
+    "uz": "Qanday o'qiyapti?"
+   },
+   {
+    "ru": "Э́то он в ма́му",
+    "uz": "Bu onasiga tortgan"
+   },
+   {
+    "ru": "хвали́те его́ поча́ще",
+    "uz": "uni tez-tez maqtab turing"
+   }
+  ],
+  "reduced": [
+   {
+    "form": "пятёрка",
+    "full": "оце́нка «пять»",
+    "example": "По матема́тике пятёрка.",
+    "uz": "Baholar og'zaki: пятёрка (a'lo), четвёрка, тройка, двойка."
+   },
+   {
+    "form": "почаще",
+    "full": "ча́ще, немно́го ча́ще",
+    "example": "Хвали́те его́ поча́ще.",
+    "uz": "«По-» qo'shimchasi yumshatadi: почаще, побыстрее, потише."
+   }
+  ],
+  "quiz": [
+   {
+    "q": "Temur matematikadan qanday o'qiydi?",
+    "options": [
+     "Yomon",
+     "O'rtacha",
+     "A'lo"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "O'qituvchi nimadan shikoyat qildi?",
+    "options": [
+     "Kechikadi",
+     "Darsda gaplashadi",
+     "Vazifa qilmaydi"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Dadasi nima qilmoqchi?",
+    "options": [
+     "Uyda ko'proq o'qishadi",
+     "Maktabni almashtiradi",
+     "Jazolaydi"
+    ],
+    "answer": 0
+   }
+  ]
+ },
+ {
+  "id": "car-repair",
+  "title": "Avtoservisda",
+  "emoji": "🔧",
+  "place": "Avtoservis",
+  "level": 3,
+  "speakers": [
+   {
+    "id": "B",
+    "name": "Механик",
+    "voice": "b"
+   },
+   {
+    "id": "A",
+    "name": "Зухра",
+    "voice": "a"
+   }
+  ],
+  "lines": [
+   {
+    "speaker": "A",
+    "ru": "Здра́вствуйте, у меня́ маши́на не заво́дится.",
+    "uz": "Assalomu alaykum, mashinam o't olmayapti."
+   },
+   {
+    "speaker": "B",
+    "ru": "Щас гля́нем. Давно́ аккумуля́тор меня́ли?",
+    "uz": "Hozir qaraymiz. Akkumulyatorni qachon almashtirgansiz?"
+   },
+   {
+    "speaker": "A",
+    "ru": "Ой, не по́мню. Го́да три наза́д.",
+    "uz": "Voy, eslolmayman. Uch yilcha oldin."
+   },
+   {
+    "speaker": "B",
+    "ru": "Ну вот. Он уже́ сдох.",
+    "uz": "Mana. U o'lib bo'libdi."
+   },
+   {
+    "speaker": "A",
+    "ru": "И ско́лько бу́дет но́вый?",
+    "uz": "Yangisi qancha bo'ladi?"
+   },
+   {
+    "speaker": "B",
+    "ru": "С рабо́той — ты́сяч во́семь.",
+    "uz": "Ish haqi bilan — sakkiz mingcha."
+   },
+   {
+    "speaker": "A",
+    "ru": "До́рого, но дева́ться не́куда. Де́лайте.",
+    "uz": "Qimmat, lekin boshqa iloj yo'q. Qiling."
+   },
+   {
+    "speaker": "B",
+    "ru": "Че́рез полча́сика заберёте.",
+    "uz": "Yarim soatlardan keyin olib ketasiz."
+   }
+  ],
+  "phrases": [
+   {
+    "ru": "маши́на не заво́дится",
+    "uz": "mashina o't olmayapti"
+   },
+   {
+    "ru": "дева́ться не́куда",
+    "uz": "boshqa iloj yo'q"
+   },
+   {
+    "ru": "Че́рез полча́сика заберёте",
+    "uz": "Yarim soatlardan keyin olib ketasiz"
+   }
+  ],
+  "reduced": [
+   {
+    "form": "глянем",
+    "full": "посмо́трим",
+    "example": "Щас гля́нем.",
+    "uz": "«Bir qarab ko'ramiz» — «посмотрим» dan tezroq, oddiyroq."
+   },
+   {
+    "form": "сдох",
+    "full": "слома́лся, разряди́лся",
+    "example": "Он уже́ сдох.",
+    "uz": "Texnika haqida «o'ldi, ishdan chiqdi». Odam haqida aytish — juda qo'pol!"
+   },
+   {
+    "form": "полчасика",
+    "full": "полчаса́",
+    "example": "Че́рез полча́сика заберёте.",
+    "uz": "Kichraytirma shakl vaqtni «yumshatadi»: часик, минутка, полчасика."
+   }
+  ],
+  "quiz": [
+   {
+    "q": "Mashinaga nima bo'ldi?",
+    "options": [
+     "G'ildirak yorildi",
+     "Akkumulyator tugadi",
+     "Benzin yo'q"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Zuhra nima qaror qildi?",
+    "options": [
+     "Ta'mirlatadi",
+     "Boshqa servisga boradi",
+     "Mashinani sotadi"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Mashina qachon tayyor bo'ladi?",
+    "options": [
+     "Ertaga",
+     "Bir haftada",
+     "Yarim soatlardan keyin"
+    ],
+    "answer": 2
+   }
+  ]
+ },
+ {
+  "id": "complaint",
+  "title": "Restoranda shikoyat",
+  "emoji": "🍲",
+  "place": "Restoran",
+  "level": 3,
+  "speakers": [
+   {
+    "id": "B",
+    "name": "Официант",
+    "voice": "b"
+   },
+   {
+    "id": "A",
+    "name": "Мавлуда",
+    "voice": "a"
+   }
+  ],
+  "lines": [
+   {
+    "speaker": "A",
+    "ru": "Извини́те, мо́жно вас?",
+    "uz": "Kechirasiz, bir daqiqaga mumkinmi?"
+   },
+   {
+    "speaker": "B",
+    "ru": "Да, слу́шаю. Что-то не так?",
+    "uz": "Ha, eshitaman. Biror narsa noto'g'rimi?"
+   },
+   {
+    "speaker": "A",
+    "ru": "Я зака́зывала суп без лу́ка, а он с лу́ком.",
+    "uz": "Men piyozsiz sho'rva buyurtma qilgandim, bu esa piyozli."
+   },
+   {
+    "speaker": "B",
+    "ru": "Прости́те, пожа́луйста. Сейча́с замени́м.",
+    "uz": "Kechirasiz. Hozir almashtiramiz."
+   },
+   {
+    "speaker": "A",
+    "ru": "И он ещё холо́дный, е́сли че́стно.",
+    "uz": "Rostini aytsam, yana sovuq ham ekan."
+   },
+   {
+    "speaker": "B",
+    "ru": "Извини́те ра́ди бо́га. Десе́рт за наш счёт.",
+    "uz": "Xudo haqqi, uzr. Desert bizdan."
+   },
+   {
+    "speaker": "A",
+    "ru": "Ну что вы, не сто́ит. Но спаси́бо!",
+    "uz": "Qo'ying, shart emas. Lekin rahmat!"
+   },
+   {
+    "speaker": "B",
+    "ru": "Пять мину́т, и всё бу́дет.",
+    "uz": "Besh daqiqada hammasi bo'ladi."
+   }
+  ],
+  "phrases": [
+   {
+    "ru": "Извини́те, мо́жно вас?",
+    "uz": "Kechirasiz, bir daqiqaga mumkinmi?"
+   },
+   {
+    "ru": "Что-то не так?",
+    "uz": "Biror narsa noto'g'rimi?"
+   },
+   {
+    "ru": "Десе́рт за наш счёт",
+    "uz": "Desert bizdan (biz to'laymiz)"
+   }
+  ],
+  "reduced": [
+   {
+    "form": "если честно",
+    "full": "е́сли говори́ть че́стно",
+    "example": "И он ещё холо́дный, е́сли че́стно.",
+    "uz": "«Rostini aytsam» — e'tirozni yumshatadi."
+   },
+   {
+    "form": "ну что вы",
+    "full": "не беспоко́йтесь",
+    "example": "Ну что вы, не сто́ит.",
+    "uz": "«Qo'ying-e» — muloyim kamtarlik."
+   }
+  ],
+  "quiz": [
+   {
+    "q": "Mavluda nimadan norozi?",
+    "options": [
+     "Sho'rva piyozli va sovuq",
+     "Hisob xato",
+     "Musiqa baland"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Ofitsiant nima taklif qildi?",
+    "options": [
+     "Pulni qaytarish",
+     "Tekin desert",
+     "Boshqa stol"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Almashtirish qancha vaqt oladi?",
+    "options": [
+     "Yarim soat",
+     "Bir soat",
+     "Besh daqiqa"
+    ],
+    "answer": 2
+   }
+  ]
+ },
+ {
+  "id": "cinema",
+  "title": "Kino oldida",
+  "emoji": "🍿",
+  "place": "Kinoteatr",
+  "level": 2,
+  "speakers": [
+   {
+    "id": "B",
+    "name": "Макс",
+    "voice": "b"
+   },
+   {
+    "id": "A",
+    "name": "Дилноза",
+    "voice": "a"
+   }
+  ],
+  "lines": [
+   {
+    "speaker": "B",
+    "ru": "Ты где? Фильм че́рез де́сять мину́т!",
+    "uz": "Qayerdasan? Film o'n daqiqadan keyin!"
+   },
+   {
+    "speaker": "A",
+    "ru": "Уже́ поднима́юсь! Биле́ты у тебя́?",
+    "uz": "Ko'tarilyapman! Chiptalar sendami?"
+   },
+   {
+    "speaker": "B",
+    "ru": "У меня́. Попко́рн брать?",
+    "uz": "Menda. Popkorn olaymi?"
+   },
+   {
+    "speaker": "A",
+    "ru": "Бери́ большо́й, солёный. И ко́лу.",
+    "uz": "Kattasini ol, sho'rini. Kola ham."
+   },
+   {
+    "speaker": "B",
+    "ru": "А о чём хоть фильм?",
+    "uz": "Film nima haqida o'zi?"
+   },
+   {
+    "speaker": "A",
+    "ru": "Про одного́ че́ла, кото́рый живёт на Луне́.",
+    "uz": "Oyda yashaydigan bir yigit haqida."
+   },
+   {
+    "speaker": "B",
+    "ru": "Прико́льно. Говоря́т, концо́вка кла́ссная.",
+    "uz": "Qiziq ekan. Oxiri zo'r deyishyapti."
+   },
+   {
+    "speaker": "A",
+    "ru": "Тс-с, то́лько не расска́зывай!",
+    "uz": "Tss, faqat aytib berma!"
+   }
+  ],
+  "phrases": [
+   {
+    "ru": "Биле́ты у тебя́?",
+    "uz": "Chiptalar sendami?"
+   },
+   {
+    "ru": "А о чём хоть фильм?",
+    "uz": "Film nima haqida o'zi?"
+   },
+   {
+    "ru": "то́лько не расска́зывай",
+    "uz": "faqat aytib berma"
+   }
+  ],
+  "reduced": [
+   {
+    "form": "чел",
+    "full": "челове́к",
+    "example": "Про одного́ че́ла, кото́рый живёт на Луне́.",
+    "uz": "«Человек» ning yoshlar varianti: «bir yigit, bir bola»."
+   },
+   {
+    "form": "прикольно",
+    "full": "интере́сно, заба́вно",
+    "example": "Прико́льно. Говоря́т, концо́вка кла́ссная.",
+    "uz": "«Qiziq, zo'r ekan» — yengil ijobiy baho."
+   }
+  ],
+  "quiz": [
+   {
+    "q": "Chiptalar kimda?",
+    "options": [
+     "Dilnozada",
+     "Maksda",
+     "Kassada"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Film nima haqida?",
+    "options": [
+     "Oyda yashaydigan odam haqida",
+     "Urush haqida",
+     "Sevgi haqida"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Dilnoza nimadan qo'rqyapti?",
+    "options": [
+     "Kechikishdan",
+     "Popkorn tugashidan",
+     "Filmning oxirini aytib qo'yishidan"
+    ],
+    "answer": 2
+   }
+  ]
+ },
+ {
+  "id": "wrong-number",
+  "title": "Raqamdan adashdingiz",
+  "emoji": "☎️",
+  "place": "Telefon suhbati",
+  "level": 1,
+  "speakers": [
+   {
+    "id": "B",
+    "name": "Незнакомец",
+    "voice": "b"
+   },
+   {
+    "id": "A",
+    "name": "Гуля",
+    "voice": "a"
+   }
+  ],
+  "lines": [
+   {
+    "speaker": "B",
+    "ru": "Алло́, Серёжа?",
+    "uz": "Allo, Seryojami?"
+   },
+   {
+    "speaker": "A",
+    "ru": "Нет, вы оши́блись но́мером.",
+    "uz": "Yo'q, raqamdan adashdingiz."
+   },
+   {
+    "speaker": "B",
+    "ru": "Как оши́бся? Э́то же Серёжин но́мер!",
+    "uz": "Qanday adashdim? Bu Seryojaning raqami-ku!"
+   },
+   {
+    "speaker": "A",
+    "ru": "А како́й но́мер вы набира́ете?",
+    "uz": "Qaysi raqamni teryapsiz?"
+   },
+   {
+    "speaker": "B",
+    "ru": "Девяно́сто, сто два́дцать, три́дцать три, со́рок.",
+    "uz": "To'qson, bir yuz yigirma, o'ttiz uch, qirq."
+   },
+   {
+    "speaker": "A",
+    "ru": "У меня́ в конце́ со́рок оди́н.",
+    "uz": "Mening oxirida qirq bir."
+   },
+   {
+    "speaker": "B",
+    "ru": "Ой, прости́те, пожа́луйста! Не туда́ попа́л.",
+    "uz": "Voy, kechirasiz! Noto'g'ri tushibman."
+   },
+   {
+    "speaker": "A",
+    "ru": "Ничего́, быва́ет.",
+    "uz": "Hechqisi yo'q, bo'lib turadi."
+   }
+  ],
+  "phrases": [
+   {
+    "ru": "вы оши́блись но́мером",
+    "uz": "raqamdan adashdingiz"
+   },
+   {
+    "ru": "Не туда́ попа́л",
+    "uz": "Noto'g'ri tushibman"
+   },
+   {
+    "ru": "Ничего́, быва́ет",
+    "uz": "Hechqisi yo'q, bo'lib turadi"
+   }
+  ],
+  "reduced": [
+   {
+    "form": "бывает",
+    "full": "тако́е иногда́ случа́ется",
+    "example": "Ничего́, быва́ет.",
+    "uz": "«Bo'lib turadi» — birovning xatosini yengil kechirish."
+   },
+   {
+    "form": "же",
+    "full": "ведь",
+    "example": "Э́то же Серёжин но́мер!",
+    "uz": "«-ku» yuklamasi: «Bu Seryojaning raqami-ku!»"
+   }
+  ],
+  "quiz": [
+   {
+    "q": "Erkak kimga qo'ng'iroq qilmoqchi edi?",
+    "options": [
+     "Gulyaga",
+     "Seryojaga",
+     "Shifokorga"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Xato nimada edi?",
+    "options": [
+     "Oxirgi raqamda",
+     "Kodda",
+     "Ismda"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Gulya qanday munosabat bildirdi?",
+    "options": [
+     "Jahli chiqdi",
+     "Go'shakni qo'ydi",
+     "Xotirjam qabul qildi"
+    ],
+    "answer": 2
+   }
+  ]
+ },
+ {
+  "id": "delivery",
+  "title": "Kuryer keldi",
+  "emoji": "📦",
+  "place": "Uy, domofon",
+  "level": 1,
+  "speakers": [
+   {
+    "id": "B",
+    "name": "Курьер",
+    "voice": "b"
+   },
+   {
+    "id": "A",
+    "name": "Малика",
+    "voice": "a"
+   }
+  ],
+  "lines": [
+   {
+    "speaker": "B",
+    "ru": "Доста́вка! Како́й у вас эта́ж?",
+    "uz": "Yetkazib berish! Qaysi qavat?"
+   },
+   {
+    "speaker": "A",
+    "ru": "Седьмо́й. Лифт, к сожале́нию, не рабо́тает.",
+    "uz": "Yettinchi. Lift, afsuski, ishlamayapti."
+   },
+   {
+    "speaker": "B",
+    "ru": "Мда… Ну ла́дно, поднима́юсь.",
+    "uz": "Hmm... Mayli, ko'tarilyapman."
+   },
+   {
+    "speaker": "A",
+    "ru": "Ой, спаси́бо вам огро́мное! Води́чки?",
+    "uz": "Voy, katta rahmat! Suv ichasizmi?"
+   },
+   {
+    "speaker": "B",
+    "ru": "Не откажу́сь. Распиши́тесь вот здесь.",
+    "uz": "Yo'q demayman. Mana shu yerga imzo qo'ying."
+   },
+   {
+    "speaker": "A",
+    "ru": "Гото́во. А сда́ча с пяти́ ты́сяч бу́дет?",
+    "uz": "Tayyor. Besh mingdan qaytim bo'ladimi?"
+   },
+   {
+    "speaker": "B",
+    "ru": "Найдётся. Держи́те.",
+    "uz": "Topiladi. Oling."
+   },
+   {
+    "speaker": "A",
+    "ru": "Сда́чу оста́вьте себе́. Хоро́шего дня!",
+    "uz": "Qaytimni o'zingizga qoldiring. Kuningiz xayrli o'tsin!"
+   }
+  ],
+  "phrases": [
+   {
+    "ru": "Како́й у вас эта́ж?",
+    "uz": "Qaysi qavatdasiz?"
+   },
+   {
+    "ru": "Распиши́тесь вот здесь",
+    "uz": "Mana shu yerga imzo qo'ying"
+   },
+   {
+    "ru": "Сда́чу оста́вьте себе́",
+    "uz": "Qaytim o'zingizga qolsin"
+   }
+  ],
+  "reduced": [
+   {
+    "form": "мда",
+    "full": "да, неприя́тно",
+    "example": "Мда… Ну ла́дно, поднима́юсь.",
+    "uz": "«Hmm, yaxshi emas» — hafsala pir bo'lganda chiqadigan tovush."
+   },
+   {
+    "form": "водички",
+    "full": "воды́",
+    "example": "Води́чки?",
+    "uz": "Bitta so'zli taklif: «Suv ichasizmi?» Kichraytirma — mehribon ohang."
+   }
+  ],
+  "quiz": [
+   {
+    "q": "Malika nechanchi qavatda yashaydi?",
+    "options": [
+     "Yettinchi",
+     "Ikkinchi",
+     "To'qqizinchi"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Nima ishlamayapti?",
+    "options": [
+     "Domofon",
+     "Lift",
+     "Telefon"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Malika qaytimni nima qildi?",
+    "options": [
+     "Sanab oldi",
+     "So'ramadi, chunki yo'q edi",
+     "Kuryerga qoldirdi"
+    ],
+    "answer": 2
+   }
+  ]
+ },
+ {
+  "id": "new-year",
+  "title": "Yangi yil oldidan",
+  "emoji": "🎄",
+  "place": "Uy, oshxona",
+  "level": 2,
+  "speakers": [
+   {
+    "id": "A",
+    "name": "Бабушка",
+    "voice": "a"
+   },
+   {
+    "id": "B",
+    "name": "Артур",
+    "voice": "b"
+   }
+  ],
+  "lines": [
+   {
+    "speaker": "A",
+    "ru": "Арту́р, ты ёлку уже́ наряди́л?",
+    "uz": "Artur, archani bezab bo'ldingmi?"
+   },
+   {
+    "speaker": "B",
+    "ru": "Почти́. Оста́лась то́лько звезда́.",
+    "uz": "Deyarli. Faqat yulduzi qoldi."
+   },
+   {
+    "speaker": "A",
+    "ru": "Молоде́ц. А я оливье́ ре́жу. Попро́буй-ка!",
+    "uz": "Barakalla. Men olivye to'g'rayapman. Tatib ko'r-chi!"
+   },
+   {
+    "speaker": "B",
+    "ru": "М-м, па́льчики обли́жешь! Со́ли бы чуть-чуть.",
+    "uz": "Mm, juda mazali! Ozgina tuz bo'lsa."
+   },
+   {
+    "speaker": "A",
+    "ru": "Во ско́лько го́сти приду́т?",
+    "uz": "Mehmonlar soat nechada kelishadi?"
+   },
+   {
+    "speaker": "B",
+    "ru": "Обеща́ли к девяти́, но, как всегда́, опозда́ют.",
+    "uz": "To'qqizga va'da berishdi, lekin har doimgidek kechikishadi."
+   },
+   {
+    "speaker": "A",
+    "ru": "Гла́вное, что́бы до бо́я кура́нтов успе́ли!",
+    "uz": "Asosiysi, kuranta bong urguncha yetib kelishsin!"
+   },
+   {
+    "speaker": "B",
+    "ru": "Ба, с наступа́ющим тебя́!",
+    "uz": "Buvi, kirib kelayotgan yil bilan!"
+   }
+  ],
+  "phrases": [
+   {
+    "ru": "Попро́буй-ка",
+    "uz": "Tatib ko'r-chi"
+   },
+   {
+    "ru": "Со́ли бы чуть-чуть",
+    "uz": "Ozgina tuz bo'lsa"
+   },
+   {
+    "ru": "С наступа́ющим",
+    "uz": "Kirib kelayotgan bayram bilan"
+   }
+  ],
+  "reduced": [
+   {
+    "form": "с наступающим",
+    "full": "с наступа́ющим Но́вым го́дом",
+    "example": "Ба, с наступа́ющим тебя́!",
+    "uz": "31-dekabrgacha shunday tabriklashadi; bayramdan keyin — «с наступившим»."
+   },
+   {
+    "form": "ба",
+    "full": "ба́бушка",
+    "example": "Ба, с наступа́ющим тебя́!",
+    "uz": "Murojaatda so'zlar qisqaradi: ба, мам, пап, Свет, Тань."
+   },
+   {
+    "form": "попробуй-ка",
+    "full": "попро́буй, пожа́луйста",
+    "example": "Попро́буй-ка!",
+    "uz": "«-ка» yumshoq undov: «-chi»."
+   }
+  ],
+  "quiz": [
+   {
+    "q": "Archada nima yetishmayapti?",
+    "options": [
+     "Chiroqlar",
+     "Yulduz",
+     "Sharlar"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Buvisi nima tayyorlayapti?",
+    "options": [
+     "Olivye",
+     "Palov",
+     "Tort"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Mehmonlar nechaga va'da berishdi?",
+    "options": [
+     "Yettiga",
+     "O'n ikkiga",
+     "To'qqizga"
+    ],
+    "answer": 2
+   }
+  ]
+ },
+ {
+  "id": "lost-phone",
+  "title": "Yo'qolgan telefon",
+  "emoji": "📱",
+  "place": "Kafe",
+  "level": 2,
+  "speakers": [
+   {
+    "id": "B",
+    "name": "Бармен",
+    "voice": "b"
+   },
+   {
+    "id": "A",
+    "name": "Шахноза",
+    "voice": "a"
+   }
+  ],
+  "lines": [
+   {
+    "speaker": "A",
+    "ru": "Извини́те, вы не находи́ли телефо́н?",
+    "uz": "Kechirasiz, telefon topib olmadingizmi?"
+   },
+   {
+    "speaker": "B",
+    "ru": "Находи́ли оди́н. Како́й у вас?",
+    "uz": "Bittasini topgandik. Sizniki qanday?"
+   },
+   {
+    "speaker": "A",
+    "ru": "Бе́лый, в си́нем чехле́.",
+    "uz": "Oq, ko'k g'ilofda."
+   },
+   {
+    "speaker": "B",
+    "ru": "А что на заста́вке? Для прове́рки.",
+    "uz": "Ekranida nima bor? Tekshirish uchun."
+   },
+   {
+    "speaker": "A",
+    "ru": "Моя́ соба́ка, ры́жая така́я.",
+    "uz": "Itim, malla rangli."
+   },
+   {
+    "speaker": "B",
+    "ru": "То́чно! Держи́те, растеря́ша.",
+    "uz": "To'g'ri! Oling, parishonxotir."
+   },
+   {
+    "speaker": "A",
+    "ru": "Фух, сла́ва бо́гу! Я чуть с ума́ не сошла́.",
+    "uz": "Uf, xudoga shukur! Aqldan ozay dedim."
+   },
+   {
+    "speaker": "B",
+    "ru": "Он под дива́ном лежа́л.",
+    "uz": "Divan tagida yotgan ekan."
+   }
+  ],
+  "phrases": [
+   {
+    "ru": "вы не находи́ли телефо́н?",
+    "uz": "telefon topib olmadingizmi?"
+   },
+   {
+    "ru": "Я чуть с ума́ не сошла́",
+    "uz": "Aqldan ozay dedim"
+   },
+   {
+    "ru": "сла́ва бо́гу",
+    "uz": "xudoga shukur"
+   }
+  ],
+  "reduced": [
+   {
+    "form": "фух",
+    "full": "како́е облегче́ние",
+    "example": "Фух, сла́ва бо́гу!",
+    "uz": "«Uf!» — yengil tortganda chiqadigan tovush."
+   },
+   {
+    "form": "точно",
+    "full": "ве́рно, пра́вильно",
+    "example": "То́чно! Держи́те.",
+    "uz": "«To'ppa-to'g'ri!» — bir so'zli tasdiq."
+   },
+   {
+    "form": "держите",
+    "full": "возьми́те",
+    "example": "Держи́те, растеря́ша.",
+    "uz": "Narsa uzatganda «oling» — so'zma-so'z «ushlang»."
+   }
+  ],
+  "quiz": [
+   {
+    "q": "Telefon qanday edi?",
+    "options": [
+     "Qora",
+     "Oq, ko'k g'ilofda",
+     "Qizil"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Barmen qanday tekshirdi?",
+    "options": [
+     "Ekrandagi rasmni so'radi",
+     "Parolni so'radi",
+     "Pasportni so'radi"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Telefon qayerda yotgan ekan?",
+    "options": [
+     "Stol ustida",
+     "Kassada",
+     "Divan tagida"
+    ],
+    "answer": 2
+   }
+  ]
+ }
+]

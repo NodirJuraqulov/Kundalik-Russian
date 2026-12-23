@@ -1,8 +1,10 @@
 import { useEffect, useRef, useState } from 'react'
 import { Eye, EyeOff, Pause, Play, Snail, Zap } from 'lucide-react'
 import type { Scene } from '../../content/types'
+import { stripStress } from '../../core/text'
 import { speakerName } from '../../core/session/build'
 import { useHotkeys } from '../../hooks/useHotkeys'
+import { useRu } from '../../hooks/useRu'
 import { useSpeak, useVoiceStatus } from '../../hooks/useSpeak'
 import { cue } from '../../services/feedback'
 import { speakSequence, stopSpeaking } from '../../services/speech'
@@ -15,6 +17,7 @@ import { Segmented } from '../../ui/Switch'
 import { OptionButton } from '../../ui/Option'
 import { optionState } from '../../ui/optionState'
 import { highlightPhrases } from './highlight'
+import { Ru } from '../../ui/Ru'
 
 type Phase = 'watch' | 'learn' | 'quiz' | 'done'
 
@@ -30,8 +33,9 @@ export function ScenePlayer({ scene, onComplete, embedded = false }: { scene: Sc
   const voiceUri = useSettings((s) => s.voiceUri)
   const voice = useVoiceStatus()
   const { say } = useSpeak()
+  const ru = useRu()
   const cancel = useRef<(() => void) | null>(null)
-  const phrases = scene.phrases.map((p) => p.en)
+  const phrases = scene.phrases.map((p) => p.ru)
   const voiceOf = (id: string) => scene.speakers.find((s) => s.id === id)?.voice === 'b'
 
   useEffect(() => () => cancel.current?.(), [])
@@ -48,7 +52,7 @@ export function ScenePlayer({ scene, onComplete, embedded = false }: { scene: Sc
       return
     }
     cancel.current = speakSequence(
-      scene.lines.map((l) => ({ text: l.en, alt: voiceOf(l.speaker) })),
+      scene.lines.map((l) => ({ text: l.ru, alt: voiceOf(l.speaker) })),
       { rate: slow ? 0.7 : 1, voiceUri, onLine: (i) => setPlaying(i), onEnd: () => setPlaying(null) },
     )
   }
@@ -57,7 +61,7 @@ export function ScenePlayer({ scene, onComplete, embedded = false }: { scene: Sc
     if (!l) return
     cancel.current?.()
     setPlaying(i)
-    say(l.en, { slow, alt: voiceOf(l.speaker) })
+    say(l.ru, { slow, alt: voiceOf(l.speaker) })
     setTimeout(() => setPlaying((p) => (p === i ? null : p)), 2500)
   }
 
@@ -148,16 +152,14 @@ export function ScenePlayer({ scene, onComplete, embedded = false }: { scene: Sc
                   <button
                     type="button"
                     onClick={() => playLine(i)}
-                    aria-label={`Tinglash: ${l.en}`}
+                    aria-label={`Tinglash: ${stripStress(l.ru)}`}
                     className={cn(
                       'max-w-[90%] rounded-[18px] px-4 py-3 text-left transition-all sm:max-w-[80%]',
                       right ? 'rounded-br-[6px] bg-sky-soft' : 'rounded-bl-[6px] bg-surface shadow-sm',
                       active && 'ring-4 ring-brand/30',
                     )}
                   >
-                    <span className="block text-[1.0625rem] font-semibold leading-snug" lang="en">
-                      {highlightPhrases(l.en, phrases)}
-                    </span>
+                    <span className="block text-[1.0625rem] font-semibold leading-snug" lang="ru">{highlightPhrases(ru(l.ru), phrases)}</span>
                     {showUz && <span className="mt-1 block text-sm text-ink-2">{l.uz}</span>}
                   </button>
                 </li>
@@ -176,12 +178,12 @@ export function ScenePlayer({ scene, onComplete, embedded = false }: { scene: Sc
             <h3 className="mb-3 text-lg font-bold">Muhim iboralar</h3>
             <ul className="grid gap-2 sm:grid-cols-2">
               {scene.phrases.map((p) => (
-                <li key={p.en} className="flex items-center gap-3 rounded-[16px] border border-line bg-surface p-3">
+                <li key={p.ru} className="flex items-center gap-3 rounded-[16px] border border-line bg-surface p-3">
                   <div className="min-w-0 flex-1">
-                    <p className="font-extrabold" lang="en">{p.en}</p>
+                    <p className="font-extrabold" lang="ru"><Ru>{p.ru}</Ru></p>
                     <p className="text-sm text-ink-2">{p.uz}</p>
                   </div>
-                  <AudioButton text={p.en} size="sm" withSlow />
+                  <AudioButton text={p.ru} size="sm" withSlow />
                 </li>
               ))}
             </ul>
@@ -195,9 +197,9 @@ export function ScenePlayer({ scene, onComplete, embedded = false }: { scene: Sc
               {scene.reduced.map((r) => (
                 <li key={r.form} className="rounded-[16px] bg-sun-soft/70 p-4">
                   <div className="flex flex-wrap items-center gap-2">
-                    <span className="rounded-[8px] bg-surface px-2 py-0.5 font-display text-lg font-extrabold" lang="en">{r.form}</span>
+                    <span className="rounded-[8px] bg-surface px-2 py-0.5 font-display text-lg font-extrabold" lang="ru"><Ru>{r.form}</Ru></span>
                     <span className="text-ink-3" aria-hidden>=</span>
-                    <span className="font-bold" lang="en">{r.full}</span>
+                    <span className="font-bold" lang="ru"><Ru>{r.full}</Ru></span>
                     <span className="ml-auto flex gap-1">
                       <AudioButton text={r.example} size="sm" label={`Tinglash: ${r.example}`} />
                       <button type="button" onClick={() => say(r.example, { slow: true })} aria-label="Sekin tinglash" className="grid size-11 place-items-center rounded-full bg-surface text-ink-2">
@@ -205,7 +207,7 @@ export function ScenePlayer({ scene, onComplete, embedded = false }: { scene: Sc
                       </button>
                     </span>
                   </div>
-                  <p className="mt-2 font-semibold" lang="en">“{r.example}”</p>
+                  <p className="mt-2 font-semibold" lang="ru">“<Ru>{r.example}</Ru>”</p>
                   <p className="text-sm text-ink-2">{r.uz}</p>
                 </li>
               ))}

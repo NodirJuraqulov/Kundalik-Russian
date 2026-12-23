@@ -3,7 +3,7 @@ import type { Step } from '../../../core/session/types'
 
 export interface Feedback {
   correct: boolean | null
-  /** To'g'ri javob (inglizcha). */
+  /** To'g'ri javob (ruscha). */
   answer?: string
   /** Tarjimasi yoki izoh. */
   uz?: string

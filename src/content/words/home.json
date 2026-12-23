@@ -1,0 +1,950 @@
+[
+ {
+  "id": "dom",
+  "ru": "дом",
+  "uz": "uy",
+  "partOfSpeech": "noun",
+  "topic": "home",
+  "level": 1,
+  "emoji": "🏠",
+  "exampleRu": "Наш дом ря́дом с па́рком.",
+  "exampleUz": "Uyimiz bog'ga yaqin.",
+  "gender": "m",
+  "cases": [
+   "до́ма",
+   "до́му",
+   "дом",
+   "до́мом",
+   "до́ме"
+  ],
+  "plural": "дома́"
+ },
+ {
+  "id": "kvartira",
+  "ru": "кварти́ра",
+  "uz": "kvartira, xonadon",
+  "partOfSpeech": "noun",
+  "topic": "home",
+  "level": 1,
+  "emoji": "🏢",
+  "exampleRu": "Мы снима́ем двухко́мнатную кварти́ру.",
+  "exampleUz": "Biz ikki xonali kvartira ijaraga olganmiz.",
+  "gender": "f",
+  "cases": [
+   "кварти́ры",
+   "кварти́ре",
+   "кварти́ру",
+   "кварти́рой",
+   "кварти́ре"
+  ],
+  "place": "в"
+ },
+ {
+  "id": "komnata",
+  "ru": "ко́мната",
+  "uz": "xona",
+  "partOfSpeech": "noun",
+  "topic": "home",
+  "level": 1,
+  "emoji": "🚪",
+  "exampleRu": "Моя́ ко́мната о́чень све́тлая.",
+  "exampleUz": "Xonam juda yorug'.",
+  "gender": "f",
+  "cases": [
+   "ко́мнаты",
+   "ко́мнате",
+   "ко́мнату",
+   "ко́мнатой",
+   "ко́мнате"
+  ],
+  "place": "в"
+ },
+ {
+  "id": "kukhnya",
+  "ru": "ку́хня",
+  "uz": "oshxona",
+  "partOfSpeech": "noun",
+  "topic": "home",
+  "level": 1,
+  "emoji": "🍳",
+  "exampleRu": "Все сидя́т на ку́хне.",
+  "exampleUz": "Hamma oshxonada o'tiribdi.",
+  "gender": "f",
+  "cases": [
+   "ку́хни",
+   "ку́хне",
+   "ку́хню",
+   "ку́хней",
+   "ку́хне"
+  ],
+  "place": "на"
+ },
+ {
+  "id": "dverj",
+  "ru": "дверь",
+  "uz": "eshik",
+  "partOfSpeech": "noun",
+  "topic": "home",
+  "level": 1,
+  "emoji": "🚪",
+  "exampleRu": "Закро́йте дверь, пожа́луйста.",
+  "exampleUz": "Eshikni yoping, iltimos.",
+  "gender": "f",
+  "cases": [
+   "две́ри",
+   "две́ри",
+   "дверь",
+   "две́рью",
+   "две́ри"
+  ]
+ },
+ {
+  "id": "okno",
+  "ru": "окно́",
+  "uz": "deraza",
+  "partOfSpeech": "noun",
+  "topic": "home",
+  "level": 1,
+  "emoji": "🪟",
+  "exampleRu": "Откро́йте окно́, здесь ду́шно.",
+  "exampleUz": "Derazani oching, bu yer dim.",
+  "gender": "n",
+  "cases": [
+   "окна́",
+   "окну́",
+   "окно́",
+   "окно́м",
+   "окне́"
+  ]
+ },
+ {
+  "id": "stol",
+  "ru": "стол",
+  "uz": "stol",
+  "partOfSpeech": "noun",
+  "topic": "home",
+  "level": 1,
+  "emoji": "🪑",
+  "exampleRu": "Ключи́ лежа́т на столе́.",
+  "exampleUz": "Kalitlar stolda yotibdi.",
+  "gender": "m",
+  "cases": [
+   "стола́",
+   "столу́",
+   "стол",
+   "столо́м",
+   "столе́"
+  ]
+ },
+ {
+  "id": "stul",
+  "ru": "стул",
+  "uz": "stul",
+  "partOfSpeech": "noun",
+  "topic": "home",
+  "level": 1,
+  "emoji": "🪑",
+  "exampleRu": "Возьми́те стул и сади́тесь.",
+  "exampleUz": "Stul oling-da, o'tiring.",
+  "gender": "m",
+  "cases": [
+   "сту́ла",
+   "сту́лу",
+   "стул",
+   "сту́лом",
+   "сту́ле"
+  ],
+  "plural": "сту́лья"
+ },
+ {
+  "id": "krovatj",
+  "ru": "крова́ть",
+  "uz": "karavot",
+  "partOfSpeech": "noun",
+  "topic": "home",
+  "level": 1,
+  "emoji": "🛏️",
+  "exampleRu": "Ребёнок спит в свое́й крова́ти.",
+  "exampleUz": "Bola o'z karavotida uxlayapti.",
+  "gender": "f",
+  "cases": [
+   "крова́ти",
+   "крова́ти",
+   "крова́ть",
+   "крова́тью",
+   "крова́ти"
+  ]
+ },
+ {
+  "id": "klyuch",
+  "ru": "ключ",
+  "uz": "kalit",
+  "partOfSpeech": "noun",
+  "topic": "home",
+  "level": 1,
+  "emoji": "🔑",
+  "exampleRu": "Я {забы́л|забы́ла} ключи́ дома́.",
+  "exampleUz": "Kalitlarni uyda unutibman.",
+  "gender": "m",
+  "cases": [
+   "ключа́",
+   "ключу́",
+   "ключ",
+   "ключо́м",
+   "ключе́"
+  ]
+ },
+ {
+  "id": "otkrytj",
+  "ru": "откры́ть",
+  "uz": "ochmoq",
+  "partOfSpeech": "verb",
+  "topic": "home",
+  "level": 1,
+  "emoji": "🔓",
+  "exampleRu": "Помоги́те мне откры́ть ба́нку.",
+  "exampleUz": "Bankani ochishga yordam bering.",
+  "aspect": "pf",
+  "pair": "открыва́ть",
+  "forms": [
+   "откро́ю",
+   "откро́ешь",
+   "откро́ют"
+  ]
+ },
+ {
+  "id": "zakrytj",
+  "ru": "закры́ть",
+  "uz": "yopmoq",
+  "partOfSpeech": "verb",
+  "topic": "home",
+  "level": 1,
+  "emoji": "🔒",
+  "exampleRu": "Не забу́дь закры́ть окно́.",
+  "exampleUz": "Derazani yopishni unutma.",
+  "aspect": "pf",
+  "pair": "закрыва́ть",
+  "forms": [
+   "закро́ю",
+   "закро́ешь",
+   "закро́ют"
+  ]
+ },
+ {
+  "id": "vklyuchitj",
+  "ru": "включи́ть",
+  "uz": "yoqmoq (asbob, chiroq)",
+  "partOfSpeech": "verb",
+  "topic": "home",
+  "level": 1,
+  "emoji": "💡",
+  "exampleRu": "Включи́, пожа́луйста, свет.",
+  "exampleUz": "Chiroqni yoq, iltimos.",
+  "aspect": "pf",
+  "pair": "включа́ть",
+  "forms": [
+   "включу́",
+   "включи́шь",
+   "включа́т"
+  ]
+ },
+ {
+  "id": "vyklyuchitj",
+  "ru": "вы́ключить",
+  "uz": "o'chirmoq (asbob, chiroq)",
+  "partOfSpeech": "verb",
+  "topic": "home",
+  "level": 1,
+  "emoji": "🔌",
+  "exampleRu": "Я {забы́л|забы́ла} вы́ключить утю́г.",
+  "exampleUz": "Dazmolni o'chirishni unutibman.",
+  "aspect": "pf",
+  "pair": "выключа́ть",
+  "forms": [
+   "вы́ключу",
+   "вы́ключишь",
+   "вы́ключат"
+  ]
+ },
+ {
+  "id": "svet",
+  "ru": "свет",
+  "uz": "yorug'lik, chiroq; elektr",
+  "partOfSpeech": "noun",
+  "topic": "home",
+  "level": 1,
+  "emoji": "💡",
+  "exampleRu": "У нас опя́ть отключи́ли свет.",
+  "exampleUz": "Bizda yana svet o'chib qoldi.",
+  "gender": "m",
+  "cases": [
+   "све́та",
+   "све́ту",
+   "свет",
+   "све́том",
+   "све́те"
+  ]
+ },
+ {
+  "id": "voda",
+  "ru": "вода́",
+  "uz": "suv",
+  "partOfSpeech": "noun",
+  "topic": "home",
+  "level": 1,
+  "emoji": "💧",
+  "exampleRu": "Горя́чая вода́ бу́дет ве́чером.",
+  "exampleUz": "Issiq suv kechqurun bo'ladi.",
+  "gender": "f",
+  "cases": [
+   "воды́",
+   "воде́",
+   "во́ду",
+   "водо́й",
+   "воде́"
+  ]
+ },
+ {
+  "id": "tualet",
+  "ru": "туале́т",
+  "uz": "hojatxona",
+  "partOfSpeech": "noun",
+  "topic": "home",
+  "level": 1,
+  "emoji": "🚻",
+  "exampleRu": "Скажи́те, где у вас туале́т?",
+  "exampleUz": "Aytingchi, hojatxona qayerda?",
+  "gender": "m",
+  "cases": [
+   "туале́та",
+   "туале́ту",
+   "туале́т",
+   "туале́том",
+   "туале́те"
+  ],
+  "place": "в"
+ },
+ {
+  "id": "vannaya",
+  "ru": "ва́нная",
+  "uz": "vannaxona",
+  "partOfSpeech": "noun",
+  "topic": "home",
+  "level": 1,
+  "emoji": "🛁",
+  "exampleRu": "В ва́нной но́вое зе́ркало.",
+  "exampleUz": "Vannaxonada yangi oyna bor.",
+  "gender": "f",
+  "cases": [
+   "ва́нной",
+   "ва́нной",
+   "ва́нную",
+   "ва́нной",
+   "ва́нной"
+  ],
+  "place": "в"
+ },
+ {
+  "id": "sidetj",
+  "ru": "сиде́ть",
+  "uz": "o'tirmoq (holat)",
+  "partOfSpeech": "verb",
+  "topic": "home",
+  "level": 1,
+  "emoji": "🧎",
+  "exampleRu": "Мы сиди́м за столо́м.",
+  "exampleUz": "Biz stol atrofida o'tiribmiz.",
+  "aspect": "ipf",
+  "pair": "посиде́ть",
+  "forms": [
+   "сижу́",
+   "сиди́шь",
+   "сидя́т"
+  ]
+ },
+ {
+  "id": "lezhatj",
+  "ru": "лежа́ть",
+  "uz": "yotmoq (holat)",
+  "partOfSpeech": "verb",
+  "topic": "home",
+  "level": 1,
+  "emoji": "🛌",
+  "exampleRu": "Твой телефо́н лежи́т на дива́не.",
+  "exampleUz": "Telefoning divanda yotibdi.",
+  "aspect": "ipf",
+  "pair": "полежа́ть",
+  "forms": [
+   "лежу́",
+   "лежи́шь",
+   "лежа́т"
+  ]
+ },
+ {
+  "id": "etazh",
+  "ru": "эта́ж",
+  "uz": "qavat",
+  "partOfSpeech": "noun",
+  "topic": "home",
+  "level": 1,
+  "emoji": "🏬",
+  "exampleRu": "Мы живём на пя́том этаже́.",
+  "exampleUz": "Biz beshinchi qavatda yashaymiz.",
+  "gender": "m",
+  "cases": [
+   "этажа́",
+   "этажу́",
+   "эта́ж",
+   "этажо́м",
+   "этаже́"
+  ],
+  "place": "на"
+ },
+ {
+  "id": "lift",
+  "ru": "лифт",
+  "uz": "lift",
+  "partOfSpeech": "noun",
+  "topic": "home",
+  "level": 1,
+  "emoji": "🛗",
+  "exampleRu": "Лифт сего́дня не рабо́тает.",
+  "exampleUz": "Lift bugun ishlamayapti.",
+  "gender": "m",
+  "cases": [
+   "ли́фта",
+   "ли́фту",
+   "лифт",
+   "ли́фтом",
+   "ли́фте"
+  ]
+ },
+ {
+  "id": "podezd",
+  "ru": "подъе́зд",
+  "uz": "yo'lak, podyezd",
+  "partOfSpeech": "noun",
+  "topic": "home",
+  "level": 2,
+  "emoji": "🚪",
+  "exampleRu": "Наш подъе́зд — второ́й сле́ва.",
+  "exampleUz": "Podyezdimiz — chapdan ikkinchi.",
+  "gender": "m",
+  "cases": [
+   "подъе́зда",
+   "подъе́зду",
+   "подъе́зд",
+   "подъе́здом",
+   "подъе́зде"
+  ],
+  "place": "в"
+ },
+ {
+  "id": "dvor",
+  "ru": "двор",
+  "uz": "hovli",
+  "partOfSpeech": "noun",
+  "topic": "home",
+  "level": 1,
+  "emoji": "🌳",
+  "exampleRu": "Во дворе́ игра́ют де́ти.",
+  "exampleUz": "Hovlida bolalar o'ynayapti.",
+  "gender": "m",
+  "cases": [
+   "двора́",
+   "двору́",
+   "двор",
+   "дворо́м",
+   "дворе́"
+  ],
+  "place": "в"
+ },
+ {
+  "id": "kholodiljnik",
+  "ru": "холоди́льник",
+  "uz": "muzlatkich",
+  "partOfSpeech": "noun",
+  "topic": "home",
+  "level": 1,
+  "emoji": "🧊",
+  "exampleRu": "Молоко́ стои́т в холоди́льнике.",
+  "exampleUz": "Sut muzlatkichda turibdi.",
+  "gender": "m",
+  "cases": [
+   "холоди́льника",
+   "холоди́льнику",
+   "холоди́льник",
+   "холоди́льником",
+   "холоди́льнике"
+  ]
+ },
+ {
+  "id": "plita",
+  "ru": "плита́",
+  "uz": "plita, gaz plita",
+  "partOfSpeech": "noun",
+  "topic": "home",
+  "level": 2,
+  "emoji": "🔥",
+  "exampleRu": "Ча́йник уже́ стои́т на плите́.",
+  "exampleUz": "Choynak allaqachon plitada.",
+  "gender": "f",
+  "cases": [
+   "плиты́",
+   "плите́",
+   "плиту́",
+   "плито́й",
+   "плите́"
+  ]
+ },
+ {
+  "id": "posuda",
+  "ru": "посу́да",
+  "uz": "idish-tovoq",
+  "partOfSpeech": "noun",
+  "topic": "home",
+  "level": 2,
+  "emoji": "🍽️",
+  "exampleRu": "Сего́дня посу́ду мо́ешь ты.",
+  "exampleUz": "Bugun idishni sen yuvasan.",
+  "gender": "f",
+  "cases": [
+   "посу́ды",
+   "посу́де",
+   "посу́ду",
+   "посу́дой",
+   "посу́де"
+  ]
+ },
+ {
+  "id": "mebelj",
+  "ru": "ме́бель",
+  "uz": "mebel",
+  "partOfSpeech": "noun",
+  "topic": "home",
+  "level": 2,
+  "emoji": "🛋️",
+  "exampleRu": "Мы купи́ли но́вую ме́бель.",
+  "exampleUz": "Yangi mebel sotib oldik.",
+  "gender": "f",
+  "cases": [
+   "ме́бели",
+   "ме́бели",
+   "ме́бель",
+   "ме́белью",
+   "ме́бели"
+  ]
+ },
+ {
+  "id": "divan",
+  "ru": "дива́н",
+  "uz": "divan",
+  "partOfSpeech": "noun",
+  "topic": "home",
+  "level": 1,
+  "emoji": "🛋️",
+  "exampleRu": "Де́душка усну́л на дива́не.",
+  "exampleUz": "Bobom divanda uxlab qolibdi.",
+  "gender": "m",
+  "cases": [
+   "дива́на",
+   "дива́ну",
+   "дива́н",
+   "дива́ном",
+   "дива́не"
+  ]
+ },
+ {
+  "id": "shkaf",
+  "ru": "шкаф",
+  "uz": "shkaf",
+  "partOfSpeech": "noun",
+  "topic": "home",
+  "level": 2,
+  "emoji": "🚪",
+  "exampleRu": "Пове́сьте ку́ртку в шкаф.",
+  "exampleUz": "Kurtkani shkafga iling.",
+  "gender": "m",
+  "cases": [
+   "шка́фа",
+   "шка́фу",
+   "шкаф",
+   "шка́фом",
+   "шкафу́"
+  ]
+ },
+ {
+  "id": "odeyalo",
+  "ru": "одея́ло",
+  "uz": "ko'rpa",
+  "partOfSpeech": "noun",
+  "topic": "home",
+  "level": 2,
+  "emoji": "🛌",
+  "exampleRu": "Дай мне тёплое одея́ло.",
+  "exampleUz": "Menga issiq ko'rpa ber.",
+  "gender": "n",
+  "cases": [
+   "одея́ла",
+   "одея́лу",
+   "одея́ло",
+   "одея́лом",
+   "одея́ле"
+  ]
+ },
+ {
+  "id": "podushka",
+  "ru": "поду́шка",
+  "uz": "yostiq",
+  "partOfSpeech": "noun",
+  "topic": "home",
+  "level": 2,
+  "emoji": "🛏️",
+  "exampleRu": "Э́та поду́шка сли́шком мя́гкая.",
+  "exampleUz": "Bu yostiq juda yumshoq.",
+  "gender": "f",
+  "cases": [
+   "поду́шки",
+   "поду́шке",
+   "поду́шку",
+   "поду́шкой",
+   "поду́шке"
+  ]
+ },
+ {
+  "id": "polotentse",
+  "ru": "полоте́нце",
+  "uz": "sochiq",
+  "partOfSpeech": "noun",
+  "topic": "home",
+  "level": 2,
+  "emoji": "🧖",
+  "exampleRu": "Чи́стое полоте́нце виси́т в ва́нной.",
+  "exampleUz": "Toza sochiq vannaxonada osig'liq.",
+  "gender": "n",
+  "cases": [
+   "полоте́нца",
+   "полоте́нцу",
+   "полоте́нце",
+   "полоте́нцем",
+   "полоте́нце"
+  ]
+ },
+ {
+  "id": "mylo",
+  "ru": "мы́ло",
+  "uz": "sovun",
+  "partOfSpeech": "noun",
+  "topic": "home",
+  "level": 2,
+  "emoji": "🧼",
+  "exampleRu": "Мы́ло зако́нчилось, на́до купи́ть.",
+  "exampleUz": "Sovun tugabdi, olish kerak.",
+  "gender": "n",
+  "cases": [
+   "мы́ла",
+   "мы́лу",
+   "мы́ло",
+   "мы́лом",
+   "мы́ле"
+  ]
+ },
+ {
+  "id": "musor",
+  "ru": "му́сор",
+  "uz": "axlat, chiqindi",
+  "partOfSpeech": "noun",
+  "topic": "home",
+  "level": 2,
+  "emoji": "🗑️",
+  "exampleRu": "Вы́неси, пожа́луйста, му́сор.",
+  "exampleUz": "Axlatni chiqarib tashla, iltimos.",
+  "gender": "m",
+  "cases": [
+   "му́сора",
+   "му́сору",
+   "му́сор",
+   "му́сором",
+   "му́соре"
+  ]
+ },
+ {
+  "id": "ubiratj",
+  "ru": "убира́ть",
+  "uz": "yig'ishtirmoq, tozalamoq",
+  "partOfSpeech": "verb",
+  "topic": "home",
+  "level": 2,
+  "emoji": "🧹",
+  "exampleRu": "По суббо́там мы убира́ем кварти́ру.",
+  "exampleUz": "Shanba kunlari uyni yig'ishtiramiz.",
+  "aspect": "ipf",
+  "pair": "убра́ть",
+  "forms": [
+   "убира́ю",
+   "убира́ешь",
+   "убира́ют"
+  ]
+ },
+ {
+  "id": "mytj",
+  "ru": "мыть",
+  "uz": "yuvmoq",
+  "partOfSpeech": "verb",
+  "topic": "home",
+  "level": 2,
+  "emoji": "🧽",
+  "exampleRu": "Я {сам|сама́} мо́ю о́кна.",
+  "exampleUz": "Derazalarni o'zim yuvaman.",
+  "aspect": "ipf",
+  "pair": "помы́ть",
+  "forms": [
+   "мо́ю",
+   "мо́ешь",
+   "мо́ют"
+  ]
+ },
+ {
+  "id": "stiratj",
+  "ru": "стира́ть",
+  "uz": "kir yuvmoq",
+  "partOfSpeech": "verb",
+  "topic": "home",
+  "level": 2,
+  "emoji": "🧺",
+  "exampleRu": "Я стира́ю раз в неде́лю.",
+  "exampleUz": "Haftada bir marta kir yuvaman.",
+  "aspect": "ipf",
+  "pair": "постира́ть",
+  "forms": [
+   "стира́ю",
+   "стира́ешь",
+   "стира́ют"
+  ]
+ },
+ {
+  "id": "snimatj",
+  "ru": "снима́ть",
+  "uz": "ijaraga olmoq; yechmoq",
+  "partOfSpeech": "verb",
+  "topic": "home",
+  "level": 2,
+  "emoji": "🏠",
+  "exampleRu": "Они́ снима́ют кварти́ру в це́нтре.",
+  "exampleUz": "Ular markazda kvartira ijaraga olishgan.",
+  "aspect": "ipf",
+  "pair": "снять",
+  "forms": [
+   "снима́ю",
+   "снима́ешь",
+   "снима́ют"
+  ]
+ },
+ {
+  "id": "sdavatj",
+  "ru": "сдава́ть",
+  "uz": "ijaraga bermoq; topshirmoq",
+  "partOfSpeech": "verb",
+  "topic": "home",
+  "level": 2,
+  "emoji": "🔑",
+  "exampleRu": "Сосе́д сдаёт одну́ ко́мнату.",
+  "exampleUz": "Qo'shni bitta xonasini ijaraga beryapti.",
+  "aspect": "ipf",
+  "pair": "сдать",
+  "forms": [
+   "сдаю́",
+   "сдаёшь",
+   "сдаю́т"
+  ]
+ },
+ {
+  "id": "remont",
+  "ru": "ремо́нт",
+  "uz": "ta'mir",
+  "partOfSpeech": "noun",
+  "topic": "home",
+  "level": 2,
+  "emoji": "🛠️",
+  "exampleRu": "Мы де́лаем ремо́нт на ку́хне.",
+  "exampleUz": "Oshxonada ta'mir qilyapmiz.",
+  "gender": "m",
+  "cases": [
+   "ремо́нта",
+   "ремо́нту",
+   "ремо́нт",
+   "ремо́нтом",
+   "ремо́нте"
+  ]
+ },
+ {
+  "id": "slomatjsya",
+  "ru": "слома́ться",
+  "uz": "buzilmoq",
+  "partOfSpeech": "verb",
+  "topic": "home",
+  "level": 2,
+  "emoji": "💥",
+  "exampleRu": "У нас слома́лся холоди́льник.",
+  "exampleUz": "Muzlatkichimiz buzildi.",
+  "aspect": "pf",
+  "pair": "лома́ться",
+  "forms": [
+   "слома́юсь",
+   "слома́ешься",
+   "слома́ются"
+  ]
+ },
+ {
+  "id": "pochinitj",
+  "ru": "почини́ть",
+  "uz": "tuzatmoq",
+  "partOfSpeech": "verb",
+  "topic": "home",
+  "level": 2,
+  "emoji": "🔧",
+  "exampleRu": "Ма́стер почини́л стира́льную маши́ну.",
+  "exampleUz": "Usta kir yuvish mashinasini tuzatdi.",
+  "aspect": "pf",
+  "pair": "чини́ть",
+  "forms": [
+   "починю́",
+   "почи́нишь",
+   "почи́нят"
+  ]
+ },
+ {
+  "id": "khozyain",
+  "ru": "хозя́ин",
+  "uz": "uy egasi, xo'jayin",
+  "partOfSpeech": "noun",
+  "topic": "home",
+  "level": 2,
+  "emoji": "🧔",
+  "exampleRu": "Хозя́ин придёт за деньга́ми за́втра.",
+  "exampleUz": "Uy egasi ertaga pul uchun keladi.",
+  "gender": "m",
+  "animate": true,
+  "cases": [
+   "хозя́ина",
+   "хозя́ину",
+   "хозя́ина",
+   "хозя́ином",
+   "хозя́ине"
+  ],
+  "plural": "хозя́ева"
+ },
+ {
+  "id": "arenda",
+  "ru": "аре́нда",
+  "uz": "ijara",
+  "partOfSpeech": "noun",
+  "topic": "home",
+  "level": 3,
+  "emoji": "📄",
+  "exampleRu": "Аре́нда здесь ста́ла доро́же.",
+  "exampleUz": "Bu yerda ijara qimmatlashdi.",
+  "gender": "f",
+  "cases": [
+   "аре́нды",
+   "аре́нде",
+   "аре́нду",
+   "аре́ндой",
+   "аре́нде"
+  ]
+ },
+ {
+  "id": "kommunalka",
+  "ru": "коммуна́лка",
+  "uz": "kommunal to'lovlar",
+  "partOfSpeech": "noun",
+  "topic": "home",
+  "level": 3,
+  "emoji": "🧾",
+  "exampleRu": "Ско́лько вы пла́тите за коммуна́лку?",
+  "exampleUz": "Kommunalga qancha to'laysiz?",
+  "gender": "f",
+  "cases": [
+   "коммуна́лки",
+   "коммуна́лке",
+   "коммуна́лку",
+   "коммуна́лкой",
+   "коммуна́лке"
+  ],
+  "note": "Og'zaki: коммунальные услуги."
+ },
+ {
+  "id": "rozetka",
+  "ru": "розе́тка",
+  "uz": "rozetka",
+  "partOfSpeech": "noun",
+  "topic": "home",
+  "level": 3,
+  "emoji": "🔌",
+  "exampleRu": "Розе́тка здесь не рабо́тает.",
+  "exampleUz": "Bu yerda rozetka ishlamaydi.",
+  "gender": "f",
+  "cases": [
+   "розе́тки",
+   "розе́тке",
+   "розе́тку",
+   "розе́ткой",
+   "розе́тке"
+  ]
+ },
+ {
+  "id": "kran",
+  "ru": "кран",
+  "uz": "jo'mrak",
+  "partOfSpeech": "noun",
+  "topic": "home",
+  "level": 3,
+  "emoji": "🚰",
+  "exampleRu": "На ку́хне течёт кран.",
+  "exampleUz": "Oshxonada jo'mrak oqyapti.",
+  "gender": "m",
+  "cases": [
+   "кра́на",
+   "кра́ну",
+   "кран",
+   "кра́ном",
+   "кра́не"
+  ]
+ },
+ {
+  "id": "balkon",
+  "ru": "балко́н",
+  "uz": "balkon",
+  "partOfSpeech": "noun",
+  "topic": "home",
+  "level": 2,
+  "emoji": "🪴",
+  "exampleRu": "Мы пьём чай на балко́не.",
+  "exampleUz": "Balkonda choy ichamiz.",
+  "gender": "m",
+  "cases": [
+   "балко́на",
+   "балко́ну",
+   "балко́н",
+   "балко́ном",
+   "балко́не"
+  ],
+  "place": "на"
+ },
+ {
+  "id": "uyutnyy",
+  "ru": "ую́тный",
+  "uz": "shinam, qulay",
+  "partOfSpeech": "adjective",
+  "topic": "home",
+  "level": 3,
+  "emoji": "🕯️",
+  "exampleRu": "У вас о́чень ую́тный дом.",
+  "exampleUz": "Uyingiz juda shinam ekan.",
+  "adj": [
+   "ую́тная",
+   "ую́тное",
+   "ую́тные"
+  ]
+ }
+]

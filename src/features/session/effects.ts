@@ -37,11 +37,11 @@ export function applySubmission(step: Step, sub: Submission, session: SessionSta
       break
     case 'gap':
     case 'order':
-    case 'uz-en':
+    case 'uz-ru':
       if (step.wordId) nudgeWord(step.wordId, right)
       xp = right ? XP.exerciseCorrect : XP.exerciseTry
       break
-    case 'en-uz':
+    case 'ru-uz':
     case 'dialogue':
       xp = right ? XP.exerciseCorrect : XP.exerciseTry
       break

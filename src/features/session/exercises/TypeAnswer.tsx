@@ -1,10 +1,14 @@
 import { useEffect, useRef, useState } from 'react'
 import { Lightbulb } from 'lucide-react'
 import type { TypeStep } from '../../../core/session/types'
-import { checkTyped } from '../../../core/text'
+import { checkTyped, plainRu } from '../../../core/text'
 import { cue } from '../../../services/feedback'
+import { useSettings } from '../../../stores/settings'
 import { Button } from '../../../ui/Button'
+import { useCyrInputMode } from '../../../hooks/useCyrInputMode'
+import { CyrillicKeyboard } from '../../../ui/CyrillicKeyboard'
 import { cn } from '../../../ui/cn'
+import { grammarLabel } from '../../learn/grammar-label'
 import { ActionBar, Instruction } from './parts'
 import type { ExerciseProps } from './types'
 import { useWord } from './useWord'
@@ -15,24 +19,31 @@ export function TypeAnswer({ step, submit, locked }: ExerciseProps<TypeStep>) {
   const [hint, setHint] = useState(0)
   const [verdict, setVerdict] = useState<'correct' | 'almost' | 'wrong' | null>(null)
   const input = useRef<HTMLInputElement>(null)
+  const inputMode = useCyrInputMode()
+  const gender = useSettings((s) => s.gender)
 
   useEffect(() => {
     input.current?.focus({ preventScroll: true })
   }, [step.id])
 
   if (!w) return null
+  const plain = plainRu(w.ru, gender)
+  const pairs = w.pair?.split(/\s*\/\s*/) ?? []
   const check = () => {
     if (locked || verdict || !value.trim()) return
-    const v = checkTyped(value, [w.en])
+    const own = checkTyped(value, [w.ru, ...(w.accept ?? [])])
+    // Aspekt jufti ham o'zbekchada bir xil tarjima qilinadi — xato deb hisoblanmaydi
+    const isPair = own === 'wrong' && pairs.length > 0 && checkTyped(value, pairs) === 'correct'
+    const v = isPair ? 'correct' : own
     setVerdict(v)
     const ok = v !== 'wrong'
     cue(ok ? 'correct' : 'wrong')
     submit({
       correct: ok,
-      feedback: { correct: ok, almost: v === 'almost', answer: w.en, uz: w.uz, audio: w.en, note: v === 'almost' ? 'Deyarli! Kichik imlo xatosi bor.' : undefined },
+      feedback: { correct: ok, almost: v === 'almost', answer: w.ru, uz: w.uz, audio: w.ru, note: isPair ? 'Siz aspekt juftini yozdingiz — ma’nosi to‘g‘ri. Bu yerda kerakli shakl yuqorida.' : v === 'almost' ? 'Deyarli! Kichik imlo xatosi bor.' : undefined },
     })
   }
-  const hintText = w.en.slice(0, hint)
+  const hintText = plain.slice(0, hint)
   return (
     <form
       onSubmit={(e) => {
@@ -40,23 +51,25 @@ export function TypeAnswer({ step, submit, locked }: ExerciseProps<TypeStep>) {
         check()
       }}
     >
-      <Instruction icon="⌨️">Inglizcha yozing</Instruction>
-      <div className="mb-6 flex items-center gap-4">
+      <Instruction icon="⌨️">Ruscha yozing</Instruction>
+      <div className="mb-4 flex items-center gap-4 sm:mb-6">
         <span className="text-5xl" aria-hidden>{w.emoji}</span>
         <div className="min-w-0">
           <h2 className="text-3xl font-extrabold sm:text-4xl">{w.uz}</h2>
+          <p className="mt-1 text-sm font-semibold text-ink-3">{grammarLabel(w)}</p>
           <p className="mt-1 text-ink-3">{w.exampleUz}</p>
         </div>
       </div>
-      <label htmlFor="type-answer" className="sr-only">Inglizcha javob</label>
+      <label htmlFor="type-answer" className="sr-only">Ruscha javob</label>
       <input
         id="type-answer"
         ref={input}
-        lang="en"
+        lang="ru"
         autoComplete="off"
         autoCapitalize="none"
         autoCorrect="off"
         spellCheck={false}
+        inputMode={inputMode}
         enterKeyHint="done"
         value={value}
         disabled={locked}
@@ -71,17 +84,22 @@ export function TypeAnswer({ step, submit, locked }: ExerciseProps<TypeStep>) {
         )}
       />
       <div className="mt-3 flex items-center justify-between text-sm text-ink-3">
-        <span>{w.en.split(' ').length > 1 ? `${w.en.split(' ').length} ta so‘z` : `${w.en.length} ta harf`}</span>
+        <span>{plain.split(' ').length > 1 ? `${plain.split(' ').length} ta so‘z` : `${plain.length} ta harf`}</span>
         <button
           type="button"
-          disabled={locked || hint >= w.en.length - 1}
-          onClick={() => setHint((h) => Math.min(w.en.length - 1, h + 1))}
+          disabled={locked || hint >= plain.length - 1}
+          onClick={() => setHint((h) => Math.min(plain.length - 1, h + 1))}
           className="inline-flex min-h-11 items-center gap-1.5 rounded-full px-3 font-bold text-sun-ink hover:bg-sun-soft disabled:opacity-40"
         >
           <Lightbulb className="size-4" aria-hidden /> Yordam
         </button>
       </div>
       <ActionBar>
+        {!locked && (
+          <div className="mb-3">
+            <CyrillicKeyboard fieldRef={input} value={value} onChange={setValue} />
+          </div>
+        )}
         <Button type="submit" block size="lg" disabled={locked || !value.trim()}>
           Tekshirish
         </Button>

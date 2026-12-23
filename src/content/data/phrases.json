@@ -1,0 +1,429 @@
+[
+ {
+  "id": "ne-toropitesj",
+  "ru": "Не торопи́тесь",
+  "uz": "Shoshilmang, bemalol",
+  "example": "Не торопи́тесь, вре́мя ещё есть.",
+  "exampleUz": "Shoshilmang, hali vaqt bor."
+ },
+ {
+  "id": "kak-poluchitsya",
+  "ru": "Как полу́чится",
+  "uz": "Qanday chiqsa, shunday",
+  "example": "Прие́ду к семи́ и́ли как полу́чится.",
+  "exampleUz": "Yettiga boraman yoki qanday chiqsa."
+ },
+ {
+  "id": "mne-vsyo-ravno",
+  "ru": "Мне всё равно́",
+  "uz": "Menga farqi yo'q",
+  "example": "Мне всё равно́, выбира́й ты.",
+  "exampleUz": "Menga farqi yo'q, sen tanla.",
+  "note": "Ohangga ehtiyot bo'ling: sovuq aytilsa, befarqlik bo'lib eshitiladi."
+ },
+ {
+  "id": "nichego-strashnogo",
+  "ru": "Ничего́ стра́шного",
+  "uz": "Hechqisi yo'q",
+  "example": "Ничего́ стра́шного, я то́же {опозда́л|опозда́ла}.",
+  "exampleUz": "Hechqisi yo'q, men ham kechikdim."
+ },
+ {
+  "id": "ya-v-dele",
+  "ru": "Я в де́ле",
+  "uz": "Men ham qo'shilaman",
+  "example": "Е́дете в го́ры? Я в де́ле!",
+  "exampleUz": "Tog'ga ketyapsizlarmi? Men ham boraman!"
+ },
+ {
+  "id": "samo-soboy",
+  "ru": "Само́ собо́й",
+  "uz": "O'z-o'zidan, albatta",
+  "example": "Помо́жешь? — Само́ собо́й!",
+  "exampleUz": "Yordam berasanmi? — Albatta!"
+ },
+ {
+  "id": "na-vsyakiy-sluchay",
+  "ru": "На вся́кий слу́чай",
+  "uz": "Har ehtimolga qarshi",
+  "example": "Возьми́ ку́ртку на вся́кий слу́чай.",
+  "exampleUz": "Har ehtimolga qarshi kurtka ol."
+ },
+ {
+  "id": "ruki-ne-dokhodyat",
+  "ru": "Ру́ки не дохо́дят",
+  "uz": "Qo'lim tegmayapti",
+  "example": "Хочу́ убра́ться, но ру́ки не дохо́дят.",
+  "exampleUz": "Uyni yig'ishtirmoqchiman, lekin qo'lim tegmayapti."
+ },
+ {
+  "id": "ya-syt-po-gorlo",
+  "ru": "Я {сыт|сыта́} по го́рло",
+  "uz": "Bo'g'zimgacha to'ydim",
+  "example": "Я {сыт|сыта́} по го́рло э́тими обеща́ниями.",
+  "exampleUz": "Bu va'dalardan bo'g'zimgacha to'ydim.",
+  "note": "Ovqatga emas, jonga tekkan narsaga aytiladi."
+ },
+ {
+  "id": "day-znatj",
+  "ru": "Дай знать",
+  "uz": "Xabar ber",
+  "example": "Дай знать, когда́ прие́дешь.",
+  "exampleUz": "Kelganingda xabar ber."
+ },
+ {
+  "id": "kak-rukoy-snyalo",
+  "ru": "Как руко́й сня́ло",
+  "uz": "Qo'l bilan olib tashlagandek o'tdi",
+  "example": "{Вы́пил|Вы́пила} чай, и боль как руко́й сня́ло.",
+  "exampleUz": "Choy ichdim, og'riq qo'l bilan olgandek ketdi."
+ },
+ {
+  "id": "ni-pukha-ni-pera",
+  "ru": "Ни пу́ха ни пера́!",
+  "uz": "Omad! (imtihon oldidan)",
+  "example": "У тебя́ экза́мен? Ни пу́ха ни пера́!",
+  "exampleUz": "Imtihoning bormi? Omad!",
+  "note": "An'anaviy javob: «К чёрту!» — hazil, xafa bo'lishmaydi."
+ },
+ {
+  "id": "derzhi-menya-v-kurse",
+  "ru": "Держи́ меня́ в ку́рсе",
+  "uz": "Meni xabardor qilib tur",
+  "example": "Держи́ меня́ в ку́рсе, хорошо́?",
+  "exampleUz": "Meni xabardor qilib tur, xo'pmi?"
+ },
+ {
+  "id": "tishe-edeshj-daljshe-budeshj",
+  "ru": "Ти́ше е́дешь — да́льше бу́дешь",
+  "uz": "Shoshgan qiz erga yolchimas",
+  "example": "Не спеши́: ти́ше е́дешь — да́льше бу́дешь.",
+  "exampleUz": "Shoshilma: sekin yursang, uzoqqa borasan."
+ },
+ {
+  "id": "glaza-boyatsya-a-ruki-delayut",
+  "ru": "Глаза́ боя́тся, а ру́ки де́лают",
+  "uz": "Ko'z qo'rqoq, qo'l botir",
+  "example": "Рабо́ты мно́го, но глаза́ боя́тся, а ру́ки де́лают.",
+  "exampleUz": "Ish ko'p, lekin ko'z qo'rqoq, qo'l botir."
+ },
+ {
+  "id": "legko-skazatj",
+  "ru": "Легко́ сказа́ть",
+  "uz": "Aytish oson",
+  "example": "Бро́сить кури́ть? Легко́ сказа́ть!",
+  "exampleUz": "Chekishni tashlashmi? Aytish oson!"
+ },
+ {
+  "id": "eto-ne-moyo",
+  "ru": "Э́то не моё",
+  "uz": "Bu menga to'g'ri kelmaydi",
+  "example": "Я {про́бовал|про́бовала} бе́гать, но э́то не моё.",
+  "exampleUz": "Yugurib ko'rdim, lekin bu meniki emas ekan."
+ },
+ {
+  "id": "estj-takoe",
+  "ru": "Есть тако́е",
+  "uz": "Shunaqasi bor, tan olaman",
+  "example": "Ты уста́л? — Есть тако́е.",
+  "exampleUz": "Charchadingmi? — Shunaqasi bor."
+ },
+ {
+  "id": "ne-beri-v-golovu",
+  "ru": "Не бери́ в го́лову",
+  "uz": "Boshingni qotirma",
+  "example": "Не бери́ в го́лову, он пошути́л.",
+  "exampleUz": "Boshingni qotirma, u hazillashdi."
+ },
+ {
+  "id": "vsemu-svoyo-vremya",
+  "ru": "Всему́ своё вре́мя",
+  "uz": "Har narsaning o'z vaqti bor",
+  "example": "Не спеши́, всему́ своё вре́мя.",
+  "exampleUz": "Shoshilma, har narsaning o'z vaqti bor."
+ },
+ {
+  "id": "ya-ne-protiv",
+  "ru": "Я не про́тив",
+  "uz": "Qarshi emasman",
+  "example": "Пойдём пешко́м? — Я не про́тив.",
+  "exampleUz": "Piyoda boramizmi? — Qarshi emasman."
+ },
+ {
+  "id": "chuvstvuyte-sebya-kak-doma",
+  "ru": "Чу́вствуйте себя́ как дома́",
+  "uz": "O'zingizni uydagidek his qiling",
+  "example": "Проходи́те, чу́вствуйте себя́ как дома́.",
+  "exampleUz": "Kiring, o'zingizni uydagidek his qiling."
+ },
+ {
+  "id": "odno-drugomu-ne-meshaet",
+  "ru": "Одно́ друго́му не меша́ет",
+  "uz": "Biri ikkinchisiga xalal bermaydi",
+  "example": "Рабо́тай и учи́сь: одно́ друго́му не меша́ет.",
+  "exampleUz": "Ishla ham, o'qi ham: biri ikkinchisiga xalal bermaydi."
+ },
+ {
+  "id": "s-menya-khvatit",
+  "ru": "С меня́ хва́тит",
+  "uz": "Menga yetadi, bas",
+  "example": "Всё, с меня́ хва́тит, я ухожу́!",
+  "exampleUz": "Bo'ldi, menga yetadi, ketaman!"
+ },
+ {
+  "id": "v-dvukh-slovakh",
+  "ru": "В двух слова́х",
+  "uz": "Ikki og'iz so'z bilan",
+  "example": "Расскажи́ в двух слова́х, что случи́лось.",
+  "exampleUz": "Nima bo'lganini ikki og'iz so'z bilan aytib ber."
+ },
+ {
+  "id": "rukoy-podatj",
+  "ru": "Руко́й пода́ть",
+  "uz": "Qo'l uzatsa yetadi, juda yaqin",
+  "example": "До метро́ отсю́да руко́й пода́ть.",
+  "exampleUz": "Bu yerdan metro juda yaqin."
+ },
+ {
+  "id": "yazyk-do-kieva-dovedyot",
+  "ru": "Язы́к до Ки́ева доведёт",
+  "uz": "So'rab-so'rab Makkaga borsa bo'ladi",
+  "example": "Спроси́ доро́гу: язы́к до Ки́ева доведёт.",
+  "exampleUz": "Yo'lni so'ra: so'rab topsa bo'ladi."
+ },
+ {
+  "id": "vot-v-chyom-delo",
+  "ru": "Вот в чём де́ло",
+  "uz": "Gap bu yoqda ekan-da",
+  "example": "А, вот в чём де́ло! Тепе́рь поня́тно.",
+  "exampleUz": "Ha, gap bu yoqda ekan-da! Endi tushunarli."
+ },
+ {
+  "id": "chem-mogu-pomochj",
+  "ru": "Чем могу́ помо́чь?",
+  "uz": "Qanday yordam bera olaman?",
+  "example": "До́брый день, чем могу́ помо́чь?",
+  "exampleUz": "Yaxshi kun, qanday yordam bera olaman?"
+ },
+ {
+  "id": "budjte-dobry",
+  "ru": "Бу́дьте добры́",
+  "uz": "Marhamat qilsangiz (iltimos)",
+  "example": "Бу́дьте добры́, счёт, пожа́луйста.",
+  "exampleUz": "Marhamat qilsangiz, hisobni bering."
+ },
+ {
+  "id": "ty-menya-vyruchil",
+  "ru": "Ты меня́ {вы́ручил|вы́ручила}",
+  "uz": "Meni qutqarding",
+  "example": "Спаси́бо, ты меня́ о́чень {вы́ручил|вы́ручила}!",
+  "exampleUz": "Rahmat, meni rosa qutqarding!",
+  "note": "Gap suhbatdosh haqida: erkakka «выручил», ayolga «выручила»."
+ },
+ {
+  "id": "po-rukam",
+  "ru": "По рука́м!",
+  "uz": "Qo'l tashladik, kelishdik",
+  "example": "За ты́сячу отда́шь? — По рука́м!",
+  "exampleUz": "Mingga berasanmi? — Kelishdik!"
+ },
+ {
+  "id": "net-khuda-bez-dobra",
+  "ru": "Нет худа́ без добра́",
+  "uz": "Har yomonning bir yaxshisi bor",
+  "example": "Рейс задержа́ли, зато́ вы́спались. Нет худа́ без добра́.",
+  "exampleUz": "Reys kechikdi, lekin uyquga to'ydik. Har yomonning bir yaxshisi bor."
+ },
+ {
+  "id": "da-nu",
+  "ru": "Да ну!",
+  "uz": "Yo'g'-e!",
+  "example": "Он жени́лся? Да ну!",
+  "exampleUz": "U uylandimi? Yo'g'-e!"
+ },
+ {
+  "id": "u-menya-net-slov",
+  "ru": "У меня́ нет слов",
+  "uz": "So'z topolmayapman",
+  "example": "Како́й пода́рок! У меня́ нет слов.",
+  "exampleUz": "Qanday sovg'a! So'z topolmayapman."
+ },
+ {
+  "id": "blizhe-k-delu",
+  "ru": "Бли́же к де́лу",
+  "uz": "Maqsadga o'taylik",
+  "example": "Хорошо́, дава́йте бли́же к де́лу.",
+  "exampleUz": "Xo'p, keling, maqsadga o'taylik."
+ },
+ {
+  "id": "kak-by-ne-tak",
+  "ru": "Как бы не так!",
+  "uz": "Bo'lmagan gap!",
+  "example": "Ду́маешь, он запла́тит? Как бы не так!",
+  "exampleUz": "U to'laydi deb o'ylaysanmi? Bo'lmagan gap!"
+ },
+ {
+  "id": "s-lyogkim-parom",
+  "ru": "С лёгким па́ром!",
+  "uz": "Hammom muborak!",
+  "example": "Уже́ из ба́ни? С лёгким па́ром!",
+  "exampleUz": "Hammomdan keldingmi? Muborak bo'lsin!",
+  "note": "Hammom yoki dushdan chiqqan odamga aytiladi."
+ },
+ {
+  "id": "priyatnogo-appetita",
+  "ru": "Прия́тного аппети́та!",
+  "uz": "Yoqimli ishtaha!",
+  "example": "Сади́тесь за стол. Прия́тного аппети́та!",
+  "exampleUz": "Dasturxonga o'tiring. Yoqimli ishtaha!"
+ },
+ {
+  "id": "budj-zdorov",
+  "ru": "Будь {здоро́в|здорова́}!",
+  "uz": "Sog' bo'l! (aksa urganda)",
+  "example": "Апчхи́! — {Будь здоро́в|Будь здорова́}!",
+  "exampleUz": "Apchxi! — Sog' bo'l!",
+  "note": "Hurmat bilan: «Будьте здоровы!»"
+ },
+ {
+  "id": "schastlivogo-puti",
+  "ru": "Счастли́вого пути́!",
+  "uz": "Oq yo'l!",
+  "example": "По́езд уже́ подаю́т. Счастли́вого пути́!",
+  "exampleUz": "Poyezd kelyapti. Oq yo'l!"
+ },
+ {
+  "id": "vremya-proletelo-nezametno",
+  "ru": "Вре́мя пролете́ло незаме́тно",
+  "uz": "Vaqt bilinmay o'tib ketdi",
+  "example": "С ва́ми вре́мя пролете́ло незаме́тно.",
+  "exampleUz": "Siz bilan vaqt bilinmay o'tib ketdi."
+ },
+ {
+  "id": "ya-na-minutku",
+  "ru": "Я на мину́тку",
+  "uz": "Bir daqiqaga keldim",
+  "example": "Мо́жно? Я буква́льно на мину́тку.",
+  "exampleUz": "Mumkinmi? Rostdan bir daqiqaga keldim."
+ },
+ {
+  "id": "ne-v-etom-delo",
+  "ru": "Не в э́том де́ло",
+  "uz": "Gap bunda emas",
+  "example": "Де́ньги есть, не в э́том де́ло.",
+  "exampleUz": "Pul bor, gap bunda emas."
+ },
+ {
+  "id": "luchshe-pozdno-chem-nikogda",
+  "ru": "Лу́чше по́здно, чем никогда́",
+  "uz": "Hechdan ko'ra kech",
+  "example": "Наконе́ц-то! Лу́чше по́здно, чем никогда́.",
+  "exampleUz": "Nihoyat! Hechdan ko'ra kech bo'lsa ham."
+ },
+ {
+  "id": "dusha-v-dushu",
+  "ru": "Душа́ в ду́шу",
+  "uz": "Jon-u dil bo'lib",
+  "example": "Они́ живу́т душа́ в ду́шу со́рок лет.",
+  "exampleUz": "Ular qirq yildan beri jon-u dil bo'lib yashaydi."
+ },
+ {
+  "id": "uma-ne-prilozhu",
+  "ru": "Ума́ не приложу́",
+  "uz": "Aqlim yetmayapti",
+  "example": "Ума́ не приложу́, где мои́ ключи́.",
+  "exampleUz": "Kalitlarim qayerda — aqlim yetmayapti."
+ },
+ {
+  "id": "kak-sneg-na-golovu",
+  "ru": "Как снег на го́лову",
+  "uz": "Kutilmaganda, osmondan tushgandek",
+  "example": "Го́сти прие́хали как снег на го́лову.",
+  "exampleUz": "Mehmonlar osmondan tushgandek kelib qolishdi."
+ },
+ {
+  "id": "ne-za-gorami",
+  "ru": "Не за гора́ми",
+  "uz": "Uzoq emas, yaqinlashib qoldi",
+  "example": "Ле́то уже́ не за гора́ми.",
+  "exampleUz": "Yoz yaqinlashib qoldi."
+ },
+ {
+  "id": "mne-pora",
+  "ru": "Мне пора́",
+  "uz": "Ketadigan vaqtim bo'ldi",
+  "example": "Спаси́бо за чай, но мне пора́.",
+  "exampleUz": "Choy uchun rahmat, lekin ketishim kerak."
+ },
+ {
+  "id": "ne-veshay-nos",
+  "ru": "Не ве́шай нос",
+  "uz": "Tushkunlikka tushma",
+  "example": "Не ве́шай нос, всё полу́чится!",
+  "exampleUz": "Tushkunlikka tushma, hammasi o'xshaydi!"
+ },
+ {
+  "id": "spasibo-ya-sam",
+  "ru": "Спаси́бо, я {сам|сама́}",
+  "uz": "Rahmat, o'zim",
+  "example": "Вам помо́чь? — Спаси́бо, я {сам|сама́}.",
+  "exampleUz": "Yordam beraymi? — Rahmat, o'zim."
+ },
+ {
+  "id": "kto-ne-riskuet-tot-ne-pjyot-shampanskogo",
+  "ru": "Кто не риску́ет, тот не пьёт шампа́нского",
+  "uz": "Tavakkal qilmagan yutmaydi",
+  "example": "Попро́буй! Кто не риску́ет, тот не пьёт шампа́нского.",
+  "exampleUz": "Urinib ko'r! Tavakkal qilmagan yutmaydi."
+ },
+ {
+  "id": "v-tesnote-da-ne-v-obide",
+  "ru": "В тесноте́, да не в оби́де",
+  "uz": "Tor bo'lsa ham, do'stlar bilan keng",
+  "example": "Сади́тесь все: в тесноте́, да не в оби́де.",
+  "exampleUz": "Hammangiz o'tiring: joy tor bo'lsa ham, ko'ngil keng."
+ },
+ {
+  "id": "eto-tochno",
+  "ru": "Э́то то́чно",
+  "uz": "Bu aniq, to'g'ri aytasiz",
+  "example": "Ле́том тут жа́рко. — Э́то то́чно!",
+  "exampleUz": "Yozda bu yer issiq. — To'g'ri aytasiz!"
+ },
+ {
+  "id": "chjya-by-korova-mychala",
+  "ru": "Чья бы коро́ва мыча́ла",
+  "uz": "O'zingga qara-chi avval",
+  "example": "Ты говори́шь, я опа́здываю? Чья бы коро́ва мыча́ла!",
+  "exampleUz": "Men kechikaman deysanmi? Avval o'zingga qara!",
+  "note": "Hazil-mutoyiba, faqat yaqin do'stga."
+ },
+ {
+  "id": "ni-v-kakie-vorota",
+  "ru": "Ни в каки́е воро́та",
+  "uz": "Hech qanday qolipga sig'maydi",
+  "example": "Таки́е це́ны — э́то ни в каки́е воро́та!",
+  "exampleUz": "Bunaqa narxlar — hech qanday qolipga sig'maydi!"
+ },
+ {
+  "id": "ne-udaritj-v-gryazj-litsom",
+  "ru": "Не уда́рить в грязь лицо́м",
+  "uz": "Yuzni yerga qaratmaslik",
+  "example": "Го́сти приду́т, на́до не уда́рить в грязь лицо́м.",
+  "exampleUz": "Mehmonlar keladi, yuzni yerga qaratmaslik kerak."
+ },
+ {
+  "id": "vot-i-vsyo",
+  "ru": "Вот и всё",
+  "uz": "Bor-yo'g'i shu, tamom",
+  "example": "Нажми́те сюда́ — вот и всё.",
+  "exampleUz": "Shu yerni bosing — bor-yo'g'i shu."
+ },
+ {
+  "id": "vek-zhivi-vek-uchisj",
+  "ru": "Век живи́ — век учи́сь",
+  "uz": "Beshikdan qabrgacha ilm izla",
+  "example": "Не {знал|зна́ла}! Век живи́ — век учи́сь.",
+  "exampleUz": "Bilmagan ekanman! Umr bo'yi o'rganasan."
+ }
+]

@@ -1,7 +1,9 @@
 /**
- * Talaffuz: Web Speech API speechSynthesis. Eng yaxshi en-US ovozni tanlaydi
- * (Siri/Enhanced/Premium/Google/Natural ovozlarga ustunlik), bo'lmasa istalgan en-* ovoz.
+ * Talaffuz: Web Speech API speechSynthesis. Eng yaxshi ru-RU ovozni tanlaydi
+ * (Siri/Enhanced/Premium/Google/Natural ovozlarga ustunlik), bo'lmasa istalgan ru-* ovoz.
  */
+import { plainRu, type SpeakerGender } from '../core/text'
+
 export type SpeechRate = 0.7 | 1
 
 export interface VoiceInfo {
@@ -20,16 +22,15 @@ export function ttsSupported(): boolean {
 function scoreVoice(v: SpeechSynthesisVoice): number {
   let s = 0
   const lang = v.lang.replace('_', '-').toLowerCase()
-  if (lang === 'en-us') s += 50
-  else if (lang.startsWith('en-gb') || lang.startsWith('en-au') || lang.startsWith('en-ca')) s += 30
-  else if (lang.startsWith('en')) s += 15
+  if (lang === 'ru-ru') s += 50
+  else if (lang === 'ru' || lang.startsWith('ru-')) s += 40
   else return -1
   const n = v.name.toLowerCase()
   if (/(premium|enhanced|natural|neural)/.test(n)) s += 25
   if (/siri/.test(n)) s += 20
   if (/google/.test(n)) s += 15
-  if (/(samantha|ava|allison|susan|zoe|evan|nathan|joelle|noelle|alex)/.test(n)) s += 10
-  if (/(compact|eloquence|bad news|bells|boing|bubbles|cellos|good news|jester|organ|superstar|trinoids|whisper|wobble|zarvox|albert|fred|junior|kathy|ralph)/.test(n)) s -= 40
+  if (/(milena|katya|yuri|svetlana|dmitry|irina|pavel)/.test(n)) s += 10
+  if (/(compact|eloquence|eddy|flo|grandma|grandpa|reed|rocko|sandy|shelley|espeak)/.test(n)) s -= 40
   if (v.localService) s += 3
   return s
 }
@@ -54,7 +55,7 @@ export function waitForVoices(timeoutMs = 1500): Promise<SpeechSynthesisVoice[]>
   })
 }
 
-export function englishVoices(): VoiceInfo[] {
+export function russianVoices(): VoiceInfo[] {
   return loadVoices()
     .map((v) => ({ uri: v.voiceURI, name: v.name, lang: v.lang, score: scoreVoice(v) }))
     .filter((v) => v.score >= 0)
@@ -71,19 +72,21 @@ function chooseVoice(preferredUri?: string | null, alt = false): SpeechSynthesis
   if (alt) {
     // Ikkinchi personaj uchun boshqa ovoz (kino sahnalari)
     const main = preferredUri ? ranked.find((x) => x.voiceURI === preferredUri) ?? ranked[0] : ranked[0]
-    return ranked.find((v) => v !== main && v.lang.toLowerCase().startsWith('en-us')) ?? ranked.find((v) => v !== main) ?? main
+    return ranked.find((v) => v !== main) ?? main
   }
   return ranked[0]
 }
 
-export function hasEnglishVoice(): boolean {
-  return englishVoices().length > 0
+export function hasRussianVoice(): boolean {
+  return russianVoices().length > 0
 }
 
 export interface SpeakOptions {
   rate?: number
   voiceUri?: string | null
   alt?: boolean
+  /** So'zlovchi jinsi: {был|была} belgilaridan qaysi biri o'qiladi. */
+  gender?: SpeakerGender
   onEnd?: () => void
 }
 
@@ -93,13 +96,13 @@ export function speak(text: string, opts: SpeakOptions = {}): boolean {
   if (!synth) return false
   try {
     synth.cancel()
-    const u = new SpeechSynthesisUtterance(text)
+    const u = new SpeechSynthesisUtterance(plainRu(text, opts.gender ?? 'm'))
     const v = chooseVoice(opts.voiceUri, opts.alt)
     if (v) {
       u.voice = v
       u.lang = v.lang
     } else {
-      u.lang = 'en-US'
+      u.lang = 'ru-RU'
     }
     // Brauzerlarda 1.0 biroz tez eshitiladi; "normal" = 0.95, "sekin" = 0.7
     u.rate = (opts.rate ?? 1) >= 1 ? 0.95 : 0.7

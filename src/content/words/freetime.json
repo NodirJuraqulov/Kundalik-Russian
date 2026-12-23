@@ -1,0 +1,937 @@
+[
+ {
+  "id": "filjm",
+  "ru": "фильм",
+  "uz": "film",
+  "partOfSpeech": "noun",
+  "topic": "freetime",
+  "level": 1,
+  "emoji": "🎬",
+  "exampleRu": "Како́й фильм посове́туешь?",
+  "exampleUz": "Qaysi filmni maslahat berasan?",
+  "gender": "m",
+  "cases": [
+   "фи́льма",
+   "фи́льму",
+   "фильм",
+   "фи́льмом",
+   "фи́льме"
+  ]
+ },
+ {
+  "id": "muzyka",
+  "ru": "му́зыка",
+  "uz": "musiqa",
+  "partOfSpeech": "noun",
+  "topic": "freetime",
+  "level": 1,
+  "emoji": "🎵",
+  "exampleRu": "Я люблю́ ти́хую му́зыку.",
+  "exampleUz": "Sokin musiqani yaxshi ko'raman.",
+  "gender": "f",
+  "cases": [
+   "му́зыки",
+   "му́зыке",
+   "му́зыку",
+   "му́зыкой",
+   "му́зыке"
+  ]
+ },
+ {
+  "id": "kniga",
+  "ru": "кни́га",
+  "uz": "kitob",
+  "partOfSpeech": "noun",
+  "topic": "freetime",
+  "level": 1,
+  "emoji": "📖",
+  "exampleRu": "Э́та кни́га измени́ла мо́ю жизнь.",
+  "exampleUz": "Bu kitob hayotimni o'zgartirdi.",
+  "gender": "f",
+  "cases": [
+   "кни́ги",
+   "кни́ге",
+   "кни́гу",
+   "кни́гой",
+   "кни́ге"
+  ]
+ },
+ {
+  "id": "pesnya",
+  "ru": "пе́сня",
+  "uz": "qo'shiq",
+  "partOfSpeech": "noun",
+  "topic": "freetime",
+  "level": 1,
+  "emoji": "🎤",
+  "exampleRu": "Э́то моя́ люби́мая пе́сня.",
+  "exampleUz": "Bu mening sevimli qo'shig'im.",
+  "gender": "f",
+  "cases": [
+   "пе́сни",
+   "пе́сне",
+   "пе́сню",
+   "пе́сней",
+   "пе́сне"
+  ]
+ },
+ {
+  "id": "igratj",
+  "ru": "игра́ть",
+  "uz": "o'ynamoq; chalmoq",
+  "partOfSpeech": "verb",
+  "topic": "freetime",
+  "level": 1,
+  "emoji": "🎮",
+  "exampleRu": "Мы игра́ем в футбо́л по пя́тницам.",
+  "exampleUz": "Juma kunlari futbol o'ynaymiz.",
+  "aspect": "ipf",
+  "pair": "поигра́ть",
+  "forms": [
+   "игра́ю",
+   "игра́ешь",
+   "игра́ют"
+  ],
+  "note": "Sport: играть в футбол. Cholg'u: играть на гитаре."
+ },
+ {
+  "id": "futbol",
+  "ru": "футбо́л",
+  "uz": "futbol",
+  "partOfSpeech": "noun",
+  "topic": "freetime",
+  "level": 1,
+  "emoji": "⚽",
+  "exampleRu": "Вчера́ {смотре́л|смотре́ла} футбо́л до но́чи.",
+  "exampleUz": "Kecha tungacha futbol ko'rdim.",
+  "gender": "m",
+  "cases": [
+   "футбо́ла",
+   "футбо́лу",
+   "футбо́л",
+   "футбо́лом",
+   "футбо́ле"
+  ]
+ },
+ {
+  "id": "sport",
+  "ru": "спорт",
+  "uz": "sport",
+  "partOfSpeech": "noun",
+  "topic": "freetime",
+  "level": 1,
+  "emoji": "🏅",
+  "exampleRu": "Спорт помога́ет мне не устава́ть.",
+  "exampleUz": "Sport menga charchamaslikka yordam beradi.",
+  "gender": "m",
+  "cases": [
+   "спо́рта",
+   "спо́рту",
+   "спорт",
+   "спо́ртом",
+   "спо́рте"
+  ]
+ },
+ {
+  "id": "petj",
+  "ru": "петь",
+  "uz": "kuylamoq",
+  "partOfSpeech": "verb",
+  "topic": "freetime",
+  "level": 1,
+  "emoji": "🎶",
+  "exampleRu": "Моя́ ма́ма краси́во поёт.",
+  "exampleUz": "Oyim chiroyli kuylaydi.",
+  "aspect": "ipf",
+  "pair": "спеть",
+  "forms": [
+   "пою́",
+   "поёшь",
+   "пою́т"
+  ]
+ },
+ {
+  "id": "tantsevatj",
+  "ru": "танцева́ть",
+  "uz": "raqsga tushmoq",
+  "partOfSpeech": "verb",
+  "topic": "freetime",
+  "level": 1,
+  "emoji": "💃",
+  "exampleRu": "На сва́дьбе все танцева́ли.",
+  "exampleUz": "To'yda hamma raqsga tushdi.",
+  "aspect": "ipf",
+  "pair": "потанцева́ть",
+  "forms": [
+   "танцу́ю",
+   "танцу́ешь",
+   "танцу́ют"
+  ]
+ },
+ {
+  "id": "risovatj",
+  "ru": "рисова́ть",
+  "uz": "rasm chizmoq",
+  "partOfSpeech": "verb",
+  "topic": "freetime",
+  "level": 2,
+  "emoji": "🖍️",
+  "exampleRu": "Де́ти рису́ют на полу́.",
+  "exampleUz": "Bolalar polda rasm chizyapti.",
+  "aspect": "ipf",
+  "pair": "нарисова́ть",
+  "forms": [
+   "рису́ю",
+   "рису́ешь",
+   "рису́ют"
+  ]
+ },
+ {
+  "id": "televizor",
+  "ru": "телеви́зор",
+  "uz": "televizor",
+  "partOfSpeech": "noun",
+  "topic": "freetime",
+  "level": 1,
+  "emoji": "📺",
+  "exampleRu": "Вы́ключи телеви́зор и ложи́сь спать.",
+  "exampleUz": "Televizorni o'chir-da, yotib uxla.",
+  "gender": "m",
+  "cases": [
+   "телеви́зора",
+   "телеви́зору",
+   "телеви́зор",
+   "телеви́зором",
+   "телеви́зоре"
+  ]
+ },
+ {
+  "id": "novostj",
+  "ru": "но́вость",
+  "uz": "yangilik",
+  "partOfSpeech": "noun",
+  "topic": "freetime",
+  "level": 1,
+  "emoji": "🗞️",
+  "exampleRu": "У меня́ для тебя́ но́вость!",
+  "exampleUz": "Senga yangiligim bor!",
+  "gender": "f",
+  "cases": [
+   "но́вости",
+   "но́вости",
+   "но́вость",
+   "но́востью",
+   "но́вости"
+  ]
+ },
+ {
+  "id": "igra",
+  "ru": "игра́",
+  "uz": "o'yin",
+  "partOfSpeech": "noun",
+  "topic": "freetime",
+  "level": 1,
+  "emoji": "🎲",
+  "exampleRu": "Э́то о́чень проста́я игра́.",
+  "exampleUz": "Bu juda oddiy o'yin.",
+  "gender": "f",
+  "cases": [
+   "игры́",
+   "игре́",
+   "игру́",
+   "игро́й",
+   "игре́"
+  ]
+ },
+ {
+  "id": "kontsert",
+  "ru": "конце́рт",
+  "uz": "konsert",
+  "partOfSpeech": "noun",
+  "topic": "freetime",
+  "level": 2,
+  "emoji": "🎤",
+  "exampleRu": "Биле́ты на конце́рт уже́ про́даны.",
+  "exampleUz": "Konsertga chiptalar sotilib bo'lgan.",
+  "gender": "m",
+  "cases": [
+   "конце́рта",
+   "конце́рту",
+   "конце́рт",
+   "конце́ртом",
+   "конце́рте"
+  ],
+  "place": "на"
+ },
+ {
+  "id": "khobbi",
+  "ru": "хо́бби",
+  "uz": "sevimli mashg'ulot",
+  "partOfSpeech": "noun",
+  "topic": "freetime",
+  "level": 2,
+  "emoji": "🎣",
+  "exampleRu": "Моё хо́бби — рыба́лка.",
+  "exampleUz": "Sevimli mashg'ulotim — baliq ovlash.",
+  "gender": "n",
+  "indeclinable": true
+ },
+ {
+  "id": "uvlekatjsya",
+  "ru": "увлека́ться",
+  "uz": "qiziqmoq, berilmoq",
+  "partOfSpeech": "verb",
+  "topic": "freetime",
+  "level": 3,
+  "emoji": "🎨",
+  "exampleRu": "Чем вы увлека́етесь?",
+  "exampleUz": "Nimaga qiziqasiz?",
+  "aspect": "ipf",
+  "pair": "увле́чься",
+  "forms": [
+   "увлека́юсь",
+   "увлека́ешься",
+   "увлека́ются"
+  ]
+ },
+ {
+  "id": "fotografirovatj",
+  "ru": "фотографи́ровать",
+  "uz": "suratga olmoq",
+  "partOfSpeech": "verb",
+  "topic": "freetime",
+  "level": 2,
+  "emoji": "📷",
+  "exampleRu": "Здесь мо́жно фотографи́ровать?",
+  "exampleUz": "Bu yerda suratga olsa bo'ladimi?",
+  "aspect": "ipf",
+  "pair": "сфотографи́ровать",
+  "forms": [
+   "фотографи́рую",
+   "фотографи́руешь",
+   "фотографи́руют"
+  ]
+ },
+ {
+  "id": "serial",
+  "ru": "сериа́л",
+  "uz": "serial",
+  "partOfSpeech": "noun",
+  "topic": "freetime",
+  "level": 1,
+  "emoji": "📺",
+  "exampleRu": "Мы вме́сте смо́трим туре́цкий сериа́л.",
+  "exampleUz": "Birga turk serialini ko'ramiz.",
+  "gender": "m",
+  "cases": [
+   "сериа́ла",
+   "сериа́лу",
+   "сериа́л",
+   "сериа́лом",
+   "сериа́ле"
+  ]
+ },
+ {
+  "id": "aktyor",
+  "ru": "актёр",
+  "uz": "aktyor",
+  "partOfSpeech": "noun",
+  "topic": "freetime",
+  "level": 2,
+  "emoji": "🎭",
+  "exampleRu": "Э́тот актёр игра́ет о́чень хорошо́.",
+  "exampleUz": "Bu aktyor juda yaxshi o'ynaydi.",
+  "gender": "m",
+  "animate": true,
+  "cases": [
+   "актёра",
+   "актёру",
+   "актёра",
+   "актёром",
+   "актёре"
+  ]
+ },
+ {
+  "id": "basseyn",
+  "ru": "бассе́йн",
+  "uz": "basseyn",
+  "partOfSpeech": "noun",
+  "topic": "freetime",
+  "level": 2,
+  "emoji": "🏊",
+  "exampleRu": "По суббо́там я хожу́ в бассе́йн.",
+  "exampleUz": "Shanba kunlari basseynga boraman.",
+  "gender": "m",
+  "cases": [
+   "бассе́йна",
+   "бассе́йну",
+   "бассе́йн",
+   "бассе́йном",
+   "бассе́йне"
+  ],
+  "place": "в"
+ },
+ {
+  "id": "rybalka",
+  "ru": "рыба́лка",
+  "uz": "baliq ovi",
+  "partOfSpeech": "noun",
+  "topic": "freetime",
+  "level": 2,
+  "emoji": "🎣",
+  "exampleRu": "Де́душка ка́ждую неде́лю на рыба́лке.",
+  "exampleUz": "Bobom har hafta baliq ovida.",
+  "gender": "f",
+  "cases": [
+   "рыба́лки",
+   "рыба́лке",
+   "рыба́лку",
+   "рыба́лкой",
+   "рыба́лке"
+  ],
+  "place": "на"
+ },
+ {
+  "id": "shashlyk",
+  "ru": "шашлы́к",
+  "uz": "kabob, shashlik",
+  "partOfSpeech": "noun",
+  "topic": "freetime",
+  "level": 1,
+  "emoji": "🍢",
+  "exampleRu": "На да́че бу́дем жа́рить шашлы́к.",
+  "exampleUz": "Dachada shashlik pishiramiz.",
+  "gender": "m",
+  "cases": [
+   "шашлыка́",
+   "шашлыку́",
+   "шашлы́к",
+   "шашлыко́м",
+   "шашлыке́"
+  ]
+ },
+ {
+  "id": "dacha",
+  "ru": "да́ча",
+  "uz": "dala hovli, dacha",
+  "partOfSpeech": "noun",
+  "topic": "freetime",
+  "level": 1,
+  "emoji": "🏡",
+  "exampleRu": "Ле́том мы живём на да́че.",
+  "exampleUz": "Yozda dachada yashaymiz.",
+  "gender": "f",
+  "cases": [
+   "да́чи",
+   "да́че",
+   "да́чу",
+   "да́чей",
+   "да́че"
+  ],
+  "place": "на"
+ },
+ {
+  "id": "komanda",
+  "ru": "кома́нда",
+  "uz": "jamoa",
+  "partOfSpeech": "noun",
+  "topic": "freetime",
+  "level": 2,
+  "emoji": "👕",
+  "exampleRu": "На́ша кома́нда опя́ть вы́играла.",
+  "exampleUz": "Jamoamiz yana yutdi.",
+  "gender": "f",
+  "cases": [
+   "кома́нды",
+   "кома́нде",
+   "кома́нду",
+   "кома́ндой",
+   "кома́нде"
+  ]
+ },
+ {
+  "id": "vyigratj",
+  "ru": "вы́играть",
+  "uz": "yutmoq",
+  "partOfSpeech": "verb",
+  "topic": "freetime",
+  "level": 2,
+  "emoji": "🏆",
+  "exampleRu": "Кто вы́играл вчера́ матч?",
+  "exampleUz": "Kecha o'yinda kim yutdi?",
+  "aspect": "pf",
+  "pair": "выи́грывать",
+  "forms": [
+   "вы́играю",
+   "вы́играешь",
+   "вы́играют"
+  ]
+ },
+ {
+  "id": "proigratj",
+  "ru": "проигра́ть",
+  "uz": "yutqazmoq",
+  "partOfSpeech": "verb",
+  "topic": "freetime",
+  "level": 2,
+  "emoji": "😞",
+  "exampleRu": "Мы проигра́ли со счётом два — ноль.",
+  "exampleUz": "Ikki-nol hisobida yutqazdik.",
+  "aspect": "pf",
+  "pair": "прои́грывать",
+  "forms": [
+   "проигра́ю",
+   "проигра́ешь",
+   "проигра́ют"
+  ]
+ },
+ {
+  "id": "istoriya",
+  "ru": "исто́рия",
+  "uz": "voqea, hikoya; tarix",
+  "partOfSpeech": "noun",
+  "topic": "freetime",
+  "level": 1,
+  "emoji": "📜",
+  "exampleRu": "Расскажи́ нам э́ту исто́рию.",
+  "exampleUz": "Bu voqeani bizga aytib ber.",
+  "gender": "f",
+  "cases": [
+   "исто́рии",
+   "исто́рии",
+   "исто́рию",
+   "исто́рией",
+   "исто́рии"
+  ]
+ },
+ {
+  "id": "rasskazatj",
+  "ru": "рассказа́ть",
+  "uz": "aytib bermoq",
+  "partOfSpeech": "verb",
+  "topic": "freetime",
+  "level": 1,
+  "emoji": "🗣️",
+  "exampleRu": "Расскажи́те немно́го о себе́.",
+  "exampleUz": "O'zingiz haqingizda ozgina aytib bering.",
+  "aspect": "pf",
+  "pair": "расска́зывать",
+  "forms": [
+   "расскажу́",
+   "расска́жешь",
+   "расска́жут"
+  ],
+  "also": [
+   "расскажите",
+   "расскажи"
+  ]
+ },
+ {
+  "id": "shutka",
+  "ru": "шу́тка",
+  "uz": "hazil",
+  "partOfSpeech": "noun",
+  "topic": "freetime",
+  "level": 1,
+  "emoji": "😄",
+  "exampleRu": "Э́то была́ про́сто шу́тка.",
+  "exampleUz": "Bu shunchaki hazil edi.",
+  "gender": "f",
+  "cases": [
+   "шу́тки",
+   "шу́тке",
+   "шу́тку",
+   "шу́ткой",
+   "шу́тке"
+  ]
+ },
+ {
+  "id": "smeshnoy",
+  "ru": "смешно́й",
+  "uz": "kulgili",
+  "partOfSpeech": "adjective",
+  "topic": "freetime",
+  "level": 1,
+  "emoji": "🤣",
+  "exampleRu": "Покажу́ тебе́ смешно́е ви́део.",
+  "exampleUz": "Senga kulgili video ko'rsataman.",
+  "adj": [
+   "смешна́я",
+   "смешно́е",
+   "смешны́е"
+  ]
+ },
+ {
+  "id": "video",
+  "ru": "ви́део",
+  "uz": "video",
+  "partOfSpeech": "noun",
+  "topic": "freetime",
+  "level": 1,
+  "emoji": "📹",
+  "exampleRu": "Э́то ви́део посмотре́л миллио́н челове́к.",
+  "exampleUz": "Bu videoni million odam ko'rdi.",
+  "gender": "n",
+  "indeclinable": true
+ },
+ {
+  "id": "lyubimyy",
+  "ru": "люби́мый",
+  "uz": "sevimli",
+  "partOfSpeech": "adjective",
+  "topic": "freetime",
+  "level": 1,
+  "emoji": "💖",
+  "exampleRu": "Како́е твоё люби́мое блю́до?",
+  "exampleUz": "Sevimli taoming qaysi?",
+  "adj": [
+   "люби́мая",
+   "люби́мое",
+   "люби́мые"
+  ]
+ },
+ {
+  "id": "zhurnal",
+  "ru": "журна́л",
+  "uz": "jurnal",
+  "partOfSpeech": "noun",
+  "topic": "freetime",
+  "level": 2,
+  "emoji": "📰",
+  "exampleRu": "В приёмной лежа́т ста́рые журна́лы.",
+  "exampleUz": "Qabulxonada eski jurnallar yotibdi.",
+  "gender": "m",
+  "cases": [
+   "журна́ла",
+   "журна́лу",
+   "журна́л",
+   "журна́лом",
+   "журна́ле"
+  ]
+ },
+ {
+  "id": "roman",
+  "ru": "рома́н",
+  "uz": "roman",
+  "partOfSpeech": "noun",
+  "topic": "freetime",
+  "level": 3,
+  "emoji": "📕",
+  "exampleRu": "Я {дочита́л|дочита́ла} э́тот рома́н за ночь.",
+  "exampleUz": "Bu romanni bir kechada o'qib tugatdim.",
+  "gender": "m",
+  "cases": [
+   "рома́на",
+   "рома́ну",
+   "рома́н",
+   "рома́ном",
+   "рома́не"
+  ]
+ },
+ {
+  "id": "bilet-v-kino",
+  "ru": "биле́т в кино́",
+  "uz": "kino chiptasi",
+  "partOfSpeech": "phrase",
+  "topic": "freetime",
+  "level": 2,
+  "emoji": "🎟️",
+  "exampleRu": "Я {купи́л|купи́ла} биле́ты в кино́.",
+  "exampleUz": "Kinoga chipta oldim.",
+  "also": [
+   "билеты"
+  ]
+ },
+ {
+  "id": "stsena",
+  "ru": "сце́на",
+  "uz": "sahna",
+  "partOfSpeech": "noun",
+  "topic": "freetime",
+  "level": 3,
+  "emoji": "🎭",
+  "exampleRu": "На сце́не игра́ла жива́я му́зыка.",
+  "exampleUz": "Sahnada jonli musiqa yangradi.",
+  "gender": "f",
+  "cases": [
+   "сце́ны",
+   "сце́не",
+   "сце́ну",
+   "сце́ной",
+   "сце́не"
+  ],
+  "place": "на"
+ },
+ {
+  "id": "otdykh",
+  "ru": "о́тдых",
+  "uz": "dam olish, hordiq",
+  "partOfSpeech": "noun",
+  "topic": "freetime",
+  "level": 1,
+  "emoji": "🏖️",
+  "exampleRu": "Вам ну́жен хоро́ший о́тдых.",
+  "exampleUz": "Sizga yaxshi hordiq kerak.",
+  "gender": "m",
+  "cases": [
+   "о́тдыха",
+   "о́тдыху",
+   "о́тдых",
+   "о́тдыхом",
+   "о́тдыхе"
+  ]
+ },
+ {
+  "id": "rasslabitjsya",
+  "ru": "рассла́биться",
+  "uz": "bo'shashmoq, yengil tortmoq",
+  "partOfSpeech": "verb",
+  "topic": "freetime",
+  "level": 3,
+  "emoji": "🧘",
+  "exampleRu": "Тебе́ на́до немно́го рассла́биться.",
+  "exampleUz": "Sen biroz bo'shashib olishing kerak.",
+  "aspect": "pf",
+  "pair": "расслабля́ться",
+  "forms": [
+   "рассла́блюсь",
+   "рассла́бишься",
+   "рассла́бятся"
+  ]
+ },
+ {
+  "id": "provesti",
+  "ru": "провести́",
+  "uz": "o'tkazmoq (vaqt)",
+  "partOfSpeech": "verb",
+  "topic": "freetime",
+  "level": 2,
+  "emoji": "⏳",
+  "exampleRu": "Мы отли́чно провели́ вре́мя.",
+  "exampleUz": "Vaqtni ajoyib o'tkazdik.",
+  "aspect": "pf",
+  "pair": "проводи́ть",
+  "forms": [
+   "проведу́",
+   "проведёшь",
+   "проведу́т"
+  ],
+  "also": [
+   "провели"
+  ]
+ },
+ {
+  "id": "shakhmaty",
+  "ru": "ша́хматы",
+  "uz": "shaxmat",
+  "partOfSpeech": "noun",
+  "topic": "freetime",
+  "level": 2,
+  "emoji": "♟️",
+  "exampleRu": "Па́па научи́л меня́ игра́ть в ша́хматы.",
+  "exampleUz": "Dadam menga shaxmat o'ynashni o'rgatgan.",
+  "gender": "pl",
+  "cases": [
+   "ша́хмат",
+   "ша́хматам",
+   "ша́хматы",
+   "ша́хматами",
+   "ша́хматах"
+  ]
+ },
+ {
+  "id": "gitara",
+  "ru": "гита́ра",
+  "uz": "gitara",
+  "partOfSpeech": "noun",
+  "topic": "freetime",
+  "level": 2,
+  "emoji": "🎸",
+  "exampleRu": "Сосе́д игра́ет на гита́ре.",
+  "exampleUz": "Qo'shni gitara chaladi.",
+  "gender": "f",
+  "cases": [
+   "гита́ры",
+   "гита́ре",
+   "гита́ру",
+   "гита́рой",
+   "гита́ре"
+  ]
+ },
+ {
+  "id": "trenirovka",
+  "ru": "трениро́вка",
+  "uz": "mashg'ulot",
+  "partOfSpeech": "noun",
+  "topic": "freetime",
+  "level": 2,
+  "emoji": "🏃",
+  "exampleRu": "По́сле трениро́вки я о́чень {голо́дный|голо́дная}.",
+  "exampleUz": "Mashg'ulotdan keyin qornim juda ochadi.",
+  "gender": "f",
+  "cases": [
+   "трениро́вки",
+   "трениро́вке",
+   "трениро́вку",
+   "трениро́вкой",
+   "трениро́вке"
+  ],
+  "place": "на"
+ },
+ {
+  "id": "trener",
+  "ru": "тре́нер",
+  "uz": "murabbiy",
+  "partOfSpeech": "noun",
+  "topic": "freetime",
+  "level": 3,
+  "emoji": "📋",
+  "exampleRu": "Наш тре́нер стро́гий, но до́брый.",
+  "exampleUz": "Murabbiyimiz qattiqqo'l, lekin mehribon.",
+  "gender": "m",
+  "animate": true,
+  "cases": [
+   "тре́нера",
+   "тре́неру",
+   "тре́нера",
+   "тре́нером",
+   "тре́нере"
+  ]
+ },
+ {
+  "id": "bilet-rasprodan",
+  "ru": "биле́т распро́дан",
+  "uz": "chiptalar tugagan",
+  "partOfSpeech": "phrase",
+  "topic": "freetime",
+  "level": 4,
+  "emoji": "🚫",
+  "exampleRu": "Извини́те, все биле́ты распро́даны.",
+  "exampleUz": "Kechirasiz, hamma chiptalar sotilgan.",
+  "also": [
+   "билеты",
+   "распроданы"
+  ]
+ },
+ {
+  "id": "podruga",
+  "ru": "подру́га",
+  "uz": "dugona",
+  "partOfSpeech": "noun",
+  "topic": "freetime",
+  "level": 1,
+  "emoji": "👭",
+  "exampleRu": "Мы с подру́гой идём в кино́.",
+  "exampleUz": "Dugonam bilan kinoga boryapmiz.",
+  "gender": "f",
+  "animate": true,
+  "cases": [
+   "подру́ги",
+   "подру́ге",
+   "подру́гу",
+   "подру́гой",
+   "подру́ге"
+  ]
+ },
+ {
+  "id": "vystavka",
+  "ru": "вы́ставка",
+  "uz": "ko'rgazma",
+  "partOfSpeech": "noun",
+  "topic": "freetime",
+  "level": 3,
+  "emoji": "🖼️",
+  "exampleRu": "В музе́е откры́лась но́вая вы́ставка.",
+  "exampleUz": "Muzeyda yangi ko'rgazma ochildi.",
+  "gender": "f",
+  "cases": [
+   "вы́ставки",
+   "вы́ставке",
+   "вы́ставку",
+   "вы́ставкой",
+   "вы́ставке"
+  ],
+  "place": "на"
+ },
+ {
+  "id": "zanyatie",
+  "ru": "заня́тие",
+  "uz": "mashg'ulot, dars",
+  "partOfSpeech": "noun",
+  "topic": "freetime",
+  "level": 3,
+  "emoji": "📚",
+  "exampleRu": "Заня́тие дли́тся полтора́ часа́.",
+  "exampleUz": "Dars bir yarim soat davom etadi.",
+  "gender": "n",
+  "cases": [
+   "заня́тия",
+   "заня́тию",
+   "заня́тие",
+   "заня́тием",
+   "заня́тии"
+  ],
+  "place": "на"
+ },
+ {
+  "id": "vpechatlenie",
+  "ru": "впечатле́ние",
+  "uz": "taassurot",
+  "partOfSpeech": "noun",
+  "topic": "freetime",
+  "level": 3,
+  "emoji": "🌟",
+  "exampleRu": "Фильм произвёл си́льное впечатле́ние.",
+  "exampleUz": "Film kuchli taassurot qoldirdi.",
+  "gender": "n",
+  "cases": [
+   "впечатле́ния",
+   "впечатле́нию",
+   "впечатле́ние",
+   "впечатле́нием",
+   "впечатле́нии"
+  ]
+ },
+ {
+  "id": "tusovatjsya",
+  "ru": "тусова́ться",
+  "uz": "davrada vaqt o'tkazmoq",
+  "partOfSpeech": "verb",
+  "topic": "freetime",
+  "level": 4,
+  "emoji": "🕺",
+  "exampleRu": "По пя́тницам молодёжь тусу́ется в це́нтре.",
+  "exampleUz": "Juma kunlari yoshlar markazda davra quradi.",
+  "aspect": "ipf",
+  "pair": "потусова́ться",
+  "forms": [
+   "тусу́юсь",
+   "тусу́ешься",
+   "тусу́ются"
+  ],
+  "note": "Og'zaki so'z."
+ },
+ {
+  "id": "zalipnutj",
+  "ru": "зали́пнуть",
+  "uz": "berilib qolmoq (telefon, serial)",
+  "partOfSpeech": "verb",
+  "topic": "freetime",
+  "level": 4,
+  "emoji": "📱",
+  "exampleRu": "Я {зали́п|зали́пла} в телефо́не на час.",
+  "exampleUz": "Bir soat telefonga berilib qoldim.",
+  "aspect": "pf",
+  "pair": "залипа́ть",
+  "forms": [
+   "зали́пну",
+   "зали́пнешь",
+   "зали́пнут"
+  ],
+  "also": [
+   "залип",
+   "залипла"
+  ],
+  "note": "Og'zaki so'z."
+ }
+]

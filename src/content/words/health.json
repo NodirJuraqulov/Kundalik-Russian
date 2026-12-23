@@ -1,0 +1,925 @@
+[
+ {
+  "id": "vrach",
+  "ru": "врач",
+  "uz": "shifokor",
+  "partOfSpeech": "noun",
+  "topic": "health",
+  "level": 1,
+  "emoji": "🧑‍⚕️",
+  "exampleRu": "Мне ну́жно записа́ться к врачу́.",
+  "exampleUz": "Shifokorga yozilishim kerak.",
+  "gender": "m",
+  "animate": true,
+  "cases": [
+   "врача́",
+   "врачу́",
+   "врача́",
+   "врачо́м",
+   "враче́"
+  ]
+ },
+ {
+  "id": "boljnitsa",
+  "ru": "больни́ца",
+  "uz": "kasalxona",
+  "partOfSpeech": "noun",
+  "topic": "health",
+  "level": 1,
+  "emoji": "🏥",
+  "exampleRu": "Он уже́ неде́лю в больни́це.",
+  "exampleUz": "U bir haftadan beri kasalxonada.",
+  "gender": "f",
+  "cases": [
+   "больни́цы",
+   "больни́це",
+   "больни́цу",
+   "больни́цей",
+   "больни́це"
+  ],
+  "place": "в"
+ },
+ {
+  "id": "apteka",
+  "ru": "апте́ка",
+  "uz": "dorixona",
+  "partOfSpeech": "noun",
+  "topic": "health",
+  "level": 1,
+  "emoji": "💊",
+  "exampleRu": "Где здесь ближа́йшая апте́ка?",
+  "exampleUz": "Eng yaqin dorixona qayerda?",
+  "gender": "f",
+  "cases": [
+   "апте́ки",
+   "апте́ке",
+   "апте́ку",
+   "апте́кой",
+   "апте́ке"
+  ],
+  "place": "в"
+ },
+ {
+  "id": "lekarstvo",
+  "ru": "лека́рство",
+  "uz": "dori",
+  "partOfSpeech": "noun",
+  "topic": "health",
+  "level": 1,
+  "emoji": "💊",
+  "exampleRu": "Э́то лека́рство без реце́пта?",
+  "exampleUz": "Bu dori retseptsizmi?",
+  "gender": "n",
+  "cases": [
+   "лека́рства",
+   "лека́рству",
+   "лека́рство",
+   "лека́рством",
+   "лека́рстве"
+  ]
+ },
+ {
+  "id": "boletj",
+  "ru": "боле́ть",
+  "uz": "og'rimoq; kasal bo'lmoq",
+  "partOfSpeech": "verb",
+  "topic": "health",
+  "level": 1,
+  "emoji": "🤕",
+  "exampleRu": "У меня́ боли́т голова́.",
+  "exampleUz": "Boshim og'riyapti.",
+  "aspect": "ipf",
+  "pair": "заболе́ть",
+  "forms": [
+   "боле́ю",
+   "боле́ешь",
+   "боле́ют"
+  ],
+  "also": [
+   "болит",
+   "болят"
+  ],
+  "note": "У меня боли́т… — ...im og'riyapti; я боле́ю — kasalman."
+ },
+ {
+  "id": "golova",
+  "ru": "голова́",
+  "uz": "bosh",
+  "partOfSpeech": "noun",
+  "topic": "health",
+  "level": 1,
+  "emoji": "🧠",
+  "exampleRu": "Голова́ кру́жится с утра́.",
+  "exampleUz": "Ertalabdan boshim aylanyapti.",
+  "gender": "f",
+  "cases": [
+   "головы́",
+   "голове́",
+   "го́лову",
+   "голово́й",
+   "голове́"
+  ]
+ },
+ {
+  "id": "zhivot",
+  "ru": "живо́т",
+  "uz": "qorin",
+  "partOfSpeech": "noun",
+  "topic": "health",
+  "level": 1,
+  "emoji": "🤰",
+  "exampleRu": "У ребёнка боли́т живо́т.",
+  "exampleUz": "Bolaning qorni og'riyapti.",
+  "gender": "m",
+  "cases": [
+   "живота́",
+   "животу́",
+   "живо́т",
+   "живото́м",
+   "животе́"
+  ]
+ },
+ {
+  "id": "gorlo",
+  "ru": "го́рло",
+  "uz": "tomoq",
+  "partOfSpeech": "noun",
+  "topic": "health",
+  "level": 1,
+  "emoji": "🗣️",
+  "exampleRu": "У меня́ боли́т го́рло.",
+  "exampleUz": "Tomog'im og'riyapti.",
+  "gender": "n",
+  "cases": [
+   "го́рла",
+   "го́рлу",
+   "го́рло",
+   "го́рлом",
+   "го́рле"
+  ]
+ },
+ {
+  "id": "zub",
+  "ru": "зуб",
+  "uz": "tish",
+  "partOfSpeech": "noun",
+  "topic": "health",
+  "level": 1,
+  "emoji": "🦷",
+  "exampleRu": "Зуб боле́л всю ночь.",
+  "exampleUz": "Tishim tun bo'yi og'ridi.",
+  "gender": "m",
+  "cases": [
+   "зу́ба",
+   "зу́бу",
+   "зуб",
+   "зу́бом",
+   "зу́бе"
+  ]
+ },
+ {
+  "id": "temperatura",
+  "ru": "температу́ра",
+  "uz": "harorat, isitma",
+  "partOfSpeech": "noun",
+  "topic": "health",
+  "level": 1,
+  "emoji": "🌡️",
+  "exampleRu": "У меня́ высо́кая температу́ра.",
+  "exampleUz": "Isitmam baland.",
+  "gender": "f",
+  "cases": [
+   "температу́ры",
+   "температу́ре",
+   "температу́ру",
+   "температу́рой",
+   "температу́ре"
+  ]
+ },
+ {
+  "id": "kashelj",
+  "ru": "ка́шель",
+  "uz": "yo'tal",
+  "partOfSpeech": "noun",
+  "topic": "health",
+  "level": 1,
+  "emoji": "😮‍💨",
+  "exampleRu": "Ка́шель не прохо́дит уже́ неде́лю.",
+  "exampleUz": "Yo'tal bir haftadan beri o'tmayapti.",
+  "gender": "m",
+  "cases": [
+   "ка́шля",
+   "ка́шлю",
+   "ка́шель",
+   "ка́шлем",
+   "ка́шле"
+  ],
+  "genitive": "ка́шля"
+ },
+ {
+  "id": "nasmork",
+  "ru": "на́сморк",
+  "uz": "tumov (burun oqishi)",
+  "partOfSpeech": "noun",
+  "topic": "health",
+  "level": 2,
+  "emoji": "🤧",
+  "exampleRu": "У меня́ си́льный на́сморк.",
+  "exampleUz": "Qattiq tumovman.",
+  "gender": "m",
+  "cases": [
+   "на́сморка",
+   "на́сморку",
+   "на́сморк",
+   "на́сморком",
+   "на́сморке"
+  ]
+ },
+ {
+  "id": "prostuditjsya",
+  "ru": "простуди́ться",
+  "uz": "shamollab qolmoq",
+  "partOfSpeech": "verb",
+  "topic": "health",
+  "level": 1,
+  "emoji": "🤒",
+  "exampleRu": "Оде́нься тепле́е, а то просту́дишься.",
+  "exampleUz": "Issiqroq kiyin, shamollab qolasan.",
+  "aspect": "pf",
+  "pair": "простужа́ться",
+  "forms": [
+   "простужу́сь",
+   "просту́дишься",
+   "просту́дятся"
+  ]
+ },
+ {
+  "id": "zdorovje",
+  "ru": "здоро́вье",
+  "uz": "sog'liq",
+  "partOfSpeech": "noun",
+  "topic": "health",
+  "level": 1,
+  "emoji": "💚",
+  "exampleRu": "Как ва́ше здоро́вье?",
+  "exampleUz": "Sog'lig'ingiz qalay?",
+  "gender": "n",
+  "cases": [
+   "здоро́вья",
+   "здоро́вью",
+   "здоро́вье",
+   "здоро́вьем",
+   "здоро́вье"
+  ]
+ },
+ {
+  "id": "boljnoy",
+  "ru": "больно́й",
+  "uz": "kasal, bemor",
+  "partOfSpeech": "adjective",
+  "topic": "health",
+  "level": 2,
+  "emoji": "🛌",
+  "exampleRu": "Больно́й ребёнок оста́лся дома́.",
+  "exampleUz": "Kasal bola uyda qoldi.",
+  "adj": [
+   "больна́я",
+   "больно́е",
+   "больны́е"
+  ]
+ },
+ {
+  "id": "zdorovyy",
+  "ru": "здоро́вый",
+  "uz": "sog'lom",
+  "partOfSpeech": "adjective",
+  "topic": "health",
+  "level": 1,
+  "emoji": "💪",
+  "exampleRu": "Гла́вное, что́бы де́ти бы́ли здоровы́.",
+  "exampleUz": "Eng muhimi, bolalar sog' bo'lsin.",
+  "adj": [
+   "здоро́вая",
+   "здоро́вое",
+   "здоро́вые"
+  ]
+ },
+ {
+  "id": "tabletka",
+  "ru": "табле́тка",
+  "uz": "tabletka",
+  "partOfSpeech": "noun",
+  "topic": "health",
+  "level": 1,
+  "emoji": "💊",
+  "exampleRu": "Принима́йте по одно́й табле́тке у́тром.",
+  "exampleUz": "Ertalab bittadan tabletka iching.",
+  "gender": "f",
+  "cases": [
+   "табле́тки",
+   "табле́тке",
+   "табле́тку",
+   "табле́ткой",
+   "табле́тке"
+  ]
+ },
+ {
+  "id": "prinimatj",
+  "ru": "принима́ть",
+  "uz": "qabul qilmoq, ichmoq (dori)",
+  "partOfSpeech": "verb",
+  "topic": "health",
+  "level": 2,
+  "emoji": "🥄",
+  "exampleRu": "Как принима́ть э́ти табле́тки?",
+  "exampleUz": "Bu tabletkalarni qanday ichish kerak?",
+  "aspect": "ipf",
+  "pair": "приня́ть",
+  "forms": [
+   "принима́ю",
+   "принима́ешь",
+   "принима́ют"
+  ]
+ },
+ {
+  "id": "bolj",
+  "ru": "боль",
+  "uz": "og'riq",
+  "partOfSpeech": "noun",
+  "topic": "health",
+  "level": 2,
+  "emoji": "⚡",
+  "exampleRu": "Боль ста́ла сильне́е но́чью.",
+  "exampleUz": "Og'riq kechasi kuchaydi.",
+  "gender": "f",
+  "cases": [
+   "бо́ли",
+   "бо́ли",
+   "боль",
+   "бо́лью",
+   "бо́ли"
+  ]
+ },
+ {
+  "id": "spina",
+  "ru": "спина́",
+  "uz": "bel, orqa",
+  "partOfSpeech": "noun",
+  "topic": "health",
+  "level": 1,
+  "emoji": "🔙",
+  "exampleRu": "У отца́ боли́т спина́.",
+  "exampleUz": "Otamning beli og'riyapti.",
+  "gender": "f",
+  "cases": [
+   "спины́",
+   "спине́",
+   "спи́ну",
+   "спино́й",
+   "спине́"
+  ]
+ },
+ {
+  "id": "ruka",
+  "ru": "рука́",
+  "uz": "qo'l",
+  "partOfSpeech": "noun",
+  "topic": "health",
+  "level": 1,
+  "emoji": "✋",
+  "exampleRu": "Я {слома́л|слома́ла} ру́ку в де́тстве.",
+  "exampleUz": "Bolaligimda qo'limni sindirganman.",
+  "gender": "f",
+  "cases": [
+   "руки́",
+   "руке́",
+   "ру́ку",
+   "руко́й",
+   "руке́"
+  ]
+ },
+ {
+  "id": "noga",
+  "ru": "нога́",
+  "uz": "oyoq",
+  "partOfSpeech": "noun",
+  "topic": "health",
+  "level": 1,
+  "emoji": "🦵",
+  "exampleRu": "У меня́ уста́ли но́ги.",
+  "exampleUz": "Oyoqlarim charchadi.",
+  "gender": "f",
+  "cases": [
+   "ноги́",
+   "ноге́",
+   "но́гу",
+   "ного́й",
+   "ноге́"
+  ]
+ },
+ {
+  "id": "glaz",
+  "ru": "глаз",
+  "uz": "ko'z",
+  "partOfSpeech": "noun",
+  "topic": "health",
+  "level": 1,
+  "emoji": "👁️",
+  "exampleRu": "Что-то попа́ло мне в глаз.",
+  "exampleUz": "Ko'zimga nimadir tushdi.",
+  "gender": "m",
+  "cases": [
+   "гла́за",
+   "гла́зу",
+   "глаз",
+   "гла́зом",
+   "гла́зе"
+  ],
+  "plural": "глаза́"
+ },
+ {
+  "id": "serdtse",
+  "ru": "се́рдце",
+  "uz": "yurak",
+  "partOfSpeech": "noun",
+  "topic": "health",
+  "level": 1,
+  "emoji": "❤️",
+  "exampleRu": "У де́душки больно́е се́рдце.",
+  "exampleUz": "Bobomning yuragi kasal.",
+  "gender": "n",
+  "cases": [
+   "се́рдца",
+   "се́рдцу",
+   "се́рдце",
+   "се́рдцем",
+   "се́рдце"
+  ],
+  "plural": "сердца́"
+ },
+ {
+  "id": "krovj",
+  "ru": "кровь",
+  "uz": "qon",
+  "partOfSpeech": "noun",
+  "topic": "health",
+  "level": 2,
+  "emoji": "🩸",
+  "exampleRu": "Ну́жно сдать ана́лиз кро́ви.",
+  "exampleUz": "Qon tahlilini topshirish kerak.",
+  "gender": "f",
+  "cases": [
+   "кро́ви",
+   "кро́ви",
+   "кровь",
+   "кро́вью",
+   "кро́ви"
+  ]
+ },
+ {
+  "id": "skoraya-pomoschj",
+  "ru": "ско́рая по́мощь",
+  "uz": "tez yordam",
+  "partOfSpeech": "phrase",
+  "topic": "health",
+  "level": 1,
+  "emoji": "🚑",
+  "exampleRu": "Вы́зовите ско́рую по́мощь, сро́чно!",
+  "exampleUz": "Tez yordam chaqiring, zudlik bilan!",
+  "also": [
+   "скорую"
+  ]
+ },
+ {
+  "id": "zapisatjsya",
+  "ru": "записа́ться",
+  "uz": "yozilmoq (navbatga)",
+  "partOfSpeech": "verb",
+  "topic": "health",
+  "level": 2,
+  "emoji": "📅",
+  "exampleRu": "Как записа́ться на приём?",
+  "exampleUz": "Qabulga qanday yozilish mumkin?",
+  "aspect": "pf",
+  "pair": "запи́сываться",
+  "forms": [
+   "Запишусь",
+   "Запишешься",
+   "Запишутся"
+  ]
+ },
+ {
+  "id": "priyom",
+  "ru": "приём",
+  "uz": "qabul",
+  "partOfSpeech": "noun",
+  "topic": "health",
+  "level": 2,
+  "emoji": "🩺",
+  "exampleRu": "Приём с девяти́ до ча́су.",
+  "exampleUz": "Qabul to'qqizdan birgacha.",
+  "gender": "m",
+  "cases": [
+   "приёма",
+   "приёму",
+   "приём",
+   "приёмом",
+   "приёме"
+  ],
+  "place": "на"
+ },
+ {
+  "id": "analiz",
+  "ru": "ана́лиз",
+  "uz": "tahlil",
+  "partOfSpeech": "noun",
+  "topic": "health",
+  "level": 2,
+  "emoji": "🧪",
+  "exampleRu": "Ана́лизы бу́дут гото́вы за́втра.",
+  "exampleUz": "Tahlillar ertaga tayyor bo'ladi.",
+  "gender": "m",
+  "cases": [
+   "ана́лиза",
+   "ана́лизу",
+   "ана́лиз",
+   "ана́лизом",
+   "ана́лизе"
+  ]
+ },
+ {
+  "id": "retsept-vracha",
+  "ru": "реце́пт врача́",
+  "uz": "shifokor retsepti",
+  "partOfSpeech": "phrase",
+  "topic": "health",
+  "level": 3,
+  "emoji": "📜",
+  "exampleRu": "Э́то продаётся то́лько по реце́пту врача́.",
+  "exampleUz": "Bu faqat shifokor retsepti bilan sotiladi.",
+  "also": [
+   "рецепту"
+  ]
+ },
+ {
+  "id": "ukol",
+  "ru": "уко́л",
+  "uz": "ukol",
+  "partOfSpeech": "noun",
+  "topic": "health",
+  "level": 2,
+  "emoji": "💉",
+  "exampleRu": "Медсестра́ сде́лала мне уко́л.",
+  "exampleUz": "Hamshira menga ukol qildi.",
+  "gender": "m",
+  "cases": [
+   "уко́ла",
+   "уко́лу",
+   "уко́л",
+   "уко́лом",
+   "уко́ле"
+  ]
+ },
+ {
+  "id": "vyzdorovetj",
+  "ru": "вы́здороветь",
+  "uz": "sog'ayib ketmoq",
+  "partOfSpeech": "verb",
+  "topic": "health",
+  "level": 2,
+  "emoji": "🌿",
+  "exampleRu": "Выздора́вливайте скоре́е, мы вас ждём!",
+  "exampleUz": "Tezroq sog'ayib keting, sizni kutyapmiz!",
+  "aspect": "pf",
+  "pair": "выздора́вливать",
+  "forms": [
+   "вы́здоровею",
+   "вы́здоровеешь",
+   "вы́здоровеют"
+  ],
+  "also": [
+   "выздоравливайте"
+  ]
+ },
+ {
+  "id": "chuvstvovatj-sebya",
+  "ru": "чу́вствовать себя́",
+  "uz": "o'zini his qilmoq",
+  "partOfSpeech": "verb",
+  "topic": "health",
+  "level": 1,
+  "emoji": "🌡️",
+  "exampleRu": "Как вы себя́ чу́вствуете?",
+  "exampleUz": "O'zingizni qanday his qilyapsiz?",
+  "aspect": "ipf",
+  "forms": [
+   "чу́вствую себя́",
+   "чу́вствуешь себя́",
+   "чу́вствуют себя́"
+  ],
+  "also": [
+   "чувствуете"
+  ]
+ },
+ {
+  "id": "golova-kruzhitsya",
+  "ru": "голова́ кру́жится",
+  "uz": "bosh aylanyapti",
+  "partOfSpeech": "phrase",
+  "topic": "health",
+  "level": 2,
+  "emoji": "😵‍💫",
+  "exampleRu": "У меня́ голова́ кру́жится от жары́.",
+  "exampleUz": "Issiqdan boshim aylanyapti."
+ },
+ {
+  "id": "stomatolog",
+  "ru": "стомато́лог",
+  "uz": "tish shifokori",
+  "partOfSpeech": "noun",
+  "topic": "health",
+  "level": 2,
+  "emoji": "🦷",
+  "exampleRu": "Я бою́сь идти́ к стомато́логу.",
+  "exampleUz": "Tish shifokoriga borishdan qo'rqaman.",
+  "gender": "m",
+  "cases": [
+   "стомато́лога",
+   "стомато́логу",
+   "стомато́лога",
+   "стомато́логом",
+   "стомато́логе"
+  ]
+ },
+ {
+  "id": "allergiya",
+  "ru": "аллерги́я",
+  "uz": "allergiya",
+  "partOfSpeech": "noun",
+  "topic": "health",
+  "level": 2,
+  "emoji": "🤧",
+  "exampleRu": "У меня́ аллерги́я на оре́хи.",
+  "exampleUz": "Menda yong'oqqa allergiya bor.",
+  "gender": "f",
+  "cases": [
+   "аллерги́и",
+   "аллерги́и",
+   "аллерги́ю",
+   "аллерги́ей",
+   "аллерги́и"
+  ]
+ },
+ {
+  "id": "mazj",
+  "ru": "мазь",
+  "uz": "malham, maz",
+  "partOfSpeech": "noun",
+  "topic": "health",
+  "level": 3,
+  "emoji": "🧴",
+  "exampleRu": "Мазь на́до ма́зать два ра́за в день.",
+  "exampleUz": "Malhamni kuniga ikki marta surtish kerak.",
+  "gender": "f",
+  "cases": [
+   "ма́зи",
+   "ма́зи",
+   "мазь",
+   "ма́зью",
+   "ма́зи"
+  ]
+ },
+ {
+  "id": "davlenie",
+  "ru": "давле́ние",
+  "uz": "bosim",
+  "partOfSpeech": "noun",
+  "topic": "health",
+  "level": 2,
+  "emoji": "🫀",
+  "exampleRu": "У ба́бушки подняло́сь давле́ние.",
+  "exampleUz": "Buvimning bosimi ko'tarildi.",
+  "gender": "n",
+  "cases": [
+   "давле́ния",
+   "давле́нию",
+   "давле́ние",
+   "давле́нием",
+   "давле́нии"
+  ]
+ },
+ {
+  "id": "popravitjsya",
+  "ru": "попра́виться",
+  "uz": "tuzalmoq; semirmoq",
+  "partOfSpeech": "verb",
+  "topic": "health",
+  "level": 3,
+  "emoji": "🌤️",
+  "exampleRu": "Поправля́йся, мы все тебя́ ждём.",
+  "exampleUz": "Tuzalib ket, hammamiz seni kutyapmiz.",
+  "aspect": "pf",
+  "pair": "поправля́ться",
+  "forms": [
+   "попра́влюсь",
+   "попра́вишься",
+   "попра́вятся"
+  ],
+  "also": [
+   "поправляйся"
+  ]
+ },
+ {
+  "id": "upastj",
+  "ru": "упа́сть",
+  "uz": "yiqilmoq",
+  "partOfSpeech": "verb",
+  "topic": "health",
+  "level": 2,
+  "emoji": "🍂",
+  "exampleRu": "Я {упа́л|упа́ла} и {уда́рил|уда́рила} коле́но.",
+  "exampleUz": "Yiqilib, tizzamni urib oldim.",
+  "aspect": "pf",
+  "pair": "па́дать",
+  "forms": [
+   "упаду́",
+   "упадёшь",
+   "упаду́т"
+  ],
+  "also": [
+   "упал",
+   "упала"
+  ]
+ },
+ {
+  "id": "porezatjsya",
+  "ru": "поре́заться",
+  "uz": "kesib olmoq",
+  "partOfSpeech": "verb",
+  "topic": "health",
+  "level": 3,
+  "emoji": "🔪",
+  "exampleRu": "Я поре́зался, да́йте пла́стырь.",
+  "exampleUz": "Qo'limni kesib oldim, plastir bering.",
+  "aspect": "pf",
+  "forms": [
+   "поре́жусь",
+   "поре́жешься",
+   "поре́жутся"
+  ]
+ },
+ {
+  "id": "toshnit",
+  "ru": "тошни́т",
+  "uz": "ko'ngil aynimoq",
+  "partOfSpeech": "verb",
+  "topic": "health",
+  "level": 3,
+  "emoji": "🤢",
+  "exampleRu": "Меня́ тошни́т по́сле самолёта.",
+  "exampleUz": "Samolyotdan keyin ko'nglim aynayapti.",
+  "aspect": "ipf"
+ },
+ {
+  "id": "dieta",
+  "ru": "дие́та",
+  "uz": "parhez",
+  "partOfSpeech": "noun",
+  "topic": "health",
+  "level": 3,
+  "emoji": "🥗",
+  "exampleRu": "Врач назна́чил мне стро́гую дие́ту.",
+  "exampleUz": "Shifokor menga qattiq parhez buyurdi.",
+  "gender": "f",
+  "cases": [
+   "дие́ты",
+   "дие́те",
+   "дие́ту",
+   "дие́той",
+   "дие́те"
+  ]
+ },
+ {
+  "id": "ves",
+  "ru": "вес",
+  "uz": "vazn, og'irlik",
+  "partOfSpeech": "noun",
+  "topic": "health",
+  "level": 3,
+  "emoji": "⚖️",
+  "exampleRu": "Я хочу́ немно́го сбро́сить вес.",
+  "exampleUz": "Biroz ozmoqchiman.",
+  "gender": "m",
+  "cases": [
+   "ве́са",
+   "ве́су",
+   "вес",
+   "ве́сом",
+   "ве́се"
+  ],
+  "plural": "веса́"
+ },
+ {
+  "id": "pokhudetj",
+  "ru": "похуде́ть",
+  "uz": "ozmoq",
+  "partOfSpeech": "verb",
+  "topic": "health",
+  "level": 3,
+  "emoji": "🏃‍♀️",
+  "exampleRu": "Ты похуде́л и́ли мне ка́жется?",
+  "exampleUz": "Ozib ketdingmi yoki menga shunday ko'rinyaptimi?",
+  "aspect": "pf",
+  "pair": "худе́ть",
+  "forms": [
+   "похуде́ю",
+   "похуде́ешь",
+   "похуде́ют"
+  ]
+ },
+ {
+  "id": "boljnichnyy",
+  "ru": "больни́чный",
+  "uz": "kasallik varaqasi",
+  "partOfSpeech": "noun",
+  "topic": "health",
+  "level": 3,
+  "emoji": "📄",
+  "exampleRu": "Я до пя́тницы на больни́чном.",
+  "exampleUz": "Jumagacha kasallik varaqasidaman.",
+  "gender": "m",
+  "cases": [
+   "больни́чного",
+   "больни́чному",
+   "больни́чный",
+   "больни́чным",
+   "больни́чном"
+  ]
+ },
+ {
+  "id": "strakhovka",
+  "ru": "страхо́вка",
+  "uz": "sug'urta",
+  "partOfSpeech": "noun",
+  "topic": "health",
+  "level": 3,
+  "emoji": "🛡️",
+  "exampleRu": "Страхо́вка покрыва́ет лече́ние?",
+  "exampleUz": "Sug'urta davolanishni qoplaydimi?",
+  "gender": "f",
+  "cases": [
+   "страхо́вки",
+   "страхо́вке",
+   "страхо́вку",
+   "страхо́вкой",
+   "страхо́вке"
+  ]
+ },
+ {
+  "id": "osmotr",
+  "ru": "осмо́тр",
+  "uz": "tibbiy ko'rik",
+  "partOfSpeech": "noun",
+  "topic": "health",
+  "level": 3,
+  "emoji": "🩺",
+  "exampleRu": "Раз в год ну́жен осмо́тр.",
+  "exampleUz": "Yiliga bir marta ko'rik kerak.",
+  "gender": "m",
+  "cases": [
+   "осмо́тра",
+   "осмо́тру",
+   "осмо́тр",
+   "осмо́тром",
+   "осмо́тре"
+  ]
+ },
+ {
+  "id": "svalitjsya-s-temperaturoy",
+  "ru": "свали́ться с температу́рой",
+  "uz": "isitma bilan yiqilmoq",
+  "partOfSpeech": "phrase",
+  "topic": "health",
+  "level": 4,
+  "emoji": "🥵",
+  "exampleRu": "Вчера́ я свали́лся с температу́рой.",
+  "exampleUz": "Kecha isitma bilan yotib qoldim.",
+  "also": [
+   "свалился"
+  ]
+ },
+ {
+  "id": "na-nogakh",
+  "ru": "на нога́х",
+  "uz": "oyoqda bo'lmoq",
+  "partOfSpeech": "phrase",
+  "topic": "health",
+  "level": 4,
+  "emoji": "🦶",
+  "exampleRu": "Я весь день на нога́х.",
+  "exampleUz": "Kun bo'yi oyoqdaman.",
+  "also": [
+   "есть"
+  ]
+ }
+]

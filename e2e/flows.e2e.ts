@@ -43,12 +43,12 @@ test('sessiyani yarmida qoldirib, sahifa yangilanganda davom ettirish', async ({
 })
 
 test('Studiyada gap tuzish va “Mening gaplarim”ga saqlash', async ({ page }) => {
-  await freshApp(page, '/studio?p=i-want')
+  await freshApp(page, '/studio?p=ya-khochu')
   await page.getByRole('radiogroup', { name: 'So‘zlar' }).getByRole('radio').first().waitFor()
-  await page.getByRole('searchbox', { name: 'So‘z qidirish' }).fill('buy')
+  await page.getByRole('searchbox', { name: 'So‘z qidirish' }).fill('купить')
   await page.getByRole('radiogroup', { name: 'So‘zlar' }).getByRole('radio').first().click()
-  await page.getByRole('textbox', { name: '1-bo‘sh joy' }).fill('a coffee with milk')
-  await expect(page.getByTestId('studio-sentence')).toContainText('a coffee with milk')
+  await page.getByRole('textbox', { name: '1-bo‘sh joy' }).fill('кофе с молоком')
+  await expect(page.getByTestId('studio-sentence')).toContainText('кофе с молоком')
   const sentence = (await page.getByTestId('studio-sentence').textContent())?.trim() ?? ''
   await page.getByLabel('O‘zbekcha ma’nosi (ixtiyoriy)').fill('Sutli qahva xohlayman.')
   await page.getByTestId('studio-save').click()
@@ -60,11 +60,11 @@ test('Studiyada gap tuzish va “Mening gaplarim”ga saqlash', async ({ page })
   // sevimli va tahrirlash
   await page.getByRole('button', { name: 'Sevimliga qo‘shish' }).first().click()
   await page.getByRole('button', { name: 'Tahrirlash' }).first().click()
-  await page.getByLabel('Inglizcha').fill('I want a coffee with oat milk.')
+  await page.getByLabel('Ruscha').fill('Я хочу купить кофе с овсяным молоком.')
   await page.getByRole('button', { name: 'Saqlash' }).click()
-  await expect(page.getByTestId('notebook-list')).toContainText('oat milk')
+  await expect(page.getByTestId('notebook-list')).toContainText('овсяным')
   await page.reload()
-  await expect(page.getByTestId('notebook-list')).toContainText('oat milk')
+  await expect(page.getByTestId('notebook-list')).toContainText('овсяным')
 })
 
 test('Kino sahnasini tugatish', async ({ page }) => {
@@ -79,12 +79,12 @@ test('Kino sahnasini tugatish', async ({ page }) => {
 
 test('eksport va import', async ({ page }) => {
   await freshApp(page, '/learn/topic/basics')
-  await page.getByRole('button', { name: /Bilaman: hello|^Bilaman$/ }).first().click()
+  await page.getByRole('button', { name: /^Bilaman/ }).first().click()
   await page.goto('/settings')
   const [download] = await Promise.all([page.waitForEvent('download'), page.getByTestId('export').click()])
   const path = await download.path()
   const json = JSON.parse(readFileSync(path, 'utf8'))
-  expect(json.app).toBe('kundalik-ingliz')
+  expect(json.app).toBe('kundalik-rus')
   expect(json.items.length).toBeGreaterThan(0)
 
   // Tozalash
@@ -114,4 +114,32 @@ test('offline: o‘rnatilgandan keyin internetsiz ochiladi', async ({ page, cont
   await expect(page.getByRole('heading', { name: 'Kino' })).toBeVisible()
   await page.getByTestId('mode-tezkor').count()
   await context.setOffline(false)
+})
+
+test('javobni ekrandagi kirill klaviaturasida yozish', async ({ page }) => {
+  await freshApp(page)
+  await page.getByTestId('mode-tanaffus').click()
+  await playSession(page, 120, 'type')
+  const field = page.locator('#type-answer')
+  // Telefon klaviaturasi chiqmasligi uchun
+  await expect(field).toHaveAttribute('inputmode', 'none')
+  const kb = page.getByTestId('cyr-keyboard')
+  await expect(kb).toBeVisible()
+  for (const k of ['д', 'о', 'м', 'ь', 'ё']) await kb.getByRole('button', { name: k, exact: true }).click()
+  await expect(field).toHaveValue('домьё')
+  await kb.getByRole('button', { name: 'O‘chirish' }).click()
+  await kb.getByRole('button', { name: 'O‘chirish' }).click()
+  await kb.getByRole('button', { name: 'Bo‘sh joy' }).click()
+  await kb.getByRole('button', { name: 'я', exact: true }).click()
+  await expect(field).toHaveValue('дом я')
+  const box = await kb.getByRole('button', { name: 'ш', exact: true }).boundingBox()
+  expect(box!.height).toBeGreaterThanOrEqual(44)
+  await page.getByRole('button', { name: 'Tekshirish' }).click()
+  await expect(page.getByRole('button', { name: /^Davom etish/ })).toBeVisible()
+
+  // O'chirib qo'yish: telefon klaviaturasiga qaytadi
+  await page.getByRole('button', { name: /^Davom etish/ }).click()
+  await playSession(page, 120, 'type')
+  await kb.getByRole('button', { name: 'Telefon klaviaturasi' }).click()
+  await expect(field).toHaveAttribute('inputmode', 'text')
 })

@@ -4,11 +4,11 @@ import { createRng, hashString, shuffle } from '../../../core/rng'
 import { useSpeak } from '../../../hooks/useSpeak'
 import { cue } from '../../../services/feedback'
 import { cn } from '../../../ui/cn'
-import { Instruction } from './parts'
+import { Instruction, Ru } from './parts'
 import type { ExerciseProps } from './types'
 import { useWords } from './useWord'
 
-/** Juftlarni topish: chapda inglizcha, o'ngda o'zbekcha. */
+/** Juftlarni topish: chapda ruscha, o'ngda o'zbekcha. */
 export function Match({ step, submit, locked }: ExerciseProps<MatchStep>) {
   const words = useWords(step.wordIds)
   const right = useMemo(() => shuffle(step.wordIds, createRng(hashString(step.id))), [step.id, step.wordIds])
@@ -56,11 +56,11 @@ export function Match({ step, submit, locked }: ExerciseProps<MatchStep>) {
         data-side={side}
         type="button"
         disabled={isDone || locked}
-        lang={side === 'l' ? 'en' : undefined}
+        lang={side === 'l' ? 'ru' : undefined}
         aria-pressed={sel}
         onClick={() => {
           if (side === 'l') {
-            say(w.en)
+            say(w.ru)
             setSelL(id)
             tryPair(id, selR)
           } else {
@@ -76,7 +76,7 @@ export function Match({ step, submit, locked }: ExerciseProps<MatchStep>) {
           isDone && 'scale-[0.97] border-leaf/40 bg-leaf-soft text-leaf-ink opacity-60',
         )}
       >
-        {side === 'l' ? w.en : w.uz}
+        {side === 'l' ? <Ru>{w.ru}</Ru> : w.uz}
       </button>
     )
   }

@@ -5,6 +5,8 @@ import type { SpeechRate } from '../services/speech'
 export type Theme = 'system' | 'light' | 'dark'
 export type DailyGoal = 3 | 10 | 25
 
+export type SpeakerGenderSetting = 'm' | 'f'
+
 export interface Settings {
   theme: Theme
   sound: boolean
@@ -15,6 +17,10 @@ export interface Settings {
   reminder: boolean
   showShortcuts: boolean
   onboarded: boolean
+  /** O'zi haqida gapirganda: Я был (m) yoki Я была (f). */
+  gender: SpeakerGenderSetting
+  stressMarks: boolean
+  cyrKeyboard: boolean
 }
 
 interface SettingsStore extends Settings {
@@ -32,6 +38,9 @@ export const DEFAULT_SETTINGS: Settings = {
   reminder: false,
   showShortcuts: true,
   onboarded: false,
+  gender: 'm',
+  stressMarks: true,
+  cyrKeyboard: true,
 }
 
 export const useSettings = create<SettingsStore>()(
@@ -41,7 +50,7 @@ export const useSettings = create<SettingsStore>()(
       set: (patch) => set(patch),
       reset: () => set(DEFAULT_SETTINGS),
     }),
-    { name: 'ki-settings', version: 1 },
+    { name: 'kr-settings', version: 1 },
   ),
 )
 
@@ -57,5 +66,8 @@ export function settingsSnapshot(): Settings {
     reminder: s.reminder,
     showShortcuts: s.showShortcuts,
     onboarded: s.onboarded,
+    gender: s.gender,
+    stressMarks: s.stressMarks,
+    cyrKeyboard: s.cyrKeyboard,
   }
 }

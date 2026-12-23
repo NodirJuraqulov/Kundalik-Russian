@@ -20,8 +20,9 @@ jobs:
           if [ -z "$SUPABASE_URL" ] || [ -z "$SUPABASE_ANON_KEY" ]; then
             echo "Supabase sozlanmagan — o'tkazib yuborildi"; exit 0
           fi
+          # sb_publishable_ kaliti JWT emas: faqat apikey sarlavhasida yuboriladi
           code=$(curl -s -o /dev/null -w "%{http_code}" \
             "$SUPABASE_URL/rest/v1/progress_items?select=key&limit=1" \
-            -H "apikey: $SUPABASE_ANON_KEY" -H "Authorization: Bearer $SUPABASE_ANON_KEY")
+            -H "apikey: $SUPABASE_ANON_KEY")
           echo "HTTP $code"
           test "$code" = "200"

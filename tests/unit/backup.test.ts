@@ -24,10 +24,10 @@ describe('zaxira nusxa', () => {
   it('begona fayllar rad etiladi', () => {
     expect(() => parseBackup('not json')).toThrow(BackupError)
     expect(() => parseBackup('{"app":"other","version":1,"items":[]}')).toThrow(/zaxira/)
-    expect(() => parseBackup('{"app":"kundalik-ingliz","version":99,"items":[]}')).toThrow(/versiya/)
-    expect(() => parseBackup('{"app":"kundalik-ingliz","version":1}')).toThrow(BackupError)
+    expect(() => parseBackup('{"app":"kundalik-rus","version":99,"items":[]}')).toThrow(/versiya/)
+    expect(() => parseBackup('{"app":"kundalik-rus","version":1}')).toThrow(BackupError)
   })
   it('fayl nomi sanali', () => {
-    expect(backupFileName(new Date('2026-03-18T10:00:00Z'))).toBe('kundalik-ingliz-2026-03-18.json')
+    expect(backupFileName(new Date('2026-03-18T10:00:00Z'))).toBe('kundalik-rus-2026-03-18.json')
   })
 })

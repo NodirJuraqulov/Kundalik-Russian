@@ -21,11 +21,4 @@ export function ActionBar({ children, className }: { children: ReactNode; classN
 }
 
 
-/** Inglizcha matn — to'g'ri talaffuz va ekran o'quvchilar uchun lang="en". */
-export function En({ children, className }: { children: ReactNode; className?: string }) {
-  return (
-    <span lang="en" className={className}>
-      {children}
-    </span>
-  )
-}
+export { Ru } from '../../../ui/Ru'

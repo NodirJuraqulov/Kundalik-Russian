@@ -1,0 +1,946 @@
+[
+ {
+  "id": "chelovek",
+  "ru": "челове́к",
+  "uz": "odam, inson",
+  "partOfSpeech": "noun",
+  "topic": "people",
+  "level": 1,
+  "emoji": "🧍",
+  "exampleRu": "Он хоро́ший челове́к.",
+  "exampleUz": "U yaxshi odam.",
+  "gender": "m",
+  "animate": true,
+  "cases": [
+   "челове́ка",
+   "челове́ку",
+   "челове́ка",
+   "челове́ком",
+   "челове́ке"
+  ],
+  "plural": "лю́ди"
+ },
+ {
+  "id": "semjya",
+  "ru": "семья́",
+  "uz": "oila",
+  "partOfSpeech": "noun",
+  "topic": "people",
+  "level": 1,
+  "emoji": "👨‍👩‍👧",
+  "exampleRu": "У нас больша́я семья́.",
+  "exampleUz": "Oilamiz katta.",
+  "gender": "f",
+  "cases": [
+   "семьи́",
+   "семье́",
+   "семью́",
+   "семьёй",
+   "семье́"
+  ]
+ },
+ {
+  "id": "mama",
+  "ru": "ма́ма",
+  "uz": "ona, oyi",
+  "partOfSpeech": "noun",
+  "topic": "people",
+  "level": 1,
+  "emoji": "👩",
+  "exampleRu": "Ма́ма гото́вит вку́сный плов.",
+  "exampleUz": "Oyim mazali osh pishiradi.",
+  "gender": "f",
+  "animate": true,
+  "cases": [
+   "ма́мы",
+   "ма́ме",
+   "ма́му",
+   "ма́мой",
+   "ма́ме"
+  ]
+ },
+ {
+  "id": "papa",
+  "ru": "па́па",
+  "uz": "ota, dada",
+  "partOfSpeech": "noun",
+  "topic": "people",
+  "level": 1,
+  "emoji": "👨",
+  "exampleRu": "Па́па сейча́с на рабо́те.",
+  "exampleUz": "Dadam hozir ishda.",
+  "gender": "m",
+  "animate": true,
+  "cases": [
+   "па́пы",
+   "па́пе",
+   "па́пу",
+   "па́пой",
+   "па́пе"
+  ]
+ },
+ {
+  "id": "brat",
+  "ru": "брат",
+  "uz": "aka, uka",
+  "partOfSpeech": "noun",
+  "topic": "people",
+  "level": 1,
+  "emoji": "👦",
+  "exampleRu": "Мой брат у́чится в Москве́.",
+  "exampleUz": "Ukam Moskvada o'qiydi.",
+  "gender": "m",
+  "animate": true,
+  "cases": [
+   "бра́та",
+   "бра́ту",
+   "бра́та",
+   "бра́том",
+   "бра́те"
+  ],
+  "plural": "бра́тья",
+  "note": "Aka — старший брат, uka — младший брат."
+ },
+ {
+  "id": "sestra",
+  "ru": "сестра́",
+  "uz": "opa, singil",
+  "partOfSpeech": "noun",
+  "topic": "people",
+  "level": 1,
+  "emoji": "👧",
+  "exampleRu": "Сестра́ живёт ря́дом с на́ми.",
+  "exampleUz": "Opam bizga yaqin yashaydi.",
+  "gender": "f",
+  "animate": true,
+  "cases": [
+   "сестры́",
+   "сестре́",
+   "сестру́",
+   "сестро́й",
+   "сестре́"
+  ],
+  "plural": "сёстры"
+ },
+ {
+  "id": "muzh",
+  "ru": "муж",
+  "uz": "er",
+  "partOfSpeech": "noun",
+  "topic": "people",
+  "level": 1,
+  "emoji": "🤵",
+  "exampleRu": "Мой муж рабо́тает води́телем.",
+  "exampleUz": "Erim haydovchi bo'lib ishlaydi.",
+  "gender": "m",
+  "animate": true,
+  "cases": [
+   "му́жа",
+   "му́жу",
+   "му́жа",
+   "му́жем",
+   "му́же"
+  ],
+  "plural": "мужья́"
+ },
+ {
+  "id": "zhena",
+  "ru": "жена́",
+  "uz": "xotin, rafiqa",
+  "partOfSpeech": "noun",
+  "topic": "people",
+  "level": 1,
+  "emoji": "👰",
+  "exampleRu": "Моя́ жена́ отли́чно гото́вит.",
+  "exampleUz": "Rafiqam ajoyib ovqat pishiradi.",
+  "gender": "f",
+  "animate": true,
+  "cases": [
+   "жены́",
+   "жене́",
+   "жену́",
+   "жено́й",
+   "жене́"
+  ],
+  "plural": "жёны"
+ },
+ {
+  "id": "drug",
+  "ru": "друг",
+  "uz": "do'st",
+  "partOfSpeech": "noun",
+  "topic": "people",
+  "level": 1,
+  "emoji": "🧑‍🤝‍🧑",
+  "exampleRu": "Э́то мой ста́рый друг.",
+  "exampleUz": "Bu mening eski do'stim.",
+  "gender": "m",
+  "animate": true,
+  "cases": [
+   "дру́га",
+   "дру́гу",
+   "дру́га",
+   "дру́гом",
+   "дру́ге"
+  ],
+  "plural": "друзья́"
+ },
+ {
+  "id": "rebyonok",
+  "ru": "ребёнок",
+  "uz": "bola, farzand",
+  "partOfSpeech": "noun",
+  "topic": "people",
+  "level": 1,
+  "emoji": "🧒",
+  "exampleRu": "Наш ребёнок хо́дит в са́дик.",
+  "exampleUz": "Bolamiz bog'chaga boradi.",
+  "gender": "m",
+  "animate": true,
+  "cases": [
+   "ребёнка",
+   "ребёнку",
+   "ребёнка",
+   "ребёнком",
+   "ребёнке"
+  ],
+  "plural": "де́ти",
+  "genitive": "ребёнка"
+ },
+ {
+  "id": "syn",
+  "ru": "сын",
+  "uz": "o'g'il",
+  "partOfSpeech": "noun",
+  "topic": "people",
+  "level": 1,
+  "emoji": "👶",
+  "exampleRu": "Сы́ну уже́ семь лет.",
+  "exampleUz": "O'g'lim yetti yoshga to'ldi.",
+  "gender": "m",
+  "animate": true,
+  "cases": [
+   "сы́на",
+   "сы́ну",
+   "сы́на",
+   "сы́ном",
+   "сы́не"
+  ],
+  "plural": "сыновья́"
+ },
+ {
+  "id": "dochj",
+  "ru": "дочь",
+  "uz": "qiz (farzand)",
+  "partOfSpeech": "noun",
+  "topic": "people",
+  "level": 1,
+  "emoji": "👧",
+  "exampleRu": "Моя́ дочь лю́бит рисова́ть.",
+  "exampleUz": "Qizim rasm chizishni yaxshi ko'radi.",
+  "gender": "f",
+  "animate": true,
+  "cases": [
+   "до́чери",
+   "до́чери",
+   "дочь",
+   "до́черью",
+   "до́чери"
+  ],
+  "plural": "до́чери",
+  "genitive": "до́чери"
+ },
+ {
+  "id": "roditeli",
+  "ru": "роди́тели",
+  "uz": "ota-ona",
+  "partOfSpeech": "noun",
+  "topic": "people",
+  "level": 1,
+  "emoji": "👪",
+  "exampleRu": "Мои́ роди́тели живу́т в Бухаре́.",
+  "exampleUz": "Ota-onam Buxoroda yashaydi.",
+  "gender": "pl",
+  "animate": true,
+  "cases": [
+   "роди́телей",
+   "роди́телям",
+   "роди́телей",
+   "роди́телями",
+   "роди́телях"
+  ]
+ },
+ {
+  "id": "babushka",
+  "ru": "ба́бушка",
+  "uz": "buvi",
+  "partOfSpeech": "noun",
+  "topic": "people",
+  "level": 1,
+  "emoji": "👵",
+  "exampleRu": "Ба́бушка всегда́ встаёт ра́но.",
+  "exampleUz": "Buvim doim erta turadi.",
+  "gender": "f",
+  "animate": true,
+  "cases": [
+   "ба́бушки",
+   "ба́бушке",
+   "ба́бушку",
+   "ба́бушкой",
+   "ба́бушке"
+  ]
+ },
+ {
+  "id": "dedushka",
+  "ru": "де́душка",
+  "uz": "bobo, buva",
+  "partOfSpeech": "noun",
+  "topic": "people",
+  "level": 1,
+  "emoji": "👴",
+  "exampleRu": "Де́душка рассказа́л смешну́ю исто́рию.",
+  "exampleUz": "Bobom kulgili voqea aytib berdi.",
+  "gender": "m",
+  "animate": true,
+  "cases": [
+   "де́душки",
+   "де́душке",
+   "де́душку",
+   "де́душкой",
+   "де́душке"
+  ]
+ },
+ {
+  "id": "muzhchina",
+  "ru": "мужчи́на",
+  "uz": "erkak",
+  "partOfSpeech": "noun",
+  "topic": "people",
+  "level": 1,
+  "emoji": "👨",
+  "exampleRu": "Э́тот мужчи́на вас и́щет.",
+  "exampleUz": "Bu erkak sizni qidiryapti.",
+  "gender": "m",
+  "animate": true,
+  "cases": [
+   "мужчи́ны",
+   "мужчи́не",
+   "мужчи́ну",
+   "мужчи́ной",
+   "мужчи́не"
+  ]
+ },
+ {
+  "id": "zhenschina",
+  "ru": "же́нщина",
+  "uz": "ayol",
+  "partOfSpeech": "noun",
+  "topic": "people",
+  "level": 1,
+  "emoji": "👩",
+  "exampleRu": "Э́та же́нщина — наш врач.",
+  "exampleUz": "Bu ayol — shifokorimiz.",
+  "gender": "f",
+  "animate": true,
+  "cases": [
+   "же́нщины",
+   "же́нщине",
+   "же́нщину",
+   "же́нщиной",
+   "же́нщине"
+  ]
+ },
+ {
+  "id": "devushka",
+  "ru": "де́вушка",
+  "uz": "qiz, yosh ayol",
+  "partOfSpeech": "noun",
+  "topic": "people",
+  "level": 1,
+  "emoji": "👱‍♀️",
+  "exampleRu": "Де́вушка, принеси́те счёт, пожа́луйста.",
+  "exampleUz": "Qizim, hisobni keltiring, iltimos.",
+  "gender": "f",
+  "animate": true,
+  "cases": [
+   "де́вушки",
+   "де́вушке",
+   "де́вушку",
+   "де́вушкой",
+   "де́вушке"
+  ],
+  "note": "Notanish yosh ayolga murojaat ham shu."
+ },
+ {
+  "id": "parenj",
+  "ru": "па́рень",
+  "uz": "yigit",
+  "partOfSpeech": "noun",
+  "topic": "people",
+  "level": 1,
+  "emoji": "👱",
+  "exampleRu": "Э́тот па́рень рабо́тает со мной.",
+  "exampleUz": "Bu yigit men bilan ishlaydi.",
+  "gender": "m",
+  "animate": true,
+  "cases": [
+   "па́рня",
+   "па́рню",
+   "па́рня",
+   "па́рнем",
+   "па́рне"
+  ],
+  "plural": "па́рни",
+  "genitive": "па́рня"
+ },
+ {
+  "id": "imya",
+  "ru": "и́мя",
+  "uz": "ism",
+  "partOfSpeech": "noun",
+  "topic": "people",
+  "level": 1,
+  "emoji": "📛",
+  "exampleRu": "Напиши́те ва́ше и́мя по́лностью.",
+  "exampleUz": "Ismingizni to'liq yozing.",
+  "gender": "n",
+  "cases": [
+   "и́мени",
+   "и́мени",
+   "и́мя",
+   "и́менем",
+   "и́мени"
+  ],
+  "plural": "имена́",
+  "genitive": "и́мени"
+ },
+ {
+  "id": "zhitj",
+  "ru": "жить",
+  "uz": "yashamoq",
+  "partOfSpeech": "verb",
+  "topic": "people",
+  "level": 1,
+  "emoji": "🏡",
+  "exampleRu": "Мы живём здесь де́сять лет.",
+  "exampleUz": "Bu yerda o'n yildan beri yashaymiz.",
+  "aspect": "ipf",
+  "forms": [
+   "живу́",
+   "живёшь",
+   "живу́т"
+  ]
+ },
+ {
+  "id": "lyubitj",
+  "ru": "люби́ть",
+  "uz": "sevmoq, yaxshi ko'rmoq",
+  "partOfSpeech": "verb",
+  "topic": "people",
+  "level": 1,
+  "emoji": "❤️",
+  "exampleRu": "Я о́чень люблю́ свои́х дете́й.",
+  "exampleUz": "Farzandlarimni juda yaxshi ko'raman.",
+  "aspect": "ipf",
+  "pair": "полюби́ть",
+  "forms": [
+   "люблю́",
+   "лю́бишь",
+   "лю́бят"
+  ]
+ },
+ {
+  "id": "zvatj",
+  "ru": "звать",
+  "uz": "chaqirmoq, atamoq",
+  "partOfSpeech": "verb",
+  "topic": "people",
+  "level": 1,
+  "emoji": "📣",
+  "exampleRu": "Ма́ма зовёт тебя́ обе́дать.",
+  "exampleUz": "Oyim seni tushlikka chaqiryapti.",
+  "aspect": "ipf",
+  "pair": "позва́ть",
+  "forms": [
+   "зову́",
+   "зовёшь",
+   "зову́т"
+  ]
+ },
+ {
+  "id": "pomogatj",
+  "ru": "помога́ть",
+  "uz": "yordam bermoq",
+  "partOfSpeech": "verb",
+  "topic": "people",
+  "level": 1,
+  "emoji": "🆘",
+  "exampleRu": "Сосе́ди ча́сто помога́ют нам.",
+  "exampleUz": "Qo'shnilar bizga tez-tez yordam beradi.",
+  "aspect": "ipf",
+  "pair": "помо́чь",
+  "forms": [
+   "помога́ю",
+   "помога́ешь",
+   "помога́ют"
+  ],
+  "note": "Dativ talab qiladi: помогать кому? — маме, вам."
+ },
+ {
+  "id": "sosed",
+  "ru": "сосе́д",
+  "uz": "qo'shni",
+  "partOfSpeech": "noun",
+  "topic": "people",
+  "level": 1,
+  "emoji": "🏘️",
+  "exampleRu": "Наш сосе́д — до́брый де́душка.",
+  "exampleUz": "Qo'shnimiz — mehribon bobo.",
+  "gender": "m",
+  "animate": true,
+  "cases": [
+   "сосе́да",
+   "сосе́ду",
+   "сосе́да",
+   "сосе́дом",
+   "сосе́де"
+  ],
+  "plural": "сосе́ди"
+ },
+ {
+  "id": "gostj",
+  "ru": "гость",
+  "uz": "mehmon",
+  "partOfSpeech": "noun",
+  "topic": "people",
+  "level": 1,
+  "emoji": "🧳",
+  "exampleRu": "Сего́дня у нас го́сти.",
+  "exampleUz": "Bugun biznikida mehmonlar bor.",
+  "gender": "m",
+  "animate": true,
+  "cases": [
+   "го́стя",
+   "го́стю",
+   "го́стя",
+   "го́стем",
+   "го́сте"
+  ]
+ },
+ {
+  "id": "lyudi",
+  "ru": "лю́ди",
+  "uz": "odamlar",
+  "partOfSpeech": "noun",
+  "topic": "people",
+  "level": 1,
+  "emoji": "👥",
+  "exampleRu": "Здесь живу́т хоро́шие лю́ди.",
+  "exampleUz": "Bu yerda yaxshi odamlar yashaydi.",
+  "gender": "pl",
+  "animate": true,
+  "cases": [
+   "люде́й",
+   "лю́дям",
+   "люде́й",
+   "людьми́",
+   "лю́дях"
+  ]
+ },
+ {
+  "id": "deti",
+  "ru": "де́ти",
+  "uz": "bolalar",
+  "partOfSpeech": "noun",
+  "topic": "people",
+  "level": 1,
+  "emoji": "🧒",
+  "exampleRu": "Де́ти игра́ют во дворе́.",
+  "exampleUz": "Bolalar hovlida o'ynayapti.",
+  "gender": "pl",
+  "animate": true,
+  "cases": [
+   "дете́й",
+   "де́тям",
+   "дете́й",
+   "детьми́",
+   "де́тях"
+  ]
+ },
+ {
+  "id": "znakomyy",
+  "ru": "знако́мый",
+  "uz": "tanish",
+  "partOfSpeech": "noun",
+  "topic": "people",
+  "level": 2,
+  "emoji": "🙂",
+  "exampleRu": "Мой знако́мый продаёт маши́ну.",
+  "exampleUz": "Bir tanishim mashina sotyapti.",
+  "gender": "m",
+  "animate": true,
+  "cases": [
+   "знако́мого",
+   "знако́мому",
+   "знако́мого",
+   "знако́мым",
+   "знако́мом"
+  ]
+ },
+ {
+  "id": "rodstvennik",
+  "ru": "ро́дственник",
+  "uz": "qarindosh",
+  "partOfSpeech": "noun",
+  "topic": "people",
+  "level": 2,
+  "emoji": "🧬",
+  "exampleRu": "На сва́дьбу прие́дут все ро́дственники.",
+  "exampleUz": "To'yga hamma qarindoshlar keladi.",
+  "gender": "m",
+  "animate": true,
+  "cases": [
+   "ро́дственника",
+   "ро́дственнику",
+   "ро́дственника",
+   "ро́дственником",
+   "ро́дственнике"
+  ]
+ },
+ {
+  "id": "vozrast",
+  "ru": "во́зраст",
+  "uz": "yosh",
+  "partOfSpeech": "noun",
+  "topic": "people",
+  "level": 2,
+  "emoji": "🎂",
+  "exampleRu": "В моём во́зрасте уже́ тру́дно бе́гать.",
+  "exampleUz": "Mening yoshimda yugurish qiyin endi.",
+  "gender": "m",
+  "cases": [
+   "во́зраста",
+   "во́зрасту",
+   "во́зраст",
+   "во́зрастом",
+   "во́зрасте"
+  ]
+ },
+ {
+  "id": "svadjba",
+  "ru": "сва́дьба",
+  "uz": "to'y",
+  "partOfSpeech": "noun",
+  "topic": "people",
+  "level": 2,
+  "emoji": "💒",
+  "exampleRu": "В суббо́ту у бра́та сва́дьба.",
+  "exampleUz": "Shanba kuni akamning to'yi.",
+  "gender": "f",
+  "cases": [
+   "сва́дьбы",
+   "сва́дьбе",
+   "сва́дьбу",
+   "сва́дьбой",
+   "сва́дьбе"
+  ]
+ },
+ {
+  "id": "poznakomitjsya",
+  "ru": "познако́миться",
+  "uz": "tanishmoq",
+  "partOfSpeech": "verb",
+  "topic": "people",
+  "level": 2,
+  "emoji": "🤝",
+  "exampleRu": "Мы познако́мились на рабо́те.",
+  "exampleUz": "Biz ishda tanishganmiz.",
+  "aspect": "pf",
+  "pair": "знако́миться",
+  "forms": [
+   "познако́млюсь",
+   "познако́мишься",
+   "познако́мятся"
+  ]
+ },
+ {
+  "id": "vstretitj",
+  "ru": "встре́тить",
+  "uz": "uchratmoq, kutib olmoq",
+  "partOfSpeech": "verb",
+  "topic": "people",
+  "level": 2,
+  "emoji": "🫂",
+  "exampleRu": "Ты смо́жешь встре́тить меня́?",
+  "exampleUz": "Meni kutib ola olasanmi?",
+  "aspect": "pf",
+  "pair": "встреча́ть",
+  "forms": [
+   "встре́чу",
+   "встре́тишь",
+   "встре́тят"
+  ]
+ },
+ {
+  "id": "druzhitj",
+  "ru": "дружи́ть",
+  "uz": "do'st bo'lmoq",
+  "partOfSpeech": "verb",
+  "topic": "people",
+  "level": 2,
+  "emoji": "🫶",
+  "exampleRu": "Мы дру́жим со шко́лы.",
+  "exampleUz": "Biz maktabdan beri do'stmiz.",
+  "aspect": "ipf",
+  "pair": "подружи́ться",
+  "forms": [
+   "дружу́",
+   "дру́жишь",
+   "дру́жат"
+  ]
+ },
+ {
+  "id": "zhenat",
+  "ru": "жена́т",
+  "uz": "uylangan (erkak)",
+  "partOfSpeech": "adjective",
+  "topic": "people",
+  "level": 2,
+  "emoji": "💍",
+  "exampleRu": "Мой брат уже́ жена́т.",
+  "exampleUz": "Akam allaqachon uylangan.",
+  "note": "Ayol haqida: Она за'мужем."
+ },
+ {
+  "id": "zamuzhem",
+  "ru": "за́мужем",
+  "uz": "turmushga chiqqan (ayol)",
+  "partOfSpeech": "adverb",
+  "topic": "people",
+  "level": 2,
+  "emoji": "💍",
+  "exampleRu": "Моя́ сестра́ уже́ за́мужем.",
+  "exampleUz": "Opam turmushga chiqqan."
+ },
+ {
+  "id": "pokhozh",
+  "ru": "похо́ж",
+  "uz": "o'xshash",
+  "partOfSpeech": "adjective",
+  "topic": "people",
+  "level": 2,
+  "emoji": "👯",
+  "exampleRu": "Он похо́ж на отца́.",
+  "exampleUz": "U otasiga o'xshaydi.",
+  "note": "похож на + кого: на маму, на брата."
+ },
+ {
+  "id": "starshiy",
+  "ru": "ста́рший",
+  "uz": "katta (yoshi)",
+  "partOfSpeech": "adjective",
+  "topic": "people",
+  "level": 2,
+  "emoji": "⬆️",
+  "exampleRu": "Мой ста́рший брат — учи́тель.",
+  "exampleUz": "Katta akam — o'qituvchi.",
+  "adj": [
+   "ста́ршая",
+   "ста́ршее",
+   "ста́ршие"
+  ]
+ },
+ {
+  "id": "mladshiy",
+  "ru": "мла́дший",
+  "uz": "kichik (yoshi)",
+  "partOfSpeech": "adjective",
+  "topic": "people",
+  "level": 2,
+  "emoji": "⬇️",
+  "exampleRu": "Мла́дший сын ещё ма́ленький.",
+  "exampleUz": "Kichik o'g'lim hali yosh.",
+  "adj": [
+   "мла́дшая",
+   "мла́дшее",
+   "мла́дшие"
+  ]
+ },
+ {
+  "id": "vzroslyy",
+  "ru": "взро́слый",
+  "uz": "katta yoshli",
+  "partOfSpeech": "adjective",
+  "topic": "people",
+  "level": 2,
+  "emoji": "🧑",
+  "exampleRu": "Ты уже́ взро́слый, реша́й сам.",
+  "exampleUz": "Endi kattasan, o'zing hal qil.",
+  "adj": [
+   "взро́слая",
+   "взро́слое",
+   "взро́слые"
+  ]
+ },
+ {
+  "id": "molodoy",
+  "ru": "молодо́й",
+  "uz": "yosh, navqiron",
+  "partOfSpeech": "adjective",
+  "topic": "people",
+  "level": 1,
+  "emoji": "🧑‍🦱",
+  "exampleRu": "У нас молодо́й дире́ктор.",
+  "exampleUz": "Direktorimiz yosh.",
+  "adj": [
+   "молода́я",
+   "молодо́е",
+   "молоды́е"
+  ]
+ },
+ {
+  "id": "pozhiloy",
+  "ru": "пожило́й",
+  "uz": "keksa",
+  "partOfSpeech": "adjective",
+  "topic": "people",
+  "level": 3,
+  "emoji": "🧓",
+  "exampleRu": "Уступи́те ме́сто пожило́му челове́ку.",
+  "exampleUz": "Keksa odamga joy bering.",
+  "adj": [
+   "пожила́я",
+   "пожило́е",
+   "пожилы́е"
+  ]
+ },
+ {
+  "id": "kharakter",
+  "ru": "хара́ктер",
+  "uz": "fe'l-atvor, xarakter",
+  "partOfSpeech": "noun",
+  "topic": "people",
+  "level": 3,
+  "emoji": "🎭",
+  "exampleRu": "У неё споко́йный хара́ктер.",
+  "exampleUz": "Uning fe'li vazmin.",
+  "gender": "m",
+  "cases": [
+   "хара́ктера",
+   "хара́ктеру",
+   "хара́ктер",
+   "хара́ктером",
+   "хара́ктере"
+  ]
+ },
+ {
+  "id": "vospityvatj",
+  "ru": "воспи́тывать",
+  "uz": "tarbiyalamoq",
+  "partOfSpeech": "verb",
+  "topic": "people",
+  "level": 3,
+  "emoji": "🌱",
+  "exampleRu": "Они́ хорошо́ воспи́тывают дете́й.",
+  "exampleUz": "Ular bolalarini yaxshi tarbiyalayapti.",
+  "aspect": "ipf",
+  "pair": "воспита́ть",
+  "forms": [
+   "воспи́тываю",
+   "воспи́тываешь",
+   "воспи́тывают"
+  ]
+ },
+ {
+  "id": "ssoritjsya",
+  "ru": "ссо́риться",
+  "uz": "urishib qolmoq, janjallashmoq",
+  "partOfSpeech": "verb",
+  "topic": "people",
+  "level": 3,
+  "emoji": "😠",
+  "exampleRu": "Бра́тья ча́сто ссо́рятся из-за телефо́на.",
+  "exampleUz": "Aka-uka telefon talashib tez-tez urishadi.",
+  "aspect": "ipf",
+  "pair": "поссо́риться",
+  "forms": [
+   "ссо́рюсь",
+   "ссо́ришься",
+   "ссо́рятся"
+  ]
+ },
+ {
+  "id": "miritjsya",
+  "ru": "мири́ться",
+  "uz": "yarashmoq",
+  "partOfSpeech": "verb",
+  "topic": "people",
+  "level": 3,
+  "emoji": "🕊️",
+  "exampleRu": "Дава́й мири́ться, я {был|была́} {непра́в|неправа́}.",
+  "exampleUz": "Kel, yarashaylik, men nohaq edim.",
+  "aspect": "ipf",
+  "pair": "помири́ться",
+  "forms": [
+   "мирю́сь",
+   "мири́шься",
+   "миря́тся"
+  ]
+ },
+ {
+  "id": "doveryatj",
+  "ru": "доверя́ть",
+  "uz": "ishonmoq",
+  "partOfSpeech": "verb",
+  "topic": "people",
+  "level": 3,
+  "emoji": "🤲",
+  "exampleRu": "Я по́лностью вам доверя́ю.",
+  "exampleUz": "Sizga to'liq ishonaman.",
+  "aspect": "ipf",
+  "forms": [
+   "доверя́ю",
+   "доверя́ешь",
+   "доверя́ют"
+  ],
+  "note": "Dativ: доверять кому? — вам, другу."
+ },
+ {
+  "id": "obschatjsya",
+  "ru": "обща́ться",
+  "uz": "muloqot qilmoq, gaplashib turmoq",
+  "partOfSpeech": "verb",
+  "topic": "people",
+  "level": 3,
+  "emoji": "💬",
+  "exampleRu": "Мы до сих пор обща́емся.",
+  "exampleUz": "Biz hozirgacha gaplashib turamiz.",
+  "aspect": "ipf",
+  "pair": "пообща́ться",
+  "forms": [
+   "обща́юсь",
+   "обща́ешься",
+   "обща́ются"
+  ]
+ },
+ {
+  "id": "rovesnik",
+  "ru": "рове́сник",
+  "uz": "tengdosh",
+  "partOfSpeech": "noun",
+  "topic": "people",
+  "level": 4,
+  "emoji": "👬",
+  "exampleRu": "Он мой рове́сник, мы вме́сте учи́лись.",
+  "exampleUz": "U tengdoshim, birga o'qiganmiz.",
+  "gender": "m",
+  "animate": true,
+  "cases": [
+   "рове́сника",
+   "рове́снику",
+   "рове́сника",
+   "рове́сником",
+   "рове́снике"
+  ]
+ }
+]

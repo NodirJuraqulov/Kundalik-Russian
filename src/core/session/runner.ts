@@ -1,7 +1,7 @@
 import { SESSION_VERSION, type SessionState, type Step, type StepResult } from './types'
 
 /** Xato javob berilgan so'z-qadamlari sessiya oxiriga yaqin yana bir marta qaytadi. */
-const REQUEUE_KINDS = new Set<Step['kind']>(['mc', 'listening', 'type', 'gap', 'order', 'uz-en'])
+const REQUEUE_KINDS = new Set<Step['kind']>(['mc', 'listening', 'type', 'gap', 'order', 'uz-ru'])
 const REQUEUE_GAP = 3
 
 export function currentStep(s: SessionState): Step | undefined {

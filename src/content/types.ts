@@ -15,7 +15,7 @@ export const TOPIC_IDS = [
   'weather',
   'city',
   'plans',
-  'phrasal',
+  'motion',
   'describing',
   'travel',
   'freetime',
@@ -29,13 +29,12 @@ export const PARTS_OF_SPEECH = [
   'adjective',
   'adverb',
   'phrase',
-  'phrasal verb',
   'pronoun',
   'preposition',
   'conjunction',
   'interjection',
   'number',
-  'determiner',
+  'particle',
   'question word',
 ] as const
 
@@ -44,19 +43,45 @@ export type Level = 1 | 2 | 3 | 4
 
 export interface Word {
   id: string
-  en: string
+  ru: string
   uz: string
   partOfSpeech: PartOfSpeech
   topic: TopicId
   level: Level
   emoji: string
-  exampleEn: string
+  exampleRu: string
   exampleUz: string
   note?: string
+  /** Ot jinsi; pl — faqat ko'plikda ishlatiladigan (деньги, часы). */
+  gender?: NounGender
+  animate?: boolean
+  indeclinable?: boolean
+  /** Noodatiy ko'plik (город → города́) va qaratqich (день → дня). */
+  plural?: string
+  genitive?: string
+  /** Kelishiklar tartibi: gen, dat, acc, ins, pre. */
+  cases?: string[]
+  /** Joy otlari: "qayerda" savoliga в yoki на bilan javob beradi. */
+  place?: 'в' | 'на'
+  aspect?: Aspect
+  /** Aspekt jufti (bir nechta bo'lsa "/" bilan). */
+  pair?: string
+  /** я / ты / они shakllari (hozirgi yoki kelasi zamon). */
+  forms?: string[]
+  /** Sifat: ayol, o'rta, ko'plik shakllari. */
+  adj?: string[]
+  /** Javob sifatida qabul qilinadigan boshqa variantlar. */
+  accept?: string[]
+  /** Misolda uchraydigan noodatiy shakllar (идти → шёл). */
+  also?: string[]
 }
 
+export type NounGender = 'm' | 'f' | 'n' | 'pl'
+export type NounCase = 'gen' | 'dat' | 'acc' | 'ins' | 'pre'
+export type Aspect = 'ipf' | 'pf' | 'both'
+
 export interface Example {
-  en: string
+  ru: string
   uz: string
 }
 
@@ -69,10 +94,12 @@ export interface Mistake {
 export type SlotType = 'verb' | 'noun' | 'adjective' | 'none'
 
 export interface StudioSpec {
-  /** "{x}" o'rniga tanlangan so'z qo'yiladi. Ko'rinishlar: {x}, {x:ing}, {x:a} (a/an bilan). */
+  /** "{x}" o'rniga tanlangan so'z kerakli shaklda qo'yiladi (kodlar: core/studio.ts → fillTemplate). */
   template: string
   slot: SlotType
   alternatives: string[]
+  /** Faqat joy / shaxs / narsa otlari. */
+  only?: 'place' | 'person' | 'thing'
 }
 
 export interface Pattern {
@@ -92,7 +119,7 @@ export interface Pattern {
 
 export interface SceneLine {
   speaker: string
-  en: string
+  ru: string
   uz: string
 }
 
@@ -130,7 +157,7 @@ export interface Fact {
 
 export interface DailyPhrase {
   id: string
-  en: string
+  ru: string
   uz: string
   example: string
   exampleUz: string

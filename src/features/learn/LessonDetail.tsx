@@ -12,6 +12,7 @@ import { Pill } from '../../ui/Card'
 import { cn } from '../../ui/cn'
 import { useStart } from '../session/useStart'
 import { STAGE_DOT } from './courseState'
+import { Ru } from '../../ui/Ru'
 
 export function LessonDetail({ lesson }: { lesson: Lesson }) {
   const d = useDerived()
@@ -66,7 +67,7 @@ export function LessonDetail({ lesson }: { lesson: Lesson }) {
           <div className="min-w-0 flex-1">
             <p className="text-sm font-bold text-ink-3">{lesson.patternReview ? 'Andozani takrorlash' : 'Gap andozasi'}</p>
             <p className="truncate font-extrabold">{pattern.title}</p>
-            <p className="truncate text-sm text-ink-2" lang="en">{pattern.formula}</p>
+            <p className="truncate text-sm text-ink-2" lang="ru"><Ru>{pattern.formula}</Ru></p>
           </div>
         </Link>
       )}
@@ -95,10 +96,10 @@ export function LessonDetail({ lesson }: { lesson: Lesson }) {
                   <>
                     <span className="text-xl" aria-hidden>{w.emoji}</span>
                     <div className="min-w-0 flex-1">
-                      <p className="truncate font-bold" lang="en">{w.en}</p>
+                      <p className="truncate font-bold" lang="ru"><Ru>{w.ru}</Ru></p>
                       <p className="truncate text-sm text-ink-2">{w.uz}</p>
                     </div>
-                    <AudioButton text={w.en} size="sm" />
+                    <AudioButton text={w.ru} size="sm" />
                   </>
                 ) : (
                   <span className="h-5 flex-1 animate-pulse rounded bg-surface-2" />

@@ -1,0 +1,694 @@
+[
+ {
+  "id": "da",
+  "ru": "да",
+  "uz": "ha",
+  "partOfSpeech": "particle",
+  "topic": "basics",
+  "level": 1,
+  "emoji": "✅",
+  "exampleRu": "Да, я вас слы́шу.",
+  "exampleUz": "Ha, sizni eshityapman."
+ },
+ {
+  "id": "net",
+  "ru": "нет",
+  "uz": "yo'q",
+  "partOfSpeech": "particle",
+  "topic": "basics",
+  "level": 1,
+  "emoji": "❌",
+  "exampleRu": "Нет, спаси́бо, мне не ну́жно.",
+  "exampleUz": "Yo'q, rahmat, kerak emas."
+ },
+ {
+  "id": "zdravstvuyte",
+  "ru": "здра́вствуйте",
+  "uz": "assalomu alaykum, salom",
+  "partOfSpeech": "interjection",
+  "topic": "basics",
+  "level": 1,
+  "emoji": "👋",
+  "exampleRu": "Здра́вствуйте, мо́жно войти́?",
+  "exampleUz": "Assalomu alaykum, kirsam bo'ladimi?",
+  "accept": [
+   "здрасьте"
+  ],
+  "note": "Rasmiy va hurmatli salom. Birinchi «в» o'qilmaydi: «здраствуйте»."
+ },
+ {
+  "id": "spasibo",
+  "ru": "спаси́бо",
+  "uz": "rahmat",
+  "partOfSpeech": "interjection",
+  "topic": "basics",
+  "level": 1,
+  "emoji": "🙏",
+  "exampleRu": "Спаси́бо, вы мне о́чень помогли́.",
+  "exampleUz": "Rahmat, menga katta yordam berdingiz."
+ },
+ {
+  "id": "pozhaluysta",
+  "ru": "пожа́луйста",
+  "uz": "iltimos; marhamat",
+  "partOfSpeech": "interjection",
+  "topic": "basics",
+  "level": 1,
+  "emoji": "🤲",
+  "exampleRu": "Повтори́те, пожа́луйста, ещё раз.",
+  "exampleUz": "Iltimos, yana bir marta qaytaring.",
+  "note": "«Rahmat»ga javob ham shu: Спасибо! — Пожалуйста!"
+ },
+ {
+  "id": "izvinite",
+  "ru": "извини́те",
+  "uz": "kechirasiz, uzr",
+  "partOfSpeech": "interjection",
+  "topic": "basics",
+  "level": 1,
+  "emoji": "😅",
+  "exampleRu": "Извини́те, я {опозда́л|опозда́ла}.",
+  "exampleUz": "Kechirasiz, kechikib qoldim."
+ },
+ {
+  "id": "khorosho",
+  "ru": "хорошо́",
+  "uz": "yaxshi, mayli",
+  "partOfSpeech": "adverb",
+  "topic": "basics",
+  "level": 1,
+  "emoji": "👌",
+  "exampleRu": "Хорошо́, я позвоню́ ве́чером.",
+  "exampleUz": "Mayli, kechqurun qo'ng'iroq qilaman."
+ },
+ {
+  "id": "ya",
+  "ru": "я",
+  "uz": "men",
+  "partOfSpeech": "pronoun",
+  "topic": "basics",
+  "level": 1,
+  "emoji": "🙋",
+  "exampleRu": "Я живу́ в Ташке́нте.",
+  "exampleUz": "Men Toshkentda yashayman.",
+  "also": [
+   "меня",
+   "мне",
+   "мной"
+  ]
+ },
+ {
+  "id": "vy",
+  "ru": "вы",
+  "uz": "siz",
+  "partOfSpeech": "pronoun",
+  "topic": "basics",
+  "level": 1,
+  "emoji": "🧑",
+  "exampleRu": "Вы говори́те по-узбе́кски?",
+  "exampleUz": "Siz o'zbekcha gapirasizmi?",
+  "also": [
+   "вас",
+   "вам",
+   "вами"
+  ],
+  "note": "Notanish yoki katta yoshdagi odamga doim «вы» deyiladi."
+ },
+ {
+  "id": "ty",
+  "ru": "ты",
+  "uz": "sen",
+  "partOfSpeech": "pronoun",
+  "topic": "basics",
+  "level": 1,
+  "emoji": "👦",
+  "exampleRu": "Ты сего́дня свобо́ден?",
+  "exampleUz": "Bugun bo'shmisan?",
+  "also": [
+   "тебя",
+   "тебе",
+   "тобой"
+  ]
+ },
+ {
+  "id": "chto",
+  "ru": "что",
+  "uz": "nima",
+  "partOfSpeech": "question word",
+  "topic": "basics",
+  "level": 1,
+  "emoji": "❓",
+  "exampleRu": "Что вы сказа́ли?",
+  "exampleUz": "Nima dedingiz?",
+  "also": [
+   "чего",
+   "чему",
+   "чём",
+   "чем"
+  ],
+  "note": "«Что» — «што» deb o'qiladi."
+ },
+ {
+  "id": "kto",
+  "ru": "кто",
+  "uz": "kim",
+  "partOfSpeech": "question word",
+  "topic": "basics",
+  "level": 1,
+  "emoji": "🕵️",
+  "exampleRu": "Кто там пришёл?",
+  "exampleUz": "U yerda kim keldi?",
+  "also": [
+   "кого",
+   "кому",
+   "кем"
+  ]
+ },
+ {
+  "id": "gde",
+  "ru": "где",
+  "uz": "qayerda",
+  "partOfSpeech": "question word",
+  "topic": "basics",
+  "level": 1,
+  "emoji": "📍",
+  "exampleRu": "Где вы сейча́с рабо́таете?",
+  "exampleUz": "Hozir qayerda ishlaysiz?"
+ },
+ {
+  "id": "kuda",
+  "ru": "куда́",
+  "uz": "qayerga",
+  "partOfSpeech": "question word",
+  "topic": "basics",
+  "level": 1,
+  "emoji": "➡️",
+  "exampleRu": "Куда́ ты так спеши́шь?",
+  "exampleUz": "Buncha qayerga shoshyapsan?",
+  "note": "«Где» — qayerda (joy), «куда» — qayerga (yo'nalish)."
+ },
+ {
+  "id": "kogda",
+  "ru": "когда́",
+  "uz": "qachon",
+  "partOfSpeech": "question word",
+  "topic": "basics",
+  "level": 1,
+  "emoji": "⏰",
+  "exampleRu": "Когда́ вы бу́дете дома́?",
+  "exampleUz": "Qachon uyda bo'lasiz?"
+ },
+ {
+  "id": "kak",
+  "ru": "как",
+  "uz": "qanday, qanaqa qilib",
+  "partOfSpeech": "question word",
+  "topic": "basics",
+  "level": 1,
+  "emoji": "🤔",
+  "exampleRu": "Как э́то сде́лать быстре́е?",
+  "exampleUz": "Buni qanday tezroq qilish mumkin?"
+ },
+ {
+  "id": "skoljko",
+  "ru": "ско́лько",
+  "uz": "qancha, nechta",
+  "partOfSpeech": "question word",
+  "topic": "basics",
+  "level": 1,
+  "emoji": "🔢",
+  "exampleRu": "Ско́лько вам ну́жно вре́мени?",
+  "exampleUz": "Sizga qancha vaqt kerak?"
+ },
+ {
+  "id": "pochemu",
+  "ru": "почему́",
+  "uz": "nega, nima uchun",
+  "partOfSpeech": "question word",
+  "topic": "basics",
+  "level": 1,
+  "emoji": "🧐",
+  "exampleRu": "Почему́ ты не отве́тил?",
+  "exampleUz": "Nega javob bermading?"
+ },
+ {
+  "id": "kakoy",
+  "ru": "како́й",
+  "uz": "qanday, qaysi",
+  "partOfSpeech": "question word",
+  "topic": "basics",
+  "level": 1,
+  "emoji": "🎨",
+  "exampleRu": "Како́й разме́р вам ну́жен?",
+  "exampleUz": "Sizga qaysi o'lcham kerak?",
+  "also": [
+   "какая",
+   "какое",
+   "какие",
+   "какую"
+  ]
+ },
+ {
+  "id": "eto",
+  "ru": "э́то",
+  "uz": "bu",
+  "partOfSpeech": "pronoun",
+  "topic": "basics",
+  "level": 1,
+  "emoji": "👉",
+  "exampleRu": "Э́то моя́ но́вая маши́на.",
+  "exampleUz": "Bu mening yangi mashinam.",
+  "note": "«Это» dan keyin «есть» kerak emas: Это мой дом."
+ },
+ {
+  "id": "bytj",
+  "ru": "быть",
+  "uz": "bo'lmoq",
+  "partOfSpeech": "verb",
+  "topic": "basics",
+  "level": 1,
+  "emoji": "🧍",
+  "exampleRu": "Я хочу́ быть врачо́м.",
+  "exampleUz": "Men shifokor bo'lmoqchiman.",
+  "aspect": "ipf",
+  "forms": [
+   "бу́ду",
+   "бу́дешь",
+   "бу́дут"
+  ],
+  "also": [
+   "был",
+   "была",
+   "было",
+   "были"
+  ],
+  "note": "Hozirgi zamonda tushib qoladi: Я врач (Я есть врач emas)."
+ },
+ {
+  "id": "khotetj",
+  "ru": "хоте́ть",
+  "uz": "xohlamoq",
+  "partOfSpeech": "verb",
+  "topic": "basics",
+  "level": 1,
+  "emoji": "💭",
+  "exampleRu": "Я хочу́ немно́го отдохну́ть.",
+  "exampleUz": "Biroz dam olishni xohlayman.",
+  "aspect": "ipf",
+  "pair": "захоте́ть",
+  "forms": [
+   "хочу́",
+   "хо́чешь",
+   "хотя́т"
+  ]
+ },
+ {
+  "id": "mochj",
+  "ru": "мочь",
+  "uz": "qila olmoq, imkoni bo'lmoq",
+  "partOfSpeech": "verb",
+  "topic": "basics",
+  "level": 1,
+  "emoji": "💪",
+  "exampleRu": "Я могу́ прийти́ за́втра.",
+  "exampleUz": "Ertaga kela olaman.",
+  "aspect": "ipf",
+  "pair": "смочь",
+  "forms": [
+   "могу́",
+   "мо́жешь",
+   "мо́гут"
+  ],
+  "also": [
+   "мог",
+   "могла"
+  ]
+ },
+ {
+  "id": "znatj",
+  "ru": "знать",
+  "uz": "bilmoq",
+  "partOfSpeech": "verb",
+  "topic": "basics",
+  "level": 1,
+  "emoji": "🧠",
+  "exampleRu": "Я не зна́ю его́ но́мер.",
+  "exampleUz": "Men uning raqamini bilmayman.",
+  "aspect": "ipf",
+  "pair": "узна́ть",
+  "forms": [
+   "зна́ю",
+   "зна́ешь",
+   "зна́ют"
+  ]
+ },
+ {
+  "id": "ponimatj",
+  "ru": "понима́ть",
+  "uz": "tushunmoq",
+  "partOfSpeech": "verb",
+  "topic": "basics",
+  "level": 1,
+  "emoji": "💡",
+  "exampleRu": "Я понима́ю, но говорю́ пло́хо.",
+  "exampleUz": "Tushunaman, lekin yomon gapiraman.",
+  "aspect": "ipf",
+  "pair": "поня́ть",
+  "forms": [
+   "понима́ю",
+   "понима́ешь",
+   "понима́ют"
+  ]
+ },
+ {
+  "id": "govoritj",
+  "ru": "говори́ть",
+  "uz": "gapirmoq, aytmoq",
+  "partOfSpeech": "verb",
+  "topic": "basics",
+  "level": 1,
+  "emoji": "🗣️",
+  "exampleRu": "Говори́те, пожа́луйста, помедле́ннее.",
+  "exampleUz": "Iltimos, sekinroq gapiring.",
+  "aspect": "ipf",
+  "pair": "сказа́ть",
+  "forms": [
+   "говорю́",
+   "говори́шь",
+   "говоря́т"
+  ]
+ },
+ {
+  "id": "skazatj",
+  "ru": "сказа́ть",
+  "uz": "aytmoq",
+  "partOfSpeech": "verb",
+  "topic": "basics",
+  "level": 1,
+  "emoji": "💬",
+  "exampleRu": "Мо́жете сказа́ть э́то ещё раз?",
+  "exampleUz": "Buni yana bir marta ayta olasizmi?",
+  "aspect": "pf",
+  "pair": "говори́ть",
+  "forms": [
+   "скажу́",
+   "ска́жешь",
+   "ска́жут"
+  ]
+ },
+ {
+  "id": "delatj",
+  "ru": "де́лать",
+  "uz": "qilmoq",
+  "partOfSpeech": "verb",
+  "topic": "basics",
+  "level": 1,
+  "emoji": "🔨",
+  "exampleRu": "Что ты де́лаешь ве́чером?",
+  "exampleUz": "Kechqurun nima qilasan?",
+  "aspect": "ipf",
+  "pair": "сде́лать",
+  "forms": [
+   "де́лаю",
+   "де́лаешь",
+   "де́лают"
+  ]
+ },
+ {
+  "id": "sdelatj",
+  "ru": "сде́лать",
+  "uz": "qilib bo'lmoq",
+  "partOfSpeech": "verb",
+  "topic": "basics",
+  "level": 1,
+  "emoji": "☑️",
+  "exampleRu": "Я сде́лаю э́то до обе́да.",
+  "exampleUz": "Buni tushlikkacha qilib qo'yaman.",
+  "aspect": "pf",
+  "pair": "де́лать",
+  "forms": [
+   "сде́лаю",
+   "сде́лаешь",
+   "сде́лают"
+  ]
+ },
+ {
+  "id": "datj",
+  "ru": "дать",
+  "uz": "bermoq",
+  "partOfSpeech": "verb",
+  "topic": "basics",
+  "level": 1,
+  "emoji": "🤝",
+  "exampleRu": "Да́йте мне, пожа́луйста, ру́чку.",
+  "exampleUz": "Menga ruchka bering, iltimos.",
+  "aspect": "pf",
+  "pair": "дава́ть",
+  "forms": [
+   "дам",
+   "дашь",
+   "даду́т"
+  ],
+  "also": [
+   "дайте",
+   "дай"
+  ]
+ },
+ {
+  "id": "vzyatj",
+  "ru": "взять",
+  "uz": "olmoq",
+  "partOfSpeech": "verb",
+  "topic": "basics",
+  "level": 1,
+  "emoji": "✋",
+  "exampleRu": "Мо́жно взять э́тот стул?",
+  "exampleUz": "Bu stulni olsam bo'ladimi?",
+  "aspect": "pf",
+  "pair": "брать",
+  "forms": [
+   "возьму́",
+   "возьмёшь",
+   "возьму́т"
+  ]
+ },
+ {
+  "id": "zdesj",
+  "ru": "здесь",
+  "uz": "shu yerda",
+  "partOfSpeech": "adverb",
+  "topic": "basics",
+  "level": 1,
+  "emoji": "📌",
+  "exampleRu": "Я подожду́ вас здесь.",
+  "exampleUz": "Sizni shu yerda kutaman."
+ },
+ {
+  "id": "tam",
+  "ru": "там",
+  "uz": "u yerda",
+  "partOfSpeech": "adverb",
+  "topic": "basics",
+  "level": 1,
+  "emoji": "👈",
+  "exampleRu": "Там всегда́ мно́го люде́й.",
+  "exampleUz": "U yerda doim odam ko'p."
+ },
+ {
+  "id": "seychas",
+  "ru": "сейча́с",
+  "uz": "hozir",
+  "partOfSpeech": "adverb",
+  "topic": "basics",
+  "level": 1,
+  "emoji": "⏱️",
+  "exampleRu": "Я сейча́с немно́го {за́нят|занята́}.",
+  "exampleUz": "Hozir biroz bandman.",
+  "accept": [
+   "щас"
+  ]
+ },
+ {
+  "id": "ochenj",
+  "ru": "о́чень",
+  "uz": "juda",
+  "partOfSpeech": "adverb",
+  "topic": "basics",
+  "level": 1,
+  "emoji": "❗",
+  "exampleRu": "Мне о́чень понра́вилось.",
+  "exampleUz": "Menga juda yoqdi."
+ },
+ {
+  "id": "mozhno",
+  "ru": "мо́жно",
+  "uz": "mumkin, bo'ladi",
+  "partOfSpeech": "adverb",
+  "topic": "basics",
+  "level": 1,
+  "emoji": "🆗",
+  "exampleRu": "Здесь мо́жно кури́ть?",
+  "exampleUz": "Bu yerda chekish mumkinmi?"
+ },
+ {
+  "id": "neljzya",
+  "ru": "нельзя́",
+  "uz": "mumkin emas",
+  "partOfSpeech": "adverb",
+  "topic": "basics",
+  "level": 1,
+  "emoji": "🚫",
+  "exampleRu": "Сюда́ нельзя́ с едо́й.",
+  "exampleUz": "Bu yerga ovqat bilan mumkin emas."
+ },
+ {
+  "id": "nuzhno",
+  "ru": "ну́жно",
+  "uz": "kerak",
+  "partOfSpeech": "adverb",
+  "topic": "basics",
+  "level": 1,
+  "emoji": "📝",
+  "exampleRu": "Мне ну́жно позвони́ть домо́й.",
+  "exampleUz": "Uyga qo'ng'iroq qilishim kerak."
+ },
+ {
+  "id": "eschyo",
+  "ru": "ещё",
+  "uz": "yana, hali",
+  "partOfSpeech": "adverb",
+  "topic": "basics",
+  "level": 1,
+  "emoji": "➕",
+  "exampleRu": "Мо́жно ещё одну́ ча́шку?",
+  "exampleUz": "Yana bir piyola mumkinmi?"
+ },
+ {
+  "id": "uzhe",
+  "ru": "уже́",
+  "uz": "allaqachon, endi",
+  "partOfSpeech": "adverb",
+  "topic": "basics",
+  "level": 1,
+  "emoji": "✔️",
+  "exampleRu": "Я уже́ всё {сде́лал|сде́лала}.",
+  "exampleUz": "Men allaqachon hammasini qildim."
+ },
+ {
+  "id": "tozhe",
+  "ru": "то́же",
+  "uz": "ham",
+  "partOfSpeech": "adverb",
+  "topic": "basics",
+  "level": 1,
+  "emoji": "🙌",
+  "exampleRu": "Я то́же так ду́маю.",
+  "exampleUz": "Men ham shunday o'ylayman."
+ },
+ {
+  "id": "toljko",
+  "ru": "то́лько",
+  "uz": "faqat",
+  "partOfSpeech": "particle",
+  "topic": "basics",
+  "level": 1,
+  "emoji": "☝️",
+  "exampleRu": "У меня́ то́лько нали́чные.",
+  "exampleUz": "Menda faqat naqd pul bor."
+ },
+ {
+  "id": "vsyo",
+  "ru": "всё",
+  "uz": "hammasi",
+  "partOfSpeech": "pronoun",
+  "topic": "basics",
+  "level": 1,
+  "emoji": "💯",
+  "exampleRu": "Всё бу́дет хорошо́, не волну́йся.",
+  "exampleUz": "Hammasi yaxshi bo'ladi, xavotir olma."
+ },
+ {
+  "id": "nichego",
+  "ru": "ничего́",
+  "uz": "hech narsa; zarari yo'q",
+  "partOfSpeech": "pronoun",
+  "topic": "basics",
+  "level": 1,
+  "emoji": "🤷",
+  "exampleRu": "Я ничего́ не {по́нял|поняла́}.",
+  "exampleUz": "Men hech narsa tushunmadim.",
+  "also": [
+   "ничего"
+  ],
+  "note": "«Ничего» — «nichevo» deb o'qiladi. Uzrga javob ham: Ничего, бывает."
+ },
+ {
+  "id": "i",
+  "ru": "и",
+  "uz": "va",
+  "partOfSpeech": "conjunction",
+  "topic": "basics",
+  "level": 1,
+  "emoji": "🔗",
+  "exampleRu": "Мне чай и бу́лочку.",
+  "exampleUz": "Menga choy va bulochka."
+ },
+ {
+  "id": "no",
+  "ru": "но",
+  "uz": "lekin, ammo",
+  "partOfSpeech": "conjunction",
+  "topic": "basics",
+  "level": 1,
+  "emoji": "↔️",
+  "exampleRu": "До́рого, но ка́чественно.",
+  "exampleUz": "Qimmat, lekin sifatli."
+ },
+ {
+  "id": "esli",
+  "ru": "е́сли",
+  "uz": "agar",
+  "partOfSpeech": "conjunction",
+  "topic": "basics",
+  "level": 1,
+  "emoji": "🔀",
+  "exampleRu": "Е́сли что, звони́те мне.",
+  "exampleUz": "Agar biror narsa bo'lsa, menga qo'ng'iroq qiling."
+ },
+ {
+  "id": "potomu-chto",
+  "ru": "потому́ что",
+  "uz": "chunki",
+  "partOfSpeech": "conjunction",
+  "topic": "basics",
+  "level": 1,
+  "emoji": "🧩",
+  "exampleRu": "Я оста́лся дома́, потому́ что боле́л.",
+  "exampleUz": "Uyda qoldim, chunki kasal edim."
+ },
+ {
+  "id": "s",
+  "ru": "с",
+  "uz": "bilan",
+  "partOfSpeech": "preposition",
+  "topic": "basics",
+  "level": 1,
+  "emoji": "🤝",
+  "exampleRu": "Я иду́ с дру́гом.",
+  "exampleUz": "Men do'stim bilan ketyapman.",
+  "also": [
+   "со"
+  ]
+ },
+ {
+  "id": "bez",
+  "ru": "без",
+  "uz": "-siz, ...siz",
+  "partOfSpeech": "preposition",
+  "topic": "basics",
+  "level": 1,
+  "emoji": "🈚",
+  "exampleRu": "Мне ко́фе без са́хара.",
+  "exampleUz": "Menga shakarsiz qahva."
+ }
+]

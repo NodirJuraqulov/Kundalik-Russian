@@ -1,4 +1,4 @@
--- Kundalik Ingliz — ixtiyoriy bulutli sinxronlash sxemasi
+-- Kundalik Rus — ixtiyoriy bulutli sinxronlash sxemasi
 -- Supabase SQL Editor'da bir marta ishga tushiring.
 
 create table if not exists public.progress_items (

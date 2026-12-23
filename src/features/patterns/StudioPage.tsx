@@ -1,11 +1,12 @@
-import { Fragment, useEffect, useMemo, useState } from 'react'
+import { Fragment, useEffect, useMemo, useRef, useState } from 'react'
 import { useNavigate, useSearchParams } from 'react-router-dom'
 import { BookmarkPlus, CheckCircle2, CircleAlert, Mic, Shuffle } from 'lucide-react'
 import type { Pattern, Word } from '../../content/types'
 import { createRng, shuffle } from '../../core/rng'
-import { capitalize, fillTemplate, slotMatches, usesPattern, wordCount } from '../../core/studio'
+import { capitalize, fillTemplate, previewTemplate, slotLabel, slotMatches, usesPattern, wordCount } from '../../core/studio'
 import { normalize } from '../../core/text'
 import { XP } from '../../core/xp'
+import { useRu } from '../../hooks/useRu'
 import { useContent } from '../../stores/content'
 import { useDerived } from '../../stores/derived'
 import { addActivity, practicePattern, saveSentence } from '../../stores/progress'
@@ -14,12 +15,15 @@ import { cue } from '../../services/feedback'
 import { AudioButton } from '../../ui/AudioButton'
 import { Button } from '../../ui/Button'
 import { Card } from '../../ui/Card'
+import { useCyrInputMode } from '../../hooks/useCyrInputMode'
+import { CyrillicKeyboard } from '../../ui/CyrillicKeyboard'
 import { cn } from '../../ui/cn'
 import { Page, PageHeader } from '../../ui/Page'
 import { Sheet } from '../../ui/Sheet'
 import { SpeakPanel } from '../../ui/SpeakPanel'
 import { RouteFallback } from '../../app/Splash'
 import { GaplarNav } from './GaplarNav'
+import { Ru } from '../../ui/Ru'
 
 /** "…" bo'yicha bo'laklash: foydalanuvchi to'ldiradigan joylar. */
 function splitTemplate(t: string): string[] {
@@ -63,6 +67,19 @@ function Studio({ patterns }: { patterns: Pattern[] }) {
   const [wordQuery, setWordQuery] = useState('')
   const [speakOpen, setSpeakOpen] = useState(false)
   const [savedText, setSavedText] = useState<string | null>(null)
+  /** Klaviatura qaysi bo'sh joyga yozadi. */
+  const [tailIdx, setTailIdx] = useState(0)
+  const tailRef = useRef<HTMLInputElement | null>(null)
+  const inputMode = useCyrInputMode()
+  const ru = useRu()
+  const setTail = (i: number, v: string) => {
+    setTails((prev) => {
+      const next = [...prev]
+      next[i] = v
+      return next
+    })
+    setSavedText(null)
+  }
 
   const templates = [pattern.studio.template, ...pattern.studio.alternatives]
   const template = templates[templateIdx % templates.length] as string
@@ -73,21 +90,22 @@ function Studio({ patterns }: { patterns: Pattern[] }) {
     setTemplateIdx(0)
     setWord(null)
     setTails([])
+    setTailIdx(0)
     setUz('')
     setSavedText(null)
   }, [pattern.id])
 
   const candidates = useMemo(() => {
     if (slot === 'none') return []
-    const all = Object.values(words).filter((w) => slotMatches(slot, w) && !w.en.includes('/'))
+    const all = Object.values(words).filter((w) => slotMatches(pattern.studio, w) && !w.ru.includes('/'))
     const learned = new Set(d.learnedWordIds)
     const q = normalize(wordQuery)
-    const list = all.filter((w) => !q || normalize(`${w.en} ${w.uz}`).includes(q))
+    const list = all.filter((w) => !q || normalize(`${w.ru} ${w.uz}`).includes(q))
     return [...list.filter((w) => learned.has(w.id)), ...list.filter((w) => !learned.has(w.id))].slice(0, 40)
-  }, [words, slot, d.learnedWordIds, wordQuery])
+  }, [words, slot, pattern.studio, d.learnedWordIds, wordQuery])
 
-  const filled = hasSlot ? (word ? fillTemplate(template, word.en) : template.replace(/\{x(:\w+)?\}/g, '___')) : template
-  const parts = splitTemplate(filled)
+  const filled = hasSlot ? (word ? fillTemplate(template, word) : previewTemplate(template)) : template
+  const parts = splitTemplate(ru(filled))
   const sentence = capitalize(assemble(parts, tails))
   const ready = (!hasSlot || !!word) && wordCount(sentence) >= 3 && !sentence.includes('___')
   const ok = ready && usesPattern(sentence, pattern)
@@ -130,7 +148,7 @@ function Studio({ patterns }: { patterns: Pattern[] }) {
                 </option>
               ))}
             </select>
-            <p className="mt-2 font-display text-lg font-extrabold text-brand-ink" lang="en">{pattern.formula}</p>
+            <p className="mt-2 font-display text-lg font-extrabold text-brand-ink" lang="ru"><Ru>{pattern.formula}</Ru></p>
             <div className="mt-3 flex flex-wrap gap-2" role="radiogroup" aria-label="Shablon">
               {templates.map((t, i) => (
                 <button
@@ -142,13 +160,13 @@ function Studio({ patterns }: { patterns: Pattern[] }) {
                     setTemplateIdx(i)
                     setTails([])
                   }}
-                  lang="en"
+                  lang="ru"
                   className={cn(
                     'min-h-11 rounded-full border-2 px-3 text-sm font-bold transition-colors',
                     i === templateIdx % templates.length ? 'border-brand bg-brand-soft text-brand-ink' : 'border-line bg-surface text-ink-2 hover:bg-surface-2',
                   )}
                 >
-                  {t.replace(/\{x(:\w+)?\}/g, '___')}
+                  <Ru>{previewTemplate(t)}</Ru>
                 </button>
               ))}
             </div>
@@ -157,7 +175,7 @@ function Studio({ patterns }: { patterns: Pattern[] }) {
           {hasSlot && (
             <Card className="p-5">
               <div className="mb-2 flex items-center justify-between gap-2">
-                <p className="text-sm font-bold text-ink-3">2. So‘z tanlang ({slot === 'verb' ? 'fe’l' : slot === 'noun' ? 'ot' : 'sifat'})</p>
+                <p className="text-sm font-bold text-ink-3">2. So‘z tanlang ({slotLabel(pattern.studio, template)})</p>
                 <Button size="sm" variant="ghost" icon={<Shuffle />} onClick={randomWord}>
                   Tasodifiy
                 </Button>
@@ -184,7 +202,7 @@ function Studio({ patterns }: { patterns: Pattern[] }) {
                     )}
                     title={w.uz}
                   >
-                    <span lang="en">{w.en}</span> <span className="font-semibold text-ink-3">· {w.uz}</span>
+                    <span lang="ru"><Ru>{w.ru}</Ru></span> <span className="font-semibold text-ink-3">· {w.uz}</span>
                   </button>
                 ))}
                 {candidates.length === 0 && <p className="text-sm text-ink-3">So‘z topilmadi.</p>}
@@ -194,19 +212,22 @@ function Studio({ patterns }: { patterns: Pattern[] }) {
 
           <Card className="p-5">
             <p className="mb-3 text-sm font-bold text-ink-3">{hasSlot ? '3' : '2'}. Gapni yakunlang</p>
-            <div className="flex flex-wrap items-baseline gap-x-1.5 gap-y-2 text-xl font-extrabold leading-relaxed sm:text-2xl" lang="en">
+            <div className="flex flex-wrap items-baseline gap-x-1.5 gap-y-2 text-xl font-extrabold leading-relaxed sm:text-2xl" lang="ru">
               {parts.map((p, i) => (
                 <Fragment key={i}>
                   {p.trim() && <span>{i === 0 ? capitalize(p.trim()) : p.trim()}</span>}
                   {i < parts.length - 1 && (
                     <input
                       value={tails[i] ?? ''}
-                      onChange={(e) => {
-                        const next = [...tails]
-                        next[i] = e.target.value
-                        setTails(next)
-                        setSavedText(null)
+                      ref={(el) => {
+                        if (i === tailIdx) tailRef.current = el
                       }}
+                      onFocus={(e) => {
+                        tailRef.current = e.currentTarget
+                        setTailIdx(i)
+                      }}
+                      inputMode={inputMode}
+                      onChange={(e) => setTail(i, e.target.value)}
                       aria-label={`${i + 1}-bo‘sh joy`}
                       placeholder="…"
                       autoCapitalize="none"
@@ -217,6 +238,11 @@ function Studio({ patterns }: { patterns: Pattern[] }) {
                 </Fragment>
               ))}
             </div>
+            {parts.length > 1 && (
+              <div className="mt-4">
+                <CyrillicKeyboard fieldRef={tailRef} value={tails[tailIdx] ?? ''} onChange={(v) => setTail(tailIdx, v)} />
+              </div>
+            )}
             <label htmlFor="uz" className="mb-1 mt-5 block text-sm font-bold text-ink-3">
               O‘zbekcha ma’nosi (ixtiyoriy)
             </label>
@@ -234,9 +260,7 @@ function Studio({ patterns }: { patterns: Pattern[] }) {
           <Card className="sticky top-6 flex flex-col gap-4 p-5 lg:p-6">
             <p className="text-sm font-bold text-ink-3">Sizning gapingiz</p>
             <div className="flex items-start gap-3">
-              <p className={cn('min-w-0 flex-1 font-display text-2xl font-extrabold leading-snug', !ready && 'text-ink-3')} lang="en" data-testid="studio-sentence">
-                {sentence || '…'}
-              </p>
+              <p className={cn('min-w-0 flex-1 font-display text-2xl font-extrabold leading-snug', !ready && 'text-ink-3')} lang="ru" data-testid="studio-sentence"><Ru>{sentence || '…'}</Ru></p>
               {ready && <AudioButton text={sentence} withSlow />}
             </div>
             {ready && (
@@ -259,7 +283,7 @@ function Studio({ patterns }: { patterns: Pattern[] }) {
       </div>
 
       <Sheet open={speakOpen} onClose={() => setSpeakOpen(false)} title="Ovoz chiqarib ayting">
-        <p className="mb-2 text-center font-display text-xl font-extrabold" lang="en">{sentence}</p>
+        <p className="mb-2 text-center font-display text-xl font-extrabold" lang="ru"><Ru>{sentence}</Ru></p>
         <SpeakPanel
           target={sentence}
           onDone={() => {

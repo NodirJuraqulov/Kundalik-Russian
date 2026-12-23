@@ -1,0 +1,886 @@
+[
+ {
+  "id": "taksi",
+  "ru": "такси́",
+  "uz": "taksi",
+  "partOfSpeech": "noun",
+  "topic": "transport",
+  "level": 1,
+  "emoji": "🚕",
+  "exampleRu": "Вы́зови такси́, пожа́луйста.",
+  "exampleUz": "Taksi chaqir, iltimos.",
+  "gender": "n",
+  "indeclinable": true
+ },
+ {
+  "id": "mashina",
+  "ru": "маши́на",
+  "uz": "mashina",
+  "partOfSpeech": "noun",
+  "topic": "transport",
+  "level": 1,
+  "emoji": "🚗",
+  "exampleRu": "На́ша маши́на стои́т во дворе́.",
+  "exampleUz": "Mashinamiz hovlida turibdi.",
+  "gender": "f",
+  "cases": [
+   "маши́ны",
+   "маши́не",
+   "маши́ну",
+   "маши́ной",
+   "маши́не"
+  ]
+ },
+ {
+  "id": "avtobus",
+  "ru": "авто́бус",
+  "uz": "avtobus",
+  "partOfSpeech": "noun",
+  "topic": "transport",
+  "level": 1,
+  "emoji": "🚌",
+  "exampleRu": "Э́тот авто́бус идёт до вокза́ла?",
+  "exampleUz": "Bu avtobus vokzalgacha boradimi?",
+  "gender": "m",
+  "cases": [
+   "авто́буса",
+   "авто́бусу",
+   "авто́бус",
+   "авто́бусом",
+   "авто́бусе"
+  ]
+ },
+ {
+  "id": "metro",
+  "ru": "метро́",
+  "uz": "metro",
+  "partOfSpeech": "noun",
+  "topic": "transport",
+  "level": 1,
+  "emoji": "🚇",
+  "exampleRu": "На метро́ быстре́е, чем на такси́.",
+  "exampleUz": "Metroda taksidan ko'ra tezroq.",
+  "gender": "n",
+  "indeclinable": true,
+  "place": "в"
+ },
+ {
+  "id": "ostanovka",
+  "ru": "остано́вка",
+  "uz": "bekat",
+  "partOfSpeech": "noun",
+  "topic": "transport",
+  "level": 1,
+  "emoji": "🚏",
+  "exampleRu": "Выходи́те на сле́дующей остано́вке.",
+  "exampleUz": "Keyingi bekatda tushing.",
+  "gender": "f",
+  "cases": [
+   "остано́вки",
+   "остано́вке",
+   "остано́вку",
+   "остано́вкой",
+   "остано́вке"
+  ],
+  "place": "на"
+ },
+ {
+  "id": "doroga",
+  "ru": "доро́га",
+  "uz": "yo'l",
+  "partOfSpeech": "noun",
+  "topic": "transport",
+  "level": 1,
+  "emoji": "🛣️",
+  "exampleRu": "Доро́га занима́ет со́рок мину́т.",
+  "exampleUz": "Yo'l qirq daqiqa oladi.",
+  "gender": "f",
+  "cases": [
+   "доро́ги",
+   "доро́ге",
+   "доро́гу",
+   "доро́гой",
+   "доро́ге"
+  ]
+ },
+ {
+  "id": "ulitsa",
+  "ru": "у́лица",
+  "uz": "ko'cha",
+  "partOfSpeech": "noun",
+  "topic": "transport",
+  "level": 1,
+  "emoji": "🛤️",
+  "exampleRu": "На како́й у́лице вы живёте?",
+  "exampleUz": "Qaysi ko'chada yashaysiz?",
+  "gender": "f",
+  "cases": [
+   "у́лицы",
+   "у́лице",
+   "у́лицу",
+   "у́лицей",
+   "у́лице"
+  ],
+  "place": "на"
+ },
+ {
+  "id": "adres",
+  "ru": "а́дрес",
+  "uz": "manzil",
+  "partOfSpeech": "noun",
+  "topic": "transport",
+  "level": 1,
+  "emoji": "📍",
+  "exampleRu": "Напиши́те мне то́чный а́дрес.",
+  "exampleUz": "Menga aniq manzilni yozing.",
+  "gender": "m",
+  "cases": [
+   "а́дреса",
+   "а́дресу",
+   "а́дрес",
+   "а́дресом",
+   "а́дресе"
+  ],
+  "plural": "адреса́"
+ },
+ {
+  "id": "napravo",
+  "ru": "напра́во",
+  "uz": "o'ngga",
+  "partOfSpeech": "adverb",
+  "topic": "transport",
+  "level": 1,
+  "emoji": "➡️",
+  "exampleRu": "На светофо́ре поверни́те напра́во.",
+  "exampleUz": "Svetoforda o'ngga buriling."
+ },
+ {
+  "id": "nalevo",
+  "ru": "нале́во",
+  "uz": "chapga",
+  "partOfSpeech": "adverb",
+  "topic": "transport",
+  "level": 1,
+  "emoji": "⬅️",
+  "exampleRu": "Иди́те нале́во до апте́ки.",
+  "exampleUz": "Dorixonagacha chapga yuring."
+ },
+ {
+  "id": "pryamo",
+  "ru": "пря́мо",
+  "uz": "to'g'riga",
+  "partOfSpeech": "adverb",
+  "topic": "transport",
+  "level": 1,
+  "emoji": "⬆️",
+  "exampleRu": "Иди́те пря́мо, никуда́ не свора́чивайте.",
+  "exampleUz": "To'g'riga yuring, hech qayerga burilmang."
+ },
+ {
+  "id": "ryadom",
+  "ru": "ря́дом",
+  "uz": "yonida, yaqinida",
+  "partOfSpeech": "adverb",
+  "topic": "transport",
+  "level": 1,
+  "emoji": "📎",
+  "exampleRu": "Э́то совсе́м ря́дом, пять мину́т пешко́м.",
+  "exampleUz": "Bu juda yaqin, piyoda besh daqiqa."
+ },
+ {
+  "id": "daleko",
+  "ru": "далеко́",
+  "uz": "uzoq",
+  "partOfSpeech": "adverb",
+  "topic": "transport",
+  "level": 1,
+  "emoji": "🔭",
+  "exampleRu": "Отсю́да далеко́ до це́нтра?",
+  "exampleUz": "Bu yerdan markazgacha uzoqmi?"
+ },
+ {
+  "id": "blizko",
+  "ru": "бли́зко",
+  "uz": "yaqin",
+  "partOfSpeech": "adverb",
+  "topic": "transport",
+  "level": 1,
+  "emoji": "🤏",
+  "exampleRu": "Вокза́л совсе́м бли́зко.",
+  "exampleUz": "Vokzal juda yaqin."
+ },
+ {
+  "id": "voditelj",
+  "ru": "води́тель",
+  "uz": "haydovchi",
+  "partOfSpeech": "noun",
+  "topic": "transport",
+  "level": 1,
+  "emoji": "🧑‍✈️",
+  "exampleRu": "Води́тель ждёт вас у подъе́зда.",
+  "exampleUz": "Haydovchi sizni podyezd oldida kutyapti.",
+  "gender": "m",
+  "animate": true,
+  "cases": [
+   "води́теля",
+   "води́телю",
+   "води́теля",
+   "води́телем",
+   "води́теле"
+  ]
+ },
+ {
+  "id": "bilet",
+  "ru": "биле́т",
+  "uz": "chipta",
+  "partOfSpeech": "noun",
+  "topic": "transport",
+  "level": 1,
+  "emoji": "🎫",
+  "exampleRu": "Два биле́та до Самарка́нда, пожа́луйста.",
+  "exampleUz": "Samarqandgacha ikkita chipta, iltimos.",
+  "gender": "m",
+  "cases": [
+   "биле́та",
+   "биле́ту",
+   "биле́т",
+   "биле́том",
+   "биле́те"
+  ]
+ },
+ {
+  "id": "poezd",
+  "ru": "по́езд",
+  "uz": "poyezd",
+  "partOfSpeech": "noun",
+  "topic": "transport",
+  "level": 1,
+  "emoji": "🚆",
+  "exampleRu": "Наш по́езд ухо́дит в во́семь.",
+  "exampleUz": "Poyezdimiz sakkizda jo'naydi.",
+  "gender": "m",
+  "cases": [
+   "по́езда",
+   "по́езду",
+   "по́езд",
+   "по́ездом",
+   "по́езде"
+  ],
+  "plural": "поезда́"
+ },
+ {
+  "id": "samolyot",
+  "ru": "самолёт",
+  "uz": "samolyot",
+  "partOfSpeech": "noun",
+  "topic": "transport",
+  "level": 1,
+  "emoji": "✈️",
+  "exampleRu": "Самолёт прилета́ет ра́но у́тром.",
+  "exampleUz": "Samolyot erta tongda keladi.",
+  "gender": "m",
+  "cases": [
+   "самолёта",
+   "самолёту",
+   "самолёт",
+   "самолётом",
+   "самолёте"
+  ]
+ },
+ {
+  "id": "vokzal",
+  "ru": "вокза́л",
+  "uz": "vokzal",
+  "partOfSpeech": "noun",
+  "topic": "transport",
+  "level": 1,
+  "emoji": "🚉",
+  "exampleRu": "Встре́тимся на вокза́ле в семь.",
+  "exampleUz": "Yettida vokzalda uchrashamiz.",
+  "gender": "m",
+  "cases": [
+   "вокза́ла",
+   "вокза́лу",
+   "вокза́л",
+   "вокза́лом",
+   "вокза́ле"
+  ],
+  "place": "на"
+ },
+ {
+  "id": "aeroport",
+  "ru": "аэропо́рт",
+  "uz": "aeroport",
+  "partOfSpeech": "noun",
+  "topic": "transport",
+  "level": 1,
+  "emoji": "🛫",
+  "exampleRu": "До аэропо́рта полчаса́ езды́.",
+  "exampleUz": "Aeroportgacha yarim soatlik yo'l.",
+  "gender": "m",
+  "cases": [
+   "аэропо́рта",
+   "аэропо́рту",
+   "аэропо́рт",
+   "аэропо́ртом",
+   "аэропо́рту"
+  ],
+  "place": "в"
+ },
+ {
+  "id": "stantsiya",
+  "ru": "ста́нция",
+  "uz": "stansiya, bekat",
+  "partOfSpeech": "noun",
+  "topic": "transport",
+  "level": 2,
+  "emoji": "🚉",
+  "exampleRu": "Кака́я сейча́с ста́нция?",
+  "exampleUz": "Hozir qaysi stansiya?",
+  "gender": "f",
+  "cases": [
+   "ста́нции",
+   "ста́нции",
+   "ста́нцию",
+   "ста́нцией",
+   "ста́нции"
+  ],
+  "place": "на"
+ },
+ {
+  "id": "probka",
+  "ru": "про́бка",
+  "uz": "tirbandlik",
+  "partOfSpeech": "noun",
+  "topic": "transport",
+  "level": 2,
+  "emoji": "🚦",
+  "exampleRu": "Мы стои́м в про́бке.",
+  "exampleUz": "Biz tirbandlikda turibmiz.",
+  "gender": "f",
+  "cases": [
+   "про́бки",
+   "про́бке",
+   "про́бку",
+   "про́бкой",
+   "про́бке"
+  ]
+ },
+ {
+  "id": "svetofor",
+  "ru": "светофо́р",
+  "uz": "svetofor",
+  "partOfSpeech": "noun",
+  "topic": "transport",
+  "level": 2,
+  "emoji": "🚦",
+  "exampleRu": "Останови́те за светофо́ром, пожа́луйста.",
+  "exampleUz": "Svetofordan keyin to'xtating, iltimos.",
+  "gender": "m",
+  "cases": [
+   "светофо́ра",
+   "светофо́ру",
+   "светофо́р",
+   "светофо́ром",
+   "светофо́ре"
+  ]
+ },
+ {
+  "id": "ostanovitj",
+  "ru": "останови́ть",
+  "uz": "to'xtatmoq",
+  "partOfSpeech": "verb",
+  "topic": "transport",
+  "level": 2,
+  "emoji": "🛑",
+  "exampleRu": "Останови́те здесь, пожа́луйста.",
+  "exampleUz": "Shu yerda to'xtating, iltimos.",
+  "aspect": "pf",
+  "pair": "остана́вливать",
+  "forms": [
+   "остановлю́",
+   "остано́вишь",
+   "остано́вят"
+  ]
+ },
+ {
+  "id": "povernutj",
+  "ru": "поверну́ть",
+  "uz": "burilmoq",
+  "partOfSpeech": "verb",
+  "topic": "transport",
+  "level": 2,
+  "emoji": "↪️",
+  "exampleRu": "За шко́лой на́до поверну́ть нале́во.",
+  "exampleUz": "Maktabdan keyin chapga burilish kerak.",
+  "aspect": "pf",
+  "pair": "повора́чивать",
+  "forms": [
+   "поверну́",
+   "повернёшь",
+   "поверну́т"
+  ]
+ },
+ {
+  "id": "peresadka",
+  "ru": "переса́дка",
+  "uz": "boshqa transportga o'tish",
+  "partOfSpeech": "noun",
+  "topic": "transport",
+  "level": 2,
+  "emoji": "🔀",
+  "exampleRu": "Вам нужна́ переса́дка на си́нюю ли́нию.",
+  "exampleUz": "Ko'k liniyaga o'tishingiz kerak.",
+  "gender": "f",
+  "cases": [
+   "переса́дки",
+   "переса́дке",
+   "переса́дку",
+   "переса́дкой",
+   "переса́дке"
+  ]
+ },
+ {
+  "id": "peshkom",
+  "ru": "пешко́м",
+  "uz": "piyoda",
+  "partOfSpeech": "adverb",
+  "topic": "transport",
+  "level": 1,
+  "emoji": "🚶",
+  "exampleRu": "Туда́ мо́жно дойти́ пешко́м?",
+  "exampleUz": "U yerga piyoda borsa bo'ladimi?"
+ },
+ {
+  "id": "sestj",
+  "ru": "сесть",
+  "uz": "o'tirmoq; minmoq",
+  "partOfSpeech": "verb",
+  "topic": "transport",
+  "level": 2,
+  "emoji": "💺",
+  "exampleRu": "Где мо́жно сесть на авто́бус?",
+  "exampleUz": "Avtobusga qayerda chiqsa bo'ladi?",
+  "aspect": "pf",
+  "pair": "сади́ться",
+  "forms": [
+   "ся́ду",
+   "ся́дешь",
+   "ся́дут"
+  ]
+ },
+ {
+  "id": "velosiped",
+  "ru": "велосипе́д",
+  "uz": "velosiped",
+  "partOfSpeech": "noun",
+  "topic": "transport",
+  "level": 2,
+  "emoji": "🚲",
+  "exampleRu": "Ле́том я е́зжу на велосипе́де.",
+  "exampleUz": "Yozda velosipedda yuraman.",
+  "gender": "m",
+  "cases": [
+   "велосипе́да",
+   "велосипе́ду",
+   "велосипе́д",
+   "велосипе́дом",
+   "велосипе́де"
+  ]
+ },
+ {
+  "id": "parkovka",
+  "ru": "парко́вка",
+  "uz": "avtoturargoh",
+  "partOfSpeech": "noun",
+  "topic": "transport",
+  "level": 2,
+  "emoji": "🅿️",
+  "exampleRu": "Парко́вка здесь пла́тная.",
+  "exampleUz": "Bu yerda turargoh pullik.",
+  "gender": "f",
+  "cases": [
+   "парко́вки",
+   "парко́вке",
+   "парко́вку",
+   "парко́вкой",
+   "парко́вке"
+  ],
+  "place": "на"
+ },
+ {
+  "id": "zapravka",
+  "ru": "запра́вка",
+  "uz": "yoqilg'i shoxobchasi",
+  "partOfSpeech": "noun",
+  "topic": "transport",
+  "level": 3,
+  "emoji": "⛽",
+  "exampleRu": "Нам на́до зае́хать на запра́вку.",
+  "exampleUz": "Zapravkaga kirishimiz kerak.",
+  "gender": "f",
+  "cases": [
+   "запра́вки",
+   "запра́вке",
+   "запра́вку",
+   "запра́вкой",
+   "запра́вке"
+  ],
+  "place": "на"
+ },
+ {
+  "id": "most",
+  "ru": "мост",
+  "uz": "ko'prik",
+  "partOfSpeech": "noun",
+  "topic": "transport",
+  "level": 2,
+  "emoji": "🌉",
+  "exampleRu": "Магази́н сра́зу за мосто́м.",
+  "exampleUz": "Do'kon ko'prikdan o'tishingiz bilan.",
+  "gender": "m",
+  "cases": [
+   "моста́",
+   "мосту́",
+   "мост",
+   "мосто́м",
+   "мосту́"
+  ]
+ },
+ {
+  "id": "perekryostok",
+  "ru": "перекрёсток",
+  "uz": "chorraha",
+  "partOfSpeech": "noun",
+  "topic": "transport",
+  "level": 2,
+  "emoji": "➕",
+  "exampleRu": "На перекрёстке поверни́те напра́во.",
+  "exampleUz": "Chorrahada o'ngga buriling.",
+  "gender": "m",
+  "cases": [
+   "перекрёстка",
+   "перекрёстку",
+   "перекрёсток",
+   "перекрёстком",
+   "перекрёстке"
+  ],
+  "plural": "перекрёстки",
+  "genitive": "перекрёстка",
+  "place": "на"
+ },
+ {
+  "id": "ugol",
+  "ru": "у́гол",
+  "uz": "burchak",
+  "partOfSpeech": "noun",
+  "topic": "transport",
+  "level": 2,
+  "emoji": "📐",
+  "exampleRu": "Апте́ка пря́мо за угло́м.",
+  "exampleUz": "Dorixona shundoq burchakda.",
+  "gender": "m",
+  "cases": [
+   "угла́",
+   "углу́",
+   "у́гол",
+   "угло́м",
+   "угле́"
+  ],
+  "plural": "углы́",
+  "genitive": "угла́",
+  "place": "на"
+ },
+ {
+  "id": "perekhod",
+  "ru": "перехо́д",
+  "uz": "piyodalar o'tish joyi",
+  "partOfSpeech": "noun",
+  "topic": "transport",
+  "level": 2,
+  "emoji": "🚸",
+  "exampleRu": "Переходи́те по пешехо́дному перехо́ду.",
+  "exampleUz": "Piyodalar yo'lagidan o'ting.",
+  "gender": "m",
+  "cases": [
+   "перехо́да",
+   "перехо́ду",
+   "перехо́д",
+   "перехо́дом",
+   "перехо́де"
+  ]
+ },
+ {
+  "id": "vkhod",
+  "ru": "вход",
+  "uz": "kirish joyi",
+  "partOfSpeech": "noun",
+  "topic": "transport",
+  "level": 1,
+  "emoji": "🚪",
+  "exampleRu": "Вход с друго́й стороны́.",
+  "exampleUz": "Kirish joyi narigi tomonda.",
+  "gender": "m",
+  "cases": [
+   "вхо́да",
+   "вхо́ду",
+   "вход",
+   "вхо́дом",
+   "вхо́де"
+  ]
+ },
+ {
+  "id": "vykhod",
+  "ru": "вы́ход",
+  "uz": "chiqish joyi",
+  "partOfSpeech": "noun",
+  "topic": "transport",
+  "level": 1,
+  "emoji": "🚪",
+  "exampleRu": "Подскажи́те, где вы́ход?",
+  "exampleUz": "Aytib yuboring, chiqish qayerda?",
+  "gender": "m",
+  "cases": [
+   "вы́хода",
+   "вы́ходу",
+   "вы́ход",
+   "вы́ходом",
+   "вы́ходе"
+  ]
+ },
+ {
+  "id": "zabluditjsya",
+  "ru": "заблуди́ться",
+  "uz": "adashib qolmoq",
+  "partOfSpeech": "verb",
+  "topic": "transport",
+  "level": 3,
+  "emoji": "🗺️",
+  "exampleRu": "Мы, ка́жется, заблуди́лись.",
+  "exampleUz": "Chamasi, adashib qoldik.",
+  "aspect": "pf",
+  "forms": [
+   "заблужу́сь",
+   "заблу́дишься",
+   "заблу́дятся"
+  ]
+ },
+ {
+  "id": "proekhatj",
+  "ru": "прое́хать",
+  "uz": "o'tib ketmoq; yetib bormoq",
+  "partOfSpeech": "verb",
+  "topic": "transport",
+  "level": 2,
+  "emoji": "🚌",
+  "exampleRu": "Мы прое́хали на́шу остано́вку.",
+  "exampleUz": "Bekatimizdan o'tib ketdik.",
+  "aspect": "pf",
+  "pair": "проезжа́ть",
+  "forms": [
+   "прое́ду",
+   "прое́дешь",
+   "прое́дут"
+  ]
+ },
+ {
+  "id": "doekhatj",
+  "ru": "дое́хать",
+  "uz": "yetib bormoq (transportda)",
+  "partOfSpeech": "verb",
+  "topic": "transport",
+  "level": 2,
+  "emoji": "🛬",
+  "exampleRu": "Как дое́хать до больни́цы?",
+  "exampleUz": "Kasalxonaga qanday borsa bo'ladi?",
+  "aspect": "pf",
+  "pair": "доезжа́ть",
+  "forms": [
+   "дое́ду",
+   "дое́дешь",
+   "дое́дут"
+  ]
+ },
+ {
+  "id": "passazhir",
+  "ru": "пассажи́р",
+  "uz": "yo'lovchi",
+  "partOfSpeech": "noun",
+  "topic": "transport",
+  "level": 2,
+  "emoji": "🧳",
+  "exampleRu": "В маши́не три пассажи́ра.",
+  "exampleUz": "Mashinada uch yo'lovchi bor.",
+  "gender": "m",
+  "animate": true,
+  "cases": [
+   "пассажи́ра",
+   "пассажи́ру",
+   "пассажи́ра",
+   "пассажи́ром",
+   "пассажи́ре"
+  ]
+ },
+ {
+  "id": "proezd",
+  "ru": "прое́зд",
+  "uz": "yo'l haqi, yo'lkira",
+  "partOfSpeech": "noun",
+  "topic": "transport",
+  "level": 2,
+  "emoji": "🎟️",
+  "exampleRu": "Ско́лько сто́ит прое́зд в метро́?",
+  "exampleUz": "Metroda yo'l haqi qancha?",
+  "gender": "m",
+  "cases": [
+   "прое́зда",
+   "прое́зду",
+   "прое́зд",
+   "прое́здом",
+   "прое́зде"
+  ]
+ },
+ {
+  "id": "opozdatj",
+  "ru": "опозда́ть",
+  "uz": "kechikib qolmoq",
+  "partOfSpeech": "verb",
+  "topic": "transport",
+  "level": 2,
+  "emoji": "⏰",
+  "exampleRu": "Мы мо́жем опозда́ть на по́езд.",
+  "exampleUz": "Poyezdga kechikib qolishimiz mumkin.",
+  "aspect": "pf",
+  "pair": "опа́здывать",
+  "forms": [
+   "опозда́ю",
+   "опозда́ешь",
+   "опозда́ют"
+  ]
+ },
+ {
+  "id": "prava",
+  "ru": "права́",
+  "uz": "haydovchilik guvohnomasi",
+  "partOfSpeech": "noun",
+  "topic": "transport",
+  "level": 3,
+  "emoji": "🪪",
+  "exampleRu": "Предъяви́те, пожа́луйста, ва́ши права́.",
+  "exampleUz": "Guvohnomangizni ko'rsating, iltimos.",
+  "gender": "pl",
+  "cases": [
+   "прав",
+   "права́м",
+   "права́",
+   "права́ми",
+   "права́х"
+  ]
+ },
+ {
+  "id": "avariya",
+  "ru": "ава́рия",
+  "uz": "avariya",
+  "partOfSpeech": "noun",
+  "topic": "transport",
+  "level": 3,
+  "emoji": "💥",
+  "exampleRu": "На тра́ссе случи́лась ава́рия.",
+  "exampleUz": "Trassada avariya bo'ldi.",
+  "gender": "f",
+  "cases": [
+   "ава́рии",
+   "ава́рии",
+   "ава́рию",
+   "ава́рией",
+   "ава́рии"
+  ]
+ },
+ {
+  "id": "skorostj",
+  "ru": "ско́рость",
+  "uz": "tezlik",
+  "partOfSpeech": "noun",
+  "topic": "transport",
+  "level": 3,
+  "emoji": "🏎️",
+  "exampleRu": "Он превы́сил ско́рость.",
+  "exampleUz": "U tezlikni oshirib yubordi.",
+  "gender": "f",
+  "cases": [
+   "ско́рости",
+   "ско́рости",
+   "ско́рость",
+   "ско́ростью",
+   "ско́рости"
+  ]
+ },
+ {
+  "id": "rayon",
+  "ru": "райо́н",
+  "uz": "tuman, rayon",
+  "partOfSpeech": "noun",
+  "topic": "transport",
+  "level": 2,
+  "emoji": "🗺️",
+  "exampleRu": "Э́то ти́хий и зелёный райо́н.",
+  "exampleUz": "Bu tinch va yashil tuman.",
+  "gender": "m",
+  "cases": [
+   "райо́на",
+   "райо́ну",
+   "райо́н",
+   "райо́ном",
+   "райо́не"
+  ],
+  "place": "в"
+ },
+ {
+  "id": "marshrutka",
+  "ru": "маршру́тка",
+  "uz": "marshrutka",
+  "partOfSpeech": "noun",
+  "topic": "transport",
+  "level": 2,
+  "emoji": "🚐",
+  "exampleRu": "Маршру́тка остана́вливается у ры́нка.",
+  "exampleUz": "Marshrutka bozor yonida to'xtaydi.",
+  "gender": "f",
+  "cases": [
+   "маршру́тки",
+   "маршру́тке",
+   "маршру́тку",
+   "маршру́ткой",
+   "маршру́тке"
+  ]
+ },
+ {
+  "id": "podvezti",
+  "ru": "подвезти́",
+  "uz": "yo'l-yo'lakay tashlab qo'ymoq",
+  "partOfSpeech": "verb",
+  "topic": "transport",
+  "level": 3,
+  "emoji": "🚘",
+  "exampleRu": "Тебя́ подвезти́ до метро́?",
+  "exampleUz": "Seni metrogacha tashlab qo'yaymi?",
+  "aspect": "pf",
+  "pair": "подвози́ть",
+  "forms": [
+   "подвезу́",
+   "подвезёшь",
+   "подвезу́т"
+  ]
+ },
+ {
+  "id": "poymatj-mashinu",
+  "ru": "пойма́ть маши́ну",
+  "uz": "yo'ldan mashina to'xtatmoq",
+  "partOfSpeech": "phrase",
+  "topic": "transport",
+  "level": 4,
+  "emoji": "👋",
+  "exampleRu": "Но́чью тру́дно пойма́ть маши́ну.",
+  "exampleUz": "Kechasi mashina to'xtatish qiyin."
+ }
+]

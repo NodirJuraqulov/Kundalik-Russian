@@ -16,6 +16,7 @@ import { Page, PageHeader } from '../../ui/Page'
 import { ProgressBar, Ring } from '../../ui/Progress'
 import { WeeklyChart } from '../../ui/WeeklyChart'
 import { topicMastery } from '../learn/courseState'
+import { Ru } from '../../ui/Ru'
 
 export default function MePage() {
   const d = useDerived()
@@ -29,7 +30,7 @@ export default function MePage() {
   // "Endi ayta olasiz": o'z gaplari + mashq qilingan andozalardan misollar
   const canSay = useMemo(() => {
     const own = d.sentences.slice(0, 6).map((s) => s.text)
-    const fromPatterns = (patterns ?? []).filter((p) => d.cards[`p:${p.id}`]).flatMap((p) => p.examples.slice(0, 1).map((e) => e.en))
+    const fromPatterns = (patterns ?? []).filter((p) => d.cards[`p:${p.id}`]).flatMap((p) => p.examples.slice(0, 1).map((e) => e.ru))
     return Array.from(new Set([...own, ...fromPatterns])).slice(0, 12)
   }, [d.sentences, d.cards, patterns])
 
@@ -157,7 +158,7 @@ export default function MePage() {
             <ul className="space-y-2">
               {canSay.map((t) => (
                 <li key={t} className="flex items-center gap-2 rounded-[14px] bg-surface-2 px-3 py-2">
-                  <p className="min-w-0 flex-1 font-semibold" lang="en">{t}</p>
+                  <p className="min-w-0 flex-1 font-semibold" lang="ru"><Ru>{t}</Ru></p>
                   <AudioButton text={t} size="sm" />
                 </li>
               ))}

@@ -3,8 +3,8 @@ import { expect, type Page } from '@playwright/test'
 /** Onboarding'siz toza holat. */
 export async function freshApp(page: Page, path = '/') {
   await page.addInitScript(() => {
-    if (!localStorage.getItem('ki-settings')) {
-      localStorage.setItem('ki-settings', JSON.stringify({ state: { onboarded: true, theme: 'light' }, version: 1 }))
+    if (!localStorage.getItem('kr-settings')) {
+      localStorage.setItem('kr-settings', JSON.stringify({ state: { onboarded: true, theme: 'light' }, version: 1 }))
     }
   })
   await page.goto(path)
@@ -12,9 +12,10 @@ export async function freshApp(page: Page, path = '/') {
 
 /**
  * Sessiyani oxirigacha o'tkazadi: har qadamda "biror javob" beradi.
+ * `stopAt` berilsa — shu turdagi qadamda to'xtaydi.
  * Xato javoblar faqat bir marta qaytadi, shuning uchun sessiya albatta tugaydi.
  */
-export async function playSession(page: Page, maxSteps = 120): Promise<number> {
+export async function playSession(page: Page, maxSteps = 120, stopAt?: string): Promise<number> {
   let steps = 0
   for (; steps < maxSteps; steps++) {
     const summary = page.getByRole('button', { name: 'Bosh sahifaga' })
@@ -29,6 +30,7 @@ export async function playSession(page: Page, maxSteps = 120): Promise<number> {
     await expect(step.or(summary)).toBeVisible()
     if (await summary.isVisible()) return steps
     const kind = await step.getAttribute('data-step-kind')
+    if (stopAt && kind === stopAt) return steps
     switch (kind) {
       case 'flashcard':
         if (await page.getByRole('button', { name: /^Ko‘rsatish/ }).isVisible()) await page.getByRole('button', { name: /^Ko‘rsatish/ }).click()
@@ -37,12 +39,12 @@ export async function playSession(page: Page, maxSteps = 120): Promise<number> {
       case 'mc':
       case 'listening':
       case 'gap':
-      case 'en-uz':
+      case 'ru-uz':
       case 'dialogue':
         await step.getByRole('group', { name: 'Javob variantlari' }).getByRole('button').first().click()
         break
       case 'type':
-        await page.locator('#type-answer').fill('answer')
+        await page.locator('#type-answer').fill('ответ')
         await page.getByRole('button', { name: 'Tekshirish' }).click()
         break
       case 'match': {
@@ -57,7 +59,7 @@ export async function playSession(page: Page, maxSteps = 120): Promise<number> {
         break
       }
       case 'order':
-      case 'uz-en':
+      case 'uz-ru':
         await step.getByRole('group', { name: 'So‘z chiplari' }).getByRole('button').first().click()
         await page.getByRole('button', { name: 'Tekshirish' }).click()
         break

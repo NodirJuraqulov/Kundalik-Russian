@@ -38,7 +38,7 @@ describe('sessiya qurish', () => {
     const empty = buildTezkor(await makeContext())
     expect(empty.steps.length).toBeGreaterThanOrEqual(5)
     const cards: Record<string, SrsCard> = {}
-    for (const id of ['hello', 'thank-you', 'please', 'sorry', 'yes', 'no']) cards[`w:${id}`] = { ...review(undefined, 2, NOW - 10 * DAY), due: NOW - DAY }
+    for (const id of (await makeContext()).course.topicWords.basics.slice(0, 6)) cards[`w:${id}`] = { ...review(undefined, 2, NOW - 10 * DAY), due: NOW - DAY }
     const ctx = await makeContext(cards)
     const s = buildTezkor(ctx)
     const reviews = s.steps.filter((x) => x.kind === 'flashcard' && !x.fresh)

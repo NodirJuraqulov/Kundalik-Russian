@@ -14,21 +14,21 @@ export const XP = {
 } as const
 
 export const LEVEL_TITLES = [
-  'Uyg‘onayotgan',
-  'So‘z terimchisi',
-  'Salom-alik ustasi',
-  'Choy ustidagi suhbatdosh',
-  'Bozor savdolashchisi',
-  'Gap quruvchi',
-  'Telefon qahramoni',
-  'Ofis notig‘i',
-  'Yo‘l ko‘rsatuvchi',
-  'Hikoyachi',
-  'Kino tomoshabini',
-  'Subtitrsiz qahramon',
-  'Erkin suhbatdosh',
-  'Kundalik ingliz ustasi',
-  'Afsonaviy suhbatdosh',
+  '«Привет» degan mehmon',
+  'Samovar qo‘riqchisi',
+  '«Сколько стоит?» ustasi',
+  'Choyxona diplomati',
+  'Marshrutka navigatori',
+  'Kelishiklar ovchisi',
+  '«Алло!» qahramoni',
+  'Fe’l juftlari sovchisi',
+  'Matryoshka ochuvchi',
+  'Chuchvara faylasufi',
+  'Dacha hikoyachisi',
+  '«Да нет, наверное» tarjimoni',
+  'Kupe suhbatdoshi',
+  'Kundalik rus ustasi',
+  'Tildagi kosmonavt',
 ] as const
 
 /** n-darajadan (n+1)-darajaga o'tish uchun kerak bo'lgan XP. */

@@ -1,0 +1,861 @@
+[
+ {
+  "id": "rabotatj",
+  "ru": "рабо́тать",
+  "uz": "ishlamoq",
+  "partOfSpeech": "verb",
+  "topic": "routine",
+  "level": 1,
+  "emoji": "💼",
+  "exampleRu": "Я рабо́таю с девяти́ до шести́.",
+  "exampleUz": "To'qqizdan oltigacha ishlayman.",
+  "aspect": "ipf",
+  "pair": "порабо́тать",
+  "forms": [
+   "рабо́таю",
+   "рабо́таешь",
+   "рабо́тают"
+  ]
+ },
+ {
+  "id": "spatj",
+  "ru": "спать",
+  "uz": "uxlamoq",
+  "partOfSpeech": "verb",
+  "topic": "routine",
+  "level": 1,
+  "emoji": "😴",
+  "exampleRu": "Ти́ше, ребёнок уже́ спит.",
+  "exampleUz": "Sekinroq, bola uxlayapti.",
+  "aspect": "ipf",
+  "pair": "поспа́ть",
+  "forms": [
+   "сплю",
+   "спишь",
+   "спят"
+  ]
+ },
+ {
+  "id": "vstavatj",
+  "ru": "встава́ть",
+  "uz": "turmoq (o'rindan)",
+  "partOfSpeech": "verb",
+  "topic": "routine",
+  "level": 1,
+  "emoji": "🌅",
+  "exampleRu": "Я встаю́ в шесть утра́.",
+  "exampleUz": "Men ertalab oltida turaman.",
+  "aspect": "ipf",
+  "pair": "встать",
+  "forms": [
+   "встаю́",
+   "встаёшь",
+   "встаю́т"
+  ]
+ },
+ {
+  "id": "prosypatjsya",
+  "ru": "просыпа́ться",
+  "uz": "uyg'onmoq",
+  "partOfSpeech": "verb",
+  "topic": "routine",
+  "level": 1,
+  "emoji": "⏰",
+  "exampleRu": "Я всегда́ просыпа́юсь без буди́льника.",
+  "exampleUz": "Doim budilniksiz uyg'onaman.",
+  "aspect": "ipf",
+  "pair": "просну́ться",
+  "forms": [
+   "просыпа́юсь",
+   "просыпа́ешься",
+   "просыпа́ются"
+  ]
+ },
+ {
+  "id": "umyvatjsya",
+  "ru": "умыва́ться",
+  "uz": "yuvinmoq (yuz-qo'l)",
+  "partOfSpeech": "verb",
+  "topic": "routine",
+  "level": 1,
+  "emoji": "🧼",
+  "exampleRu": "Де́ти умыва́ются холо́дной водо́й.",
+  "exampleUz": "Bolalar sovuq suvda yuvinadi.",
+  "aspect": "ipf",
+  "pair": "умы́ться",
+  "forms": [
+   "умыва́юсь",
+   "умыва́ешься",
+   "умыва́ются"
+  ]
+ },
+ {
+  "id": "odevatjsya",
+  "ru": "одева́ться",
+  "uz": "kiyinmoq",
+  "partOfSpeech": "verb",
+  "topic": "routine",
+  "level": 1,
+  "emoji": "👕",
+  "exampleRu": "Одева́йся быстре́е, мы опа́здываем.",
+  "exampleUz": "Tezroq kiyin, kechikyapmiz.",
+  "aspect": "ipf",
+  "pair": "оде́ться",
+  "forms": [
+   "одева́юсь",
+   "одева́ешься",
+   "одева́ются"
+  ]
+ },
+ {
+  "id": "zavtrakatj",
+  "ru": "за́втракать",
+  "uz": "nonushta qilmoq",
+  "partOfSpeech": "verb",
+  "topic": "routine",
+  "level": 1,
+  "emoji": "🥐",
+  "exampleRu": "Мы за́втракаем все вме́сте.",
+  "exampleUz": "Hammamiz birga nonushta qilamiz.",
+  "aspect": "ipf",
+  "pair": "поза́втракать",
+  "forms": [
+   "за́втракаю",
+   "за́втракаешь",
+   "за́втракают"
+  ]
+ },
+ {
+  "id": "obedatj",
+  "ru": "обе́дать",
+  "uz": "tushlik qilmoq",
+  "partOfSpeech": "verb",
+  "topic": "routine",
+  "level": 1,
+  "emoji": "🍛",
+  "exampleRu": "Обы́чно я обе́даю в час.",
+  "exampleUz": "Odatda soat birda tushlik qilaman.",
+  "aspect": "ipf",
+  "pair": "пообе́дать",
+  "forms": [
+   "обе́даю",
+   "обе́даешь",
+   "обе́дают"
+  ]
+ },
+ {
+  "id": "uzhinatj",
+  "ru": "у́жинать",
+  "uz": "kechki ovqat yemoq",
+  "partOfSpeech": "verb",
+  "topic": "routine",
+  "level": 1,
+  "emoji": "🍲",
+  "exampleRu": "Мы у́жинаем дома́ в семь.",
+  "exampleUz": "Yettida uyda kechki ovqat yeymiz.",
+  "aspect": "ipf",
+  "pair": "поу́жинать",
+  "forms": [
+   "у́жинаю",
+   "у́жинаешь",
+   "у́жинают"
+  ]
+ },
+ {
+  "id": "smotretj",
+  "ru": "смотре́ть",
+  "uz": "qaramoq, ko'rmoq",
+  "partOfSpeech": "verb",
+  "topic": "routine",
+  "level": 1,
+  "emoji": "👀",
+  "exampleRu": "Ве́чером мы смо́трим но́вости.",
+  "exampleUz": "Kechqurun yangiliklarni ko'ramiz.",
+  "aspect": "ipf",
+  "pair": "посмотре́ть",
+  "forms": [
+   "смотрю́",
+   "смо́тришь",
+   "смо́трят"
+  ]
+ },
+ {
+  "id": "videtj",
+  "ru": "ви́деть",
+  "uz": "ko'rmoq (ko'z bilan)",
+  "partOfSpeech": "verb",
+  "topic": "routine",
+  "level": 1,
+  "emoji": "👁️",
+  "exampleRu": "Я пло́хо ви́жу без очко́в.",
+  "exampleUz": "Ko'zoynaksiz yomon ko'raman.",
+  "aspect": "ipf",
+  "pair": "уви́деть",
+  "forms": [
+   "ви́жу",
+   "ви́дишь",
+   "ви́дят"
+  ]
+ },
+ {
+  "id": "slushatj",
+  "ru": "слу́шать",
+  "uz": "tinglamoq",
+  "partOfSpeech": "verb",
+  "topic": "routine",
+  "level": 1,
+  "emoji": "🎧",
+  "exampleRu": "Я слу́шаю му́зыку в доро́ге.",
+  "exampleUz": "Yo'lda musiqa tinglayman.",
+  "aspect": "ipf",
+  "pair": "послу́шать",
+  "forms": [
+   "слу́шаю",
+   "слу́шаешь",
+   "слу́шают"
+  ]
+ },
+ {
+  "id": "slyshatj",
+  "ru": "слы́шать",
+  "uz": "eshitmoq",
+  "partOfSpeech": "verb",
+  "topic": "routine",
+  "level": 1,
+  "emoji": "👂",
+  "exampleRu": "Алло́, вы меня́ слы́шите?",
+  "exampleUz": "Allo, meni eshityapsizmi?",
+  "aspect": "ipf",
+  "pair": "услы́шать",
+  "forms": [
+   "слы́шу",
+   "слы́шишь",
+   "слы́шат"
+  ]
+ },
+ {
+  "id": "chitatj",
+  "ru": "чита́ть",
+  "uz": "o'qimoq (matn)",
+  "partOfSpeech": "verb",
+  "topic": "routine",
+  "level": 1,
+  "emoji": "📖",
+  "exampleRu": "Я чита́ю пе́ред сном.",
+  "exampleUz": "Uxlashdan oldin kitob o'qiyman.",
+  "aspect": "ipf",
+  "pair": "прочита́ть",
+  "forms": [
+   "чита́ю",
+   "чита́ешь",
+   "чита́ют"
+  ]
+ },
+ {
+  "id": "pisatj",
+  "ru": "писа́ть",
+  "uz": "yozmoq",
+  "partOfSpeech": "verb",
+  "topic": "routine",
+  "level": 1,
+  "emoji": "✍️",
+  "exampleRu": "Пиши́те, пожа́луйста, разбо́рчиво.",
+  "exampleUz": "Iltimos, tushunarli yozing.",
+  "aspect": "ipf",
+  "pair": "написа́ть",
+  "forms": [
+   "пишу́",
+   "пи́шешь",
+   "пи́шут"
+  ],
+  "also": [
+   "пишите"
+  ]
+ },
+ {
+  "id": "zhdatj",
+  "ru": "ждать",
+  "uz": "kutmoq",
+  "partOfSpeech": "verb",
+  "topic": "routine",
+  "level": 1,
+  "emoji": "⏳",
+  "exampleRu": "Мы ждём вас у вхо́да.",
+  "exampleUz": "Sizni kiraverishda kutyapmiz.",
+  "aspect": "ipf",
+  "pair": "подожда́ть",
+  "forms": [
+   "жду",
+   "ждёшь",
+   "ждут"
+  ]
+ },
+ {
+  "id": "iskatj",
+  "ru": "иска́ть",
+  "uz": "qidirmoq",
+  "partOfSpeech": "verb",
+  "topic": "routine",
+  "level": 1,
+  "emoji": "🔎",
+  "exampleRu": "Что вы и́щете?",
+  "exampleUz": "Nima qidiryapsiz?",
+  "aspect": "ipf",
+  "pair": "поиска́ть",
+  "forms": [
+   "ищу́",
+   "и́щешь",
+   "и́щут"
+  ]
+ },
+ {
+  "id": "nayti",
+  "ru": "найти́",
+  "uz": "topmoq",
+  "partOfSpeech": "verb",
+  "topic": "routine",
+  "level": 1,
+  "emoji": "🧭",
+  "exampleRu": "Я не могу́ найти́ очки́.",
+  "exampleUz": "Ko'zoynagimni topolmayapman.",
+  "aspect": "pf",
+  "pair": "находи́ть",
+  "forms": [
+   "найду́",
+   "найдёшь",
+   "найду́т"
+  ]
+ },
+ {
+  "id": "bratj",
+  "ru": "брать",
+  "uz": "olmoq (odatda)",
+  "partOfSpeech": "verb",
+  "topic": "routine",
+  "level": 1,
+  "emoji": "✋",
+  "exampleRu": "Я всегда́ беру́ с собо́й во́ду.",
+  "exampleUz": "Doim o'zim bilan suv olaman.",
+  "aspect": "ipf",
+  "pair": "взять",
+  "forms": [
+   "беру́",
+   "берёшь",
+   "беру́т"
+  ]
+ },
+ {
+  "id": "nachinatj",
+  "ru": "начина́ть",
+  "uz": "boshlamoq",
+  "partOfSpeech": "verb",
+  "topic": "routine",
+  "level": 1,
+  "emoji": "▶️",
+  "exampleRu": "Мы начина́ем рабо́ту в де́вять.",
+  "exampleUz": "Ishni to'qqizda boshlaymiz.",
+  "aspect": "ipf",
+  "pair": "нача́ть",
+  "forms": [
+   "начина́ю",
+   "начина́ешь",
+   "начина́ют"
+  ]
+ },
+ {
+  "id": "zakonchitj",
+  "ru": "зако́нчить",
+  "uz": "tugatmoq",
+  "partOfSpeech": "verb",
+  "topic": "routine",
+  "level": 1,
+  "emoji": "🏁",
+  "exampleRu": "Мне на́до зако́нчить отчёт.",
+  "exampleUz": "Hisobotni tugatishim kerak.",
+  "aspect": "pf",
+  "pair": "зака́нчивать",
+  "forms": [
+   "зако́нчу",
+   "зако́нчишь",
+   "зако́нчат"
+  ]
+ },
+ {
+  "id": "sprositj",
+  "ru": "спроси́ть",
+  "uz": "so'ramoq",
+  "partOfSpeech": "verb",
+  "topic": "routine",
+  "level": 1,
+  "emoji": "❓",
+  "exampleRu": "Мо́жно спроси́ть у вас ко́е-что?",
+  "exampleUz": "Sizdan bir narsa so'rasam maylimi?",
+  "aspect": "pf",
+  "pair": "спра́шивать",
+  "forms": [
+   "спрошу́",
+   "спро́сишь",
+   "спро́сят"
+  ]
+ },
+ {
+  "id": "otvetitj",
+  "ru": "отве́тить",
+  "uz": "javob bermoq",
+  "partOfSpeech": "verb",
+  "topic": "routine",
+  "level": 1,
+  "emoji": "💬",
+  "exampleRu": "Он не отве́тил на звоно́к.",
+  "exampleUz": "U qo'ng'iroqqa javob bermadi.",
+  "aspect": "pf",
+  "pair": "отвеча́ть",
+  "forms": [
+   "отве́чу",
+   "отве́тишь",
+   "отве́тят"
+  ]
+ },
+ {
+  "id": "otdykhatj",
+  "ru": "отдыха́ть",
+  "uz": "dam olmoq",
+  "partOfSpeech": "verb",
+  "topic": "routine",
+  "level": 1,
+  "emoji": "🛋️",
+  "exampleRu": "В воскресе́нье мы отдыха́ем.",
+  "exampleUz": "Yakshanba kuni biz dam olamiz.",
+  "aspect": "ipf",
+  "pair": "отдохну́ть",
+  "forms": [
+   "отдыха́ю",
+   "отдыха́ешь",
+   "отдыха́ют"
+  ]
+ },
+ {
+  "id": "pomochj",
+  "ru": "помо́чь",
+  "uz": "yordam bermoq (bir marta)",
+  "partOfSpeech": "verb",
+  "topic": "routine",
+  "level": 1,
+  "emoji": "🤝",
+  "exampleRu": "Вы мо́жете мне помо́чь?",
+  "exampleUz": "Menga yordam bera olasizmi?",
+  "aspect": "pf",
+  "pair": "помога́ть",
+  "forms": [
+   "помогу́",
+   "помо́жешь",
+   "помо́гут"
+  ]
+ },
+ {
+  "id": "zabytj",
+  "ru": "забы́ть",
+  "uz": "unutmoq",
+  "partOfSpeech": "verb",
+  "topic": "routine",
+  "level": 1,
+  "emoji": "🫥",
+  "exampleRu": "Я {забы́л|забы́ла} его́ и́мя.",
+  "exampleUz": "Uning ismini unutib qo'ydim.",
+  "aspect": "pf",
+  "pair": "забыва́ть",
+  "forms": [
+   "забу́ду",
+   "забу́дешь",
+   "забу́дут"
+  ]
+ },
+ {
+  "id": "pomnitj",
+  "ru": "по́мнить",
+  "uz": "eslamoq, yodda tutmoq",
+  "partOfSpeech": "verb",
+  "topic": "routine",
+  "level": 1,
+  "emoji": "🐘",
+  "exampleRu": "Я по́мню вас, мы встреча́лись.",
+  "exampleUz": "Sizni eslayman, ko'rishganmiz.",
+  "aspect": "ipf",
+  "forms": [
+   "по́мню",
+   "по́мнишь",
+   "по́мнят"
+  ]
+ },
+ {
+  "id": "uchitj",
+  "ru": "учи́ть",
+  "uz": "o'rganmoq, yodlamoq; o'rgatmoq",
+  "partOfSpeech": "verb",
+  "topic": "routine",
+  "level": 1,
+  "emoji": "📚",
+  "exampleRu": "Я учу́ ру́сский ка́ждый день.",
+  "exampleUz": "Har kuni rus tilini o'rganaman.",
+  "aspect": "ipf",
+  "pair": "вы́учить",
+  "forms": [
+   "учу́",
+   "у́чишь",
+   "у́чат"
+  ]
+ },
+ {
+  "id": "uchitjsya",
+  "ru": "учи́ться",
+  "uz": "o'qimoq (o'quv yurtida)",
+  "partOfSpeech": "verb",
+  "topic": "routine",
+  "level": 1,
+  "emoji": "🎓",
+  "exampleRu": "Моя́ сестра́ у́чится в университе́те.",
+  "exampleUz": "Singlim universitetda o'qiydi.",
+  "aspect": "ipf",
+  "pair": "научи́ться",
+  "forms": [
+   "учу́сь",
+   "у́чишься",
+   "у́чатся"
+  ]
+ },
+ {
+  "id": "kazhdyy-denj",
+  "ru": "ка́ждый день",
+  "uz": "har kuni",
+  "partOfSpeech": "phrase",
+  "topic": "routine",
+  "level": 1,
+  "emoji": "📆",
+  "exampleRu": "Ка́ждый день одно́ и то же.",
+  "exampleUz": "Har kuni bir xil gap."
+ },
+ {
+  "id": "obychno",
+  "ru": "обы́чно",
+  "uz": "odatda",
+  "partOfSpeech": "adverb",
+  "topic": "routine",
+  "level": 1,
+  "emoji": "🔄",
+  "exampleRu": "Обы́чно я ложу́сь по́здно.",
+  "exampleUz": "Odatda kech yotaman."
+ },
+ {
+  "id": "inogda",
+  "ru": "иногда́",
+  "uz": "ba'zan",
+  "partOfSpeech": "adverb",
+  "topic": "routine",
+  "level": 1,
+  "emoji": "🎲",
+  "exampleRu": "Иногда́ мы у́жинаем в кафе́.",
+  "exampleUz": "Ba'zan kafeda kechki ovqat yeymiz."
+ },
+ {
+  "id": "vsegda",
+  "ru": "всегда́",
+  "uz": "doim",
+  "partOfSpeech": "adverb",
+  "topic": "routine",
+  "level": 1,
+  "emoji": "♾️",
+  "exampleRu": "Он всегда́ прихо́дит во́время.",
+  "exampleUz": "U doim vaqtida keladi."
+ },
+ {
+  "id": "chasto",
+  "ru": "ча́сто",
+  "uz": "tez-tez",
+  "partOfSpeech": "adverb",
+  "topic": "routine",
+  "level": 1,
+  "emoji": "🔁",
+  "exampleRu": "Мы ча́сто быва́ем в гора́х.",
+  "exampleUz": "Biz tez-tez tog'ga chiqib turamiz."
+ },
+ {
+  "id": "redko",
+  "ru": "ре́дко",
+  "uz": "kamdan-kam",
+  "partOfSpeech": "adverb",
+  "topic": "routine",
+  "level": 2,
+  "emoji": "🌵",
+  "exampleRu": "Я ре́дко смотрю́ телеви́зор.",
+  "exampleUz": "Televizorni kamdan-kam ko'raman."
+ },
+ {
+  "id": "nikogda",
+  "ru": "никогда́",
+  "uz": "hech qachon",
+  "partOfSpeech": "adverb",
+  "topic": "routine",
+  "level": 1,
+  "emoji": "🚫",
+  "exampleRu": "Я никогда́ не ем но́чью.",
+  "exampleUz": "Kechasi hech qachon ovqat yemayman.",
+  "note": "Fe'l oldida albatta «не» keladi: никогда не…"
+ },
+ {
+  "id": "opazdyvatj",
+  "ru": "опа́здывать",
+  "uz": "kechikmoq",
+  "partOfSpeech": "verb",
+  "topic": "routine",
+  "level": 2,
+  "emoji": "🏃",
+  "exampleRu": "Извини́те, я опа́здываю на де́сять мину́т.",
+  "exampleUz": "Kechirasiz, o'n daqiqaga kechikyapman.",
+  "aspect": "ipf",
+  "pair": "опозда́ть",
+  "forms": [
+   "опа́здываю",
+   "опа́здываешь",
+   "опа́здывают"
+  ]
+ },
+ {
+  "id": "uspetj",
+  "ru": "успе́ть",
+  "uz": "ulgurmoq",
+  "partOfSpeech": "verb",
+  "topic": "routine",
+  "level": 2,
+  "emoji": "🏁",
+  "exampleRu": "Я не успе́ю к пяти́.",
+  "exampleUz": "Beshgacha ulgurmayman.",
+  "aspect": "pf",
+  "pair": "успева́ть",
+  "forms": [
+   "успе́ю",
+   "успе́ешь",
+   "успе́ют"
+  ]
+ },
+ {
+  "id": "sobiratjsya",
+  "ru": "собира́ться",
+  "uz": "yig'ishtirinmoq; niyat qilmoq",
+  "partOfSpeech": "verb",
+  "topic": "routine",
+  "level": 2,
+  "emoji": "🎒",
+  "exampleRu": "Собира́йся, такси́ уже́ прие́хало.",
+  "exampleUz": "Tayyorlan, taksi kelib bo'ldi.",
+  "aspect": "ipf",
+  "pair": "собра́ться",
+  "forms": [
+   "собира́юсь",
+   "собира́ешься",
+   "собира́ются"
+  ]
+ },
+ {
+  "id": "poljzovatjsya",
+  "ru": "по́льзоваться",
+  "uz": "foydalanmoq",
+  "partOfSpeech": "verb",
+  "topic": "routine",
+  "level": 3,
+  "emoji": "🛠️",
+  "exampleRu": "Я ре́дко по́льзуюсь ли́фтом.",
+  "exampleUz": "Liftdan kamdan-kam foydalanaman.",
+  "aspect": "ipf",
+  "pair": "воспо́льзоваться",
+  "forms": [
+   "по́льзуюсь",
+   "по́льзуешься",
+   "по́льзуются"
+  ]
+ },
+ {
+  "id": "lozhitjsya",
+  "ru": "ложи́ться",
+  "uz": "yotmoq (o'rniga)",
+  "partOfSpeech": "verb",
+  "topic": "routine",
+  "level": 2,
+  "emoji": "🛏️",
+  "exampleRu": "Де́ти ложа́тся в де́вять.",
+  "exampleUz": "Bolalar to'qqizda yotishadi.",
+  "aspect": "ipf",
+  "pair": "лечь",
+  "forms": [
+   "ложу́сь",
+   "ложи́шься",
+   "ложа́тся"
+  ]
+ },
+ {
+  "id": "mytjsya",
+  "ru": "мы́ться",
+  "uz": "cho'milmoq, yuvinmoq",
+  "partOfSpeech": "verb",
+  "topic": "routine",
+  "level": 2,
+  "emoji": "🚿",
+  "exampleRu": "Он мо́ется уже́ полчаса́.",
+  "exampleUz": "U yarim soatdan beri cho'milyapti.",
+  "aspect": "ipf",
+  "pair": "помы́ться",
+  "forms": [
+   "мо́юсь",
+   "мо́ешься",
+   "мо́ются"
+  ]
+ },
+ {
+  "id": "britjsya",
+  "ru": "бри́ться",
+  "uz": "soqol olmoq",
+  "partOfSpeech": "verb",
+  "topic": "routine",
+  "level": 3,
+  "emoji": "🪒",
+  "exampleRu": "Па́па бре́ется ка́ждое у́тро.",
+  "exampleUz": "Dadam har kuni ertalab soqolini oladi.",
+  "aspect": "ipf",
+  "pair": "побри́ться",
+  "forms": [
+   "бре́юсь",
+   "бре́ешься",
+   "бре́ются"
+  ]
+ },
+ {
+  "id": "gulyatj",
+  "ru": "гуля́ть",
+  "uz": "sayr qilmoq",
+  "partOfSpeech": "verb",
+  "topic": "routine",
+  "level": 1,
+  "emoji": "🚶",
+  "exampleRu": "Ве́чером мы гуля́ем в па́рке.",
+  "exampleUz": "Kechqurun bog'da sayr qilamiz.",
+  "aspect": "ipf",
+  "pair": "погуля́ть",
+  "forms": [
+   "гуля́ю",
+   "гуля́ешь",
+   "гуля́ют"
+  ]
+ },
+ {
+  "id": "zanimatjsya",
+  "ru": "занима́ться",
+  "uz": "shug'ullanmoq",
+  "partOfSpeech": "verb",
+  "topic": "routine",
+  "level": 2,
+  "emoji": "🏋️",
+  "exampleRu": "Я занима́юсь спо́ртом по утра́м.",
+  "exampleUz": "Ertalablari sport bilan shug'ullanaman.",
+  "aspect": "ipf",
+  "pair": "заня́ться",
+  "forms": [
+   "занима́юсь",
+   "занима́ешься",
+   "занима́ются"
+  ]
+ },
+ {
+  "id": "privychka",
+  "ru": "привы́чка",
+  "uz": "odat",
+  "partOfSpeech": "noun",
+  "topic": "routine",
+  "level": 3,
+  "emoji": "🔄",
+  "exampleRu": "Э́то про́сто плоха́я привы́чка.",
+  "exampleUz": "Bu shunchaki yomon odat.",
+  "gender": "f",
+  "cases": [
+   "привы́чки",
+   "привы́чке",
+   "привы́чку",
+   "привы́чкой",
+   "привы́чке"
+  ]
+ },
+ {
+  "id": "privyknutj",
+  "ru": "привы́кнуть",
+  "uz": "ko'nikmoq",
+  "partOfSpeech": "verb",
+  "topic": "routine",
+  "level": 3,
+  "emoji": "🐣",
+  "exampleRu": "Я уже́ {привы́к|привы́кла} к хо́лоду.",
+  "exampleUz": "Sovuqqa allaqachon ko'nikdim.",
+  "aspect": "pf",
+  "pair": "привыка́ть",
+  "forms": [
+   "привы́кну",
+   "привы́кнешь",
+   "привы́кнут"
+  ],
+  "also": [
+   "привык",
+   "привыкла"
+  ]
+ },
+ {
+  "id": "vysypatjsya",
+  "ru": "высыпа́ться",
+  "uz": "uyquga to'ymoq",
+  "partOfSpeech": "verb",
+  "topic": "routine",
+  "level": 3,
+  "emoji": "💤",
+  "exampleRu": "Я совсе́м не высыпа́юсь.",
+  "exampleUz": "Uyquga umuman to'ymayapman.",
+  "aspect": "ipf",
+  "pair": "вы́спаться",
+  "forms": [
+   "высыпа́юсь",
+   "высыпа́ешься",
+   "высыпа́ются"
+  ]
+ },
+ {
+  "id": "toropitjsya",
+  "ru": "торопи́ться",
+  "uz": "shoshilmoq",
+  "partOfSpeech": "verb",
+  "topic": "routine",
+  "level": 2,
+  "emoji": "💨",
+  "exampleRu": "Не торопи́тесь, вре́мя есть.",
+  "exampleUz": "Shoshilmang, vaqt bor.",
+  "aspect": "ipf",
+  "pair": "поторопи́ться",
+  "forms": [
+   "тороплю́сь",
+   "торо́пишься",
+   "торо́пятся"
+  ]
+ },
+ {
+  "id": "zasnutj",
+  "ru": "засну́ть",
+  "uz": "uxlab qolmoq",
+  "partOfSpeech": "verb",
+  "topic": "routine",
+  "level": 3,
+  "emoji": "🌙",
+  "exampleRu": "Я до́лго не {мог|могла́} засну́ть.",
+  "exampleUz": "Uzoq vaqt uxlay olmadim.",
+  "aspect": "pf",
+  "pair": "засыпа́ть",
+  "forms": [
+   "засну́",
+   "заснёшь",
+   "засну́т"
+  ]
+ }
+]

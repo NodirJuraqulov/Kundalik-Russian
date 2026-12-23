@@ -8,7 +8,7 @@ import { progress } from '../../core/session/runner'
 import { TOPICS } from '../../content/meta'
 import { useDerived } from '../../stores/derived'
 import { useSession } from '../../stores/session'
-import { useSettings, type DailyGoal } from '../../stores/settings'
+import { useSettings, type DailyGoal, type SpeakerGenderSetting } from '../../stores/settings'
 import { AudioButton } from '../../ui/AudioButton'
 import { Button } from '../../ui/Button'
 import { Card, Pill, SectionTitle } from '../../ui/Card'
@@ -22,6 +22,7 @@ import { currentLessonState } from '../learn/courseState'
 import { suggestedMode } from '../session/launch'
 import { useStart } from '../session/useStart'
 import { useDailyContent } from './useDailyContent'
+import { Ru } from '../../ui/Ru'
 
 const GREETING = (h: number) => (h < 5 ? 'Xayrli tun' : h < 11 ? 'Xayrli tong' : h < 17 ? 'Xayrli kun' : 'Xayrli kech')
 
@@ -129,14 +130,12 @@ export default function TodayPage() {
             <Card className="card-grain overflow-hidden p-5 sm:p-6">
               <div className="mb-3 flex items-center justify-between">
                 <Pill tone="brand"><Sparkles className="size-3.5" aria-hidden /> Kun iborasi</Pill>
-                <AudioButton text={daily.phrase.en} withSlow size="sm" />
+                <AudioButton text={daily.phrase.ru} withSlow size="sm" />
               </div>
-              <p className="font-display text-[1.75rem] font-extrabold leading-tight sm:text-[2rem]" lang="en">
-                {daily.phrase.en}
-              </p>
+              <p className="font-display text-[1.75rem] font-extrabold leading-tight sm:text-[2rem]" lang="ru"><Ru>{daily.phrase.ru}</Ru></p>
               <p className="mt-1 text-lg font-bold text-brand-ink">{daily.phrase.uz}</p>
               <div className="mt-4 rounded-[16px] bg-surface/80 p-4">
-                <p className="font-semibold" lang="en">{daily.phrase.example}</p>
+                <p className="font-semibold" lang="ru"><Ru>{daily.phrase.example}</Ru></p>
                 <p className="text-ink-2">{daily.phrase.exampleUz}</p>
               </div>
             </Card>
@@ -149,12 +148,12 @@ export default function TodayPage() {
                 <div className="flex items-center gap-3">
                   <span className="text-4xl" aria-hidden>{daily.word.emoji}</span>
                   <div className="min-w-0 flex-1">
-                    <p className="text-xl font-extrabold" lang="en">{daily.word.en}</p>
+                    <p className="text-xl font-extrabold" lang="ru"><Ru>{daily.word.ru}</Ru></p>
                     <p className="text-ink-2">{daily.word.uz}</p>
                   </div>
-                  <AudioButton text={daily.word.en} size="sm" />
+                  <AudioButton text={daily.word.ru} size="sm" />
                 </div>
-                <p className="mt-3 text-[0.9375rem] font-semibold" lang="en">{daily.word.exampleEn}</p>
+                <p className="mt-3 text-[0.9375rem] font-semibold" lang="ru"><Ru>{daily.word.exampleRu}</Ru></p>
                 <p className="text-sm text-ink-2">{daily.word.exampleUz}</p>
               </Card>
             )}
@@ -225,7 +224,7 @@ export default function TodayPage() {
                 <span className="text-lg" aria-hidden>🗣️</span>
               </Ring>
             </div>
-            <p className="mt-2 text-sm text-ink-2">O‘rganilgan {d.stats.learnedWords} so‘z oddiy suhbatdagi so‘zlarning taxminan shuncha qismini qoplaydi.</p>
+            <p className="mt-2 text-sm text-ink-2">O‘rganilgan {d.stats.learnedWords} so‘z oddiy suhbatdagi so‘zlarning taxminan shuncha qismini qoplaydi. Bu — taxminan: rus tilida so‘z shakllari ko‘p.</p>
           </Card>
         </aside>
       </div>
@@ -238,26 +237,40 @@ export default function TodayPage() {
 function Onboarding({ open }: { open: boolean }) {
   const set = useSettings((s) => s.set)
   const [goal, setGoal] = useState<DailyGoal>(10)
+  const [gender, setGender] = useState<SpeakerGenderSetting>('m')
+  const finish = () => set({ onboarded: true, dailyGoal: goal, gender })
   return (
     <Sheet
       open={open}
-      onClose={() => set({ onboarded: true, dailyGoal: goal })}
+      onClose={finish}
       title="Xush kelibsiz!"
       footer={
-        <Button block size="lg" onClick={() => set({ onboarded: true, dailyGoal: goal })}>
+        <Button block size="lg" onClick={finish}>
           Boshladik
         </Button>
       }
     >
       <div className="space-y-4">
         <p className="text-ink-2">
-          Bu ilova inglizchangizni <b className="text-ink">kundalik hayot</b> uchun qayta jonlantiradi: eng kerakli 1000 so‘z, tayyor gap andozalari, ovoz chiqarib gapirish va filmlardagi kabi suhbatlar.
+          Ruschani tushunasiz, lekin gapirishga so‘z topilmaydimi? Bu ilova <b className="text-ink">kundalik hayot</b> uchun: eng kerakli 1000 so‘z, tayyor gap andozalari, ovoz chiqarib gapirish va filmlardagi kabi suhbatlar.
         </p>
         <ul className="space-y-2 text-[0.9375rem]">
           <li>⚡ <b>Tezkor</b> — 3–5 daqiqa, navbatda yoki choy ustida</li>
           <li>☕ <b>Tanaffus</b> — 10–15 daqiqa, yangi so‘zlar va gaplar</li>
           <li>🛋️ <b>Uyda</b> — 25–30 daqiqa, gapirish va kino sahnasi</li>
         </ul>
+        <div>
+          <p className="mb-2 font-bold">O‘zingiz haqingizda gapirganda: «Я был» yoki «Я была»?</p>
+          <Segmented<SpeakerGenderSetting>
+            label="Я был yoki Я была"
+            value={gender}
+            onChange={setGender}
+            options={[
+              { value: 'm', label: 'Я был' },
+              { value: 'f', label: 'Я была' },
+            ]}
+          />
+        </div>
         <div>
           <p className="mb-2 font-bold">Kuniga qancha vaqt ajratasiz?</p>
           <Segmented

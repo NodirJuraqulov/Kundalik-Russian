@@ -5,11 +5,11 @@ import { buildBackup, backupFileName, BackupError, parseBackup } from '../../dat
 import { wipeAll } from '../../data/db'
 import { isSyncConfigured } from '../../data/sync/config'
 import { disableReminder, enableReminder, reminderSupport } from '../../services/reminder'
-import { englishVoices, waitForVoices, type VoiceInfo } from '../../services/speech'
+import { russianVoices, waitForVoices, type VoiceInfo } from '../../services/speech'
 import { useSpeak } from '../../hooks/useSpeak'
 import { useProgress } from '../../stores/progress'
 import { useSession } from '../../stores/session'
-import { DEFAULT_SETTINGS, settingsSnapshot, useSettings, type DailyGoal, type Theme } from '../../stores/settings'
+import { DEFAULT_SETTINGS, settingsSnapshot, useSettings, type DailyGoal, type SpeakerGenderSetting, type Theme } from '../../stores/settings'
 import { useSync } from '../../stores/sync'
 import { toast } from '../../stores/ui'
 import { resetSeenAchievements } from '../../app/achievements'
@@ -51,7 +51,7 @@ export default function SettingsPage() {
   const support = reminderSupport()
 
   useEffect(() => {
-    void waitForVoices().then(() => setVoices(englishVoices()))
+    void waitForVoices().then(() => setVoices(russianVoices()))
   }, [])
 
   const exportData = () => {
@@ -145,6 +145,22 @@ export default function SettingsPage() {
           <Switch checked={s.haptics} onChange={(v) => s.set({ haptics: v })} label="Tebranish" description="Telefonda yengil tebranish (qo‘llasa)" />
         </Section>
 
+        <Section title="Rus tili">
+          <Row label="O‘zingiz haqingizda gapirganda" hint="Misollar shu shaklda ko‘rsatiladi. Javobda ikkala shakl ham qabul qilinadi.">
+            <Segmented<SpeakerGenderSetting>
+              label="Я был yoki Я была"
+              value={s.gender}
+              onChange={(gender) => s.set({ gender })}
+              options={[
+                { value: 'm', label: 'Я был' },
+                { value: 'f', label: 'Я была' },
+              ]}
+            />
+          </Row>
+          <Switch checked={s.stressMarks} onChange={(v) => s.set({ stressMarks: v })} label="Urg‘u belgilari" description="Masalan: молоко́. To‘g‘ri talaffuz uchun foydali" />
+          <Switch checked={s.cyrKeyboard} onChange={(v) => s.set({ cyrKeyboard: v })} label="Ekrandagi kirill klaviaturasi" description="O‘chirilsa, telefon klaviaturasi ishlatiladi" />
+        </Section>
+
         <Section title="Talaffuz">
           <Row label="Nutq tezligi">
             <Segmented
@@ -157,7 +173,7 @@ export default function SettingsPage() {
               ]}
             />
           </Row>
-          <Row label="Ovoz" hint={voices.length ? 'Eng tabiiy ovozlar yuqorida.' : 'Inglizcha ovoz topilmadi — qurilma sozlamalaridan yuklab oling.'}>
+          <Row label="Ovoz" hint={voices.length ? 'Eng tabiiy ovozlar yuqorida.' : 'Ruscha ovoz topilmadi — qurilma sozlamalaridan yuklab oling.'}>
             <div className="flex gap-2">
               <select
                 aria-label="Ovozni tanlash"
@@ -172,7 +188,7 @@ export default function SettingsPage() {
                   </option>
                 ))}
               </select>
-              <Button variant="soft" onClick={() => say('Hello! Nice to meet you. How are you doing today?')}>
+              <Button variant="soft" onClick={() => say('Здравствуйте! Рад{|а} вас видеть. Как у вас дела?')}>
                 Sinash
               </Button>
             </div>
@@ -224,7 +240,7 @@ export default function SettingsPage() {
           </div>
         </Section>
 
-        <p className="text-center text-sm text-ink-3">Kundalik Ingliz · v{__APP_VERSION__} · ma’lumotlaringiz faqat sizda</p>
+        <p className="text-center text-sm text-ink-3">Kundalik Rus · v{__APP_VERSION__} · ma’lumotlaringiz faqat sizda</p>
       </div>
 
       <Sheet

@@ -4,7 +4,9 @@ import { Crown, Sparkles, Swords } from 'lucide-react'
 import { TOPICS } from '../../content/meta'
 import { TOPIC_IDS, type TopicId } from '../../content/types'
 import { BOSS_PASS } from '../../core/session/build'
+import { stripStress } from '../../core/text'
 import { cardStage, isLearned, type CardStage } from '../../core/srs'
+import { useRu } from '../../hooks/useRu'
 import { course, useContent } from '../../stores/content'
 import { useDerived } from '../../stores/derived'
 import { knowWord } from '../../stores/progress'
@@ -18,6 +20,7 @@ import { Ring } from '../../ui/Progress'
 import { Segmented } from '../../ui/Switch'
 import { useStart } from '../session/useStart'
 import { STAGE_DOT, topicMastery } from './courseState'
+import { Ru } from '../../ui/Ru'
 
 const BOSS_MIN = 10
 type Filter = 'all' | CardStage
@@ -32,6 +35,7 @@ function TopicView({ topic }: { topic: TopicId }) {
   const d = useDerived()
   const words = useContent((s) => s.words)
   const { start, busy } = useStart()
+  const ru = useRu()
   const [filter, setFilter] = useState<Filter>('all')
   const t = TOPICS[topic]
   const m = topicMastery(d, topic)
@@ -109,7 +113,7 @@ function TopicView({ topic }: { topic: TopicId }) {
                 <>
                   <span className="text-2xl" aria-hidden>{w.emoji}</span>
                   <div className="min-w-0 flex-1">
-                    <p className="font-bold" lang="en">{w.en}</p>
+                    <p className="font-bold" lang="ru"><Ru>{w.ru}</Ru></p>
                     <p className="truncate text-sm text-ink-2">{w.uz}</p>
                   </div>
                   {!card && (
@@ -119,14 +123,14 @@ function TopicView({ topic }: { topic: TopicId }) {
                       icon={<Sparkles />}
                       onClick={() => {
                         knowWord(id)
-                        toast(`“${w.en}” — bilasiz! 3 hafta ichida bir marta tekshiramiz.`, 'success')
+                        toast(`“${stripStress(ru(w.ru))}” — bilasiz! 3 hafta ichida bir marta tekshiramiz.`, 'success')
                       }}
                     >
                       <span className="hidden sm:inline">Bilaman</span>
-                      <span className="sr-only sm:hidden">Bilaman: {w.en}</span>
+                      <span className="sr-only sm:hidden">Bilaman: {stripStress(ru(w.ru))}</span>
                     </Button>
                   )}
-                  <AudioButton text={w.en} size="sm" />
+                  <AudioButton text={w.ru} size="sm" />
                 </>
               ) : (
                 <span className="h-5 flex-1 animate-pulse rounded bg-surface-2" />

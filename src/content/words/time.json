@@ -1,0 +1,786 @@
+[
+ {
+  "id": "vremya",
+  "ru": "вре́мя",
+  "uz": "vaqt",
+  "partOfSpeech": "noun",
+  "topic": "time",
+  "level": 1,
+  "emoji": "⌛",
+  "exampleRu": "У вас есть свобо́дное вре́мя?",
+  "exampleUz": "Bo'sh vaqtingiz bormi?",
+  "gender": "n",
+  "cases": [
+   "вре́мени",
+   "вре́мени",
+   "вре́мя",
+   "вре́менем",
+   "вре́мени"
+  ],
+  "plural": "времена́",
+  "genitive": "вре́мени"
+ },
+ {
+  "id": "segodnya",
+  "ru": "сего́дня",
+  "uz": "bugun",
+  "partOfSpeech": "adverb",
+  "topic": "time",
+  "level": 1,
+  "emoji": "📅",
+  "exampleRu": "Сего́дня я рабо́таю дома́.",
+  "exampleUz": "Bugun uyda ishlayman.",
+  "note": "«Сегодня» — «sevodnya» deb o'qiladi."
+ },
+ {
+  "id": "zavtra",
+  "ru": "за́втра",
+  "uz": "ertaga",
+  "partOfSpeech": "adverb",
+  "topic": "time",
+  "level": 1,
+  "emoji": "➡️",
+  "exampleRu": "За́втра у меня́ выходно́й.",
+  "exampleUz": "Ertaga dam olish kunim."
+ },
+ {
+  "id": "vchera",
+  "ru": "вчера́",
+  "uz": "kecha",
+  "partOfSpeech": "adverb",
+  "topic": "time",
+  "level": 1,
+  "emoji": "⬅️",
+  "exampleRu": "Вчера́ мы бы́ли в гостя́х.",
+  "exampleUz": "Kecha mehmonda edik."
+ },
+ {
+  "id": "denj",
+  "ru": "день",
+  "uz": "kun; kunduzi",
+  "partOfSpeech": "noun",
+  "topic": "time",
+  "level": 1,
+  "emoji": "☀️",
+  "exampleRu": "Како́й сего́дня день?",
+  "exampleUz": "Bugun qanday kun?",
+  "gender": "m",
+  "cases": [
+   "дня",
+   "дню",
+   "день",
+   "днём",
+   "дне"
+  ],
+  "plural": "дни",
+  "genitive": "дня"
+ },
+ {
+  "id": "utro",
+  "ru": "у́тро",
+  "uz": "ertalab, tong",
+  "partOfSpeech": "noun",
+  "topic": "time",
+  "level": 1,
+  "emoji": "🌅",
+  "exampleRu": "До́брое у́тро! Как спало́сь?",
+  "exampleUz": "Xayrli tong! Yaxshi uxladingizmi?",
+  "gender": "n",
+  "cases": [
+   "у́тра",
+   "у́тру",
+   "у́тро",
+   "у́тром",
+   "у́тре"
+  ]
+ },
+ {
+  "id": "vecher",
+  "ru": "ве́чер",
+  "uz": "kechqurun, oqshom",
+  "partOfSpeech": "noun",
+  "topic": "time",
+  "level": 1,
+  "emoji": "🌇",
+  "exampleRu": "До́брый ве́чер, проходи́те.",
+  "exampleUz": "Xayrli kech, kiring.",
+  "gender": "m",
+  "cases": [
+   "ве́чера",
+   "ве́черу",
+   "ве́чер",
+   "ве́чером",
+   "ве́чере"
+  ],
+  "plural": "вечера́"
+ },
+ {
+  "id": "nochj",
+  "ru": "ночь",
+  "uz": "tun",
+  "partOfSpeech": "noun",
+  "topic": "time",
+  "level": 1,
+  "emoji": "🌃",
+  "exampleRu": "Споко́йной но́чи, до за́втра.",
+  "exampleUz": "Xayrli tun, ertagacha.",
+  "gender": "f",
+  "cases": [
+   "но́чи",
+   "но́чи",
+   "ночь",
+   "но́чью",
+   "но́чи"
+  ]
+ },
+ {
+  "id": "chas",
+  "ru": "час",
+  "uz": "soat (60 daqiqa)",
+  "partOfSpeech": "noun",
+  "topic": "time",
+  "level": 1,
+  "emoji": "🕐",
+  "exampleRu": "Я жду уже́ це́лый час.",
+  "exampleUz": "Bir soatdan beri kutyapman.",
+  "gender": "m",
+  "cases": [
+   "ча́са",
+   "ча́су",
+   "час",
+   "ча́сом",
+   "часу́"
+  ]
+ },
+ {
+  "id": "minuta",
+  "ru": "мину́та",
+  "uz": "daqiqa",
+  "partOfSpeech": "noun",
+  "topic": "time",
+  "level": 1,
+  "emoji": "⏱️",
+  "exampleRu": "Подожди́те пять мину́т.",
+  "exampleUz": "Besh daqiqa kutib turing.",
+  "gender": "f",
+  "cases": [
+   "мину́ты",
+   "мину́те",
+   "мину́ту",
+   "мину́той",
+   "мину́те"
+  ]
+ },
+ {
+  "id": "nedelya",
+  "ru": "неде́ля",
+  "uz": "hafta",
+  "partOfSpeech": "noun",
+  "topic": "time",
+  "level": 1,
+  "emoji": "🗓️",
+  "exampleRu": "Че́рез неде́лю у нас о́тпуск.",
+  "exampleUz": "Bir haftadan keyin ta'tilimiz bor.",
+  "gender": "f",
+  "cases": [
+   "неде́ли",
+   "неде́ле",
+   "неде́лю",
+   "неде́лей",
+   "неде́ле"
+  ]
+ },
+ {
+  "id": "mesyats",
+  "ru": "ме́сяц",
+  "uz": "oy",
+  "partOfSpeech": "noun",
+  "topic": "time",
+  "level": 1,
+  "emoji": "📆",
+  "exampleRu": "Они́ прие́дут в сле́дующем ме́сяце.",
+  "exampleUz": "Ular kelasi oyda kelishadi.",
+  "gender": "m",
+  "cases": [
+   "ме́сяца",
+   "ме́сяцу",
+   "ме́сяц",
+   "ме́сяцем",
+   "ме́сяце"
+  ]
+ },
+ {
+  "id": "god",
+  "ru": "год",
+  "uz": "yil",
+  "partOfSpeech": "noun",
+  "topic": "time",
+  "level": 1,
+  "emoji": "🎆",
+  "exampleRu": "Мы перее́хали в э́том году́.",
+  "exampleUz": "Biz shu yili ko'chib keldik.",
+  "gender": "m",
+  "cases": [
+   "го́да",
+   "го́ду",
+   "год",
+   "го́дом",
+   "году́"
+  ],
+  "plural": "лета́",
+  "also": [
+   "году",
+   "лет"
+  ],
+  "note": "pl=го'ды"
+ },
+ {
+  "id": "ponedeljnik",
+  "ru": "понеде́льник",
+  "uz": "dushanba",
+  "partOfSpeech": "noun",
+  "topic": "time",
+  "level": 1,
+  "emoji": "1️⃣",
+  "exampleRu": "В понеде́льник я о́чень {за́нят|занята́}.",
+  "exampleUz": "Dushanba kuni juda bandman.",
+  "gender": "m",
+  "cases": [
+   "понеде́льника",
+   "понеде́льнику",
+   "понеде́льник",
+   "понеде́льником",
+   "понеде́льнике"
+  ]
+ },
+ {
+  "id": "vtornik",
+  "ru": "вто́рник",
+  "uz": "seshanba",
+  "partOfSpeech": "noun",
+  "topic": "time",
+  "level": 1,
+  "emoji": "2️⃣",
+  "exampleRu": "Встре́ча перенесена́ на вто́рник.",
+  "exampleUz": "Uchrashuv seshanbaga ko'chirildi.",
+  "gender": "m",
+  "cases": [
+   "вто́рника",
+   "вто́рнику",
+   "вто́рник",
+   "вто́рником",
+   "вто́рнике"
+  ]
+ },
+ {
+  "id": "sreda",
+  "ru": "среда́",
+  "uz": "chorshanba",
+  "partOfSpeech": "noun",
+  "topic": "time",
+  "level": 1,
+  "emoji": "3️⃣",
+  "exampleRu": "В среду́ магази́н закры́т.",
+  "exampleUz": "Chorshanba kuni do'kon yopiq.",
+  "gender": "f",
+  "cases": [
+   "среды́",
+   "среде́",
+   "среду́",
+   "средо́й",
+   "среде́"
+  ]
+ },
+ {
+  "id": "chetverg",
+  "ru": "четве́рг",
+  "uz": "payshanba",
+  "partOfSpeech": "noun",
+  "topic": "time",
+  "level": 1,
+  "emoji": "4️⃣",
+  "exampleRu": "В четве́рг мы гото́вим плов.",
+  "exampleUz": "Payshanba kuni osh qilamiz.",
+  "gender": "m",
+  "cases": [
+   "четверга́",
+   "четвергу́",
+   "четве́рг",
+   "четверго́м",
+   "четверге́"
+  ]
+ },
+ {
+  "id": "pyatnitsa",
+  "ru": "пя́тница",
+  "uz": "juma",
+  "partOfSpeech": "noun",
+  "topic": "time",
+  "level": 1,
+  "emoji": "5️⃣",
+  "exampleRu": "Дава́йте встре́тимся в пя́тницу.",
+  "exampleUz": "Kelinglar, juma kuni uchrashamiz.",
+  "gender": "f",
+  "cases": [
+   "пя́тницы",
+   "пя́тнице",
+   "пя́тницу",
+   "пя́тницей",
+   "пя́тнице"
+  ]
+ },
+ {
+  "id": "subbota",
+  "ru": "суббо́та",
+  "uz": "shanba",
+  "partOfSpeech": "noun",
+  "topic": "time",
+  "level": 1,
+  "emoji": "6️⃣",
+  "exampleRu": "В суббо́ту идём на база́р.",
+  "exampleUz": "Shanba kuni bozorga boramiz.",
+  "gender": "f",
+  "cases": [
+   "суббо́ты",
+   "суббо́те",
+   "суббо́ту",
+   "суббо́той",
+   "суббо́те"
+  ]
+ },
+ {
+  "id": "voskresenje",
+  "ru": "воскресе́нье",
+  "uz": "yakshanba",
+  "partOfSpeech": "noun",
+  "topic": "time",
+  "level": 1,
+  "emoji": "7️⃣",
+  "exampleRu": "В воскресе́нье все дома́.",
+  "exampleUz": "Yakshanba kuni hamma uyda.",
+  "gender": "n",
+  "cases": [
+   "воскресе́нья",
+   "воскресе́нью",
+   "воскресе́нье",
+   "воскресе́ньем",
+   "воскресе́нье"
+  ]
+ },
+ {
+  "id": "potom",
+  "ru": "пото́м",
+  "uz": "keyin",
+  "partOfSpeech": "adverb",
+  "topic": "time",
+  "level": 1,
+  "emoji": "⏭️",
+  "exampleRu": "Снача́ла поеди́м, пото́м поговори́м.",
+  "exampleUz": "Avval ovqatlanamiz, keyin gaplashamiz."
+ },
+ {
+  "id": "snachala",
+  "ru": "снача́ла",
+  "uz": "avval, dastlab",
+  "partOfSpeech": "adverb",
+  "topic": "time",
+  "level": 1,
+  "emoji": "🥇",
+  "exampleRu": "Снача́ла помо́йте ру́ки.",
+  "exampleUz": "Avval qo'lingizni yuving."
+ },
+ {
+  "id": "skoro",
+  "ru": "ско́ро",
+  "uz": "tez orada",
+  "partOfSpeech": "adverb",
+  "topic": "time",
+  "level": 1,
+  "emoji": "🔜",
+  "exampleRu": "Авто́бус ско́ро придёт.",
+  "exampleUz": "Avtobus tez orada keladi."
+ },
+ {
+  "id": "pozdno",
+  "ru": "по́здно",
+  "uz": "kech",
+  "partOfSpeech": "adverb",
+  "topic": "time",
+  "level": 1,
+  "emoji": "🌙",
+  "exampleRu": "Уже́ по́здно, пое́дем домо́й.",
+  "exampleUz": "Kech bo'ldi, uyga ketaylik."
+ },
+ {
+  "id": "rano",
+  "ru": "ра́но",
+  "uz": "erta",
+  "partOfSpeech": "adverb",
+  "topic": "time",
+  "level": 1,
+  "emoji": "🐓",
+  "exampleRu": "За́втра мне ра́но встава́ть.",
+  "exampleUz": "Ertaga erta turishim kerak."
+ },
+ {
+  "id": "vykhodnoy",
+  "ru": "выходно́й",
+  "uz": "dam olish kuni",
+  "partOfSpeech": "noun",
+  "topic": "time",
+  "level": 1,
+  "emoji": "🏖️",
+  "exampleRu": "На выходны́х мы е́дем к роди́телям.",
+  "exampleUz": "Dam olish kunlari ota-onamnikiga boramiz.",
+  "gender": "m",
+  "cases": [
+   "выходно́го",
+   "выходно́му",
+   "выходно́й",
+   "выходны́м",
+   "выходно́м"
+  ],
+  "genitive": "выходно́го",
+  "also": [
+   "выходных"
+  ]
+ },
+ {
+  "id": "prazdnik",
+  "ru": "пра́здник",
+  "uz": "bayram",
+  "partOfSpeech": "noun",
+  "topic": "time",
+  "level": 1,
+  "emoji": "🎉",
+  "exampleRu": "С пра́здником вас!",
+  "exampleUz": "Bayramingiz bilan!",
+  "gender": "m",
+  "cases": [
+   "пра́здника",
+   "пра́зднику",
+   "пра́здник",
+   "пра́здником",
+   "пра́зднике"
+  ]
+ },
+ {
+  "id": "polovina",
+  "ru": "полови́на",
+  "uz": "yarim, yarmi",
+  "partOfSpeech": "noun",
+  "topic": "time",
+  "level": 1,
+  "emoji": "🌗",
+  "exampleRu": "Встреча́емся в полови́не седьмо́го.",
+  "exampleUz": "Olti yarimda uchrashamiz.",
+  "gender": "f",
+  "cases": [
+   "полови́ны",
+   "полови́не",
+   "полови́ну",
+   "полови́ной",
+   "полови́не"
+  ],
+  "note": "половина седьмого = 6:30 (yettinchi soatning yarmi)."
+ },
+ {
+  "id": "cherez",
+  "ru": "че́рез",
+  "uz": "...dan keyin; orqali",
+  "partOfSpeech": "preposition",
+  "topic": "time",
+  "level": 1,
+  "emoji": "⏩",
+  "exampleRu": "Я бу́ду че́рез де́сять мину́т.",
+  "exampleUz": "O'n daqiqadan keyin boraman."
+ },
+ {
+  "id": "nazad",
+  "ru": "наза́д",
+  "uz": "oldin, avval; orqaga",
+  "partOfSpeech": "adverb",
+  "topic": "time",
+  "level": 1,
+  "emoji": "⏪",
+  "exampleRu": "Он ушёл час наза́д.",
+  "exampleUz": "U bir soat oldin ketdi."
+ },
+ {
+  "id": "davno",
+  "ru": "давно́",
+  "uz": "ancha oldin, anchadan beri",
+  "partOfSpeech": "adverb",
+  "topic": "time",
+  "level": 1,
+  "emoji": "🕰️",
+  "exampleRu": "Мы давно́ не ви́делись!",
+  "exampleUz": "Ko'rishmaganimizga ancha bo'ldi!"
+ },
+ {
+  "id": "nedavno",
+  "ru": "неда́вно",
+  "uz": "yaqinda",
+  "partOfSpeech": "adverb",
+  "topic": "time",
+  "level": 2,
+  "emoji": "🆕",
+  "exampleRu": "Я неда́вно {на́чал|начала́} здесь рабо́тать.",
+  "exampleUz": "Bu yerda yaqinda ish boshladim."
+ },
+ {
+  "id": "vovremya",
+  "ru": "во́время",
+  "uz": "o'z vaqtida",
+  "partOfSpeech": "adverb",
+  "topic": "time",
+  "level": 2,
+  "emoji": "🎯",
+  "exampleRu": "По́езд пришёл во́время.",
+  "exampleUz": "Poyezd o'z vaqtida keldi."
+ },
+ {
+  "id": "nedelyu-nazad",
+  "ru": "неде́лю наза́д",
+  "uz": "bir hafta oldin",
+  "partOfSpeech": "phrase",
+  "topic": "time",
+  "level": 2,
+  "emoji": "🗓️",
+  "exampleRu": "Мы звони́ли вам неде́лю наза́д.",
+  "exampleUz": "Sizga bir hafta oldin qo'ng'iroq qilgandik."
+ },
+ {
+  "id": "do",
+  "ru": "до",
+  "uz": "...gacha",
+  "partOfSpeech": "preposition",
+  "topic": "time",
+  "level": 1,
+  "emoji": "⛔",
+  "exampleRu": "Магази́н рабо́тает до десяти́.",
+  "exampleUz": "Do'kon o'ngacha ishlaydi."
+ },
+ {
+  "id": "posle",
+  "ru": "по́сле",
+  "uz": "...dan keyin",
+  "partOfSpeech": "preposition",
+  "topic": "time",
+  "level": 1,
+  "emoji": "⤵️",
+  "exampleRu": "По́сле рабо́ты зайду́ к тебе́.",
+  "exampleUz": "Ishdan keyin senikiga kiraman."
+ },
+ {
+  "id": "pered",
+  "ru": "пе́ред",
+  "uz": "...dan oldin; oldida",
+  "partOfSpeech": "preposition",
+  "topic": "time",
+  "level": 2,
+  "emoji": "🔙",
+  "exampleRu": "Позвони́те мне пе́ред вы́ходом.",
+  "exampleUz": "Chiqishdan oldin menga qo'ng'iroq qiling."
+ },
+ {
+  "id": "zima",
+  "ru": "зима́",
+  "uz": "qish",
+  "partOfSpeech": "noun",
+  "topic": "time",
+  "level": 1,
+  "emoji": "❄️",
+  "exampleRu": "Зима́ в э́том году́ тёплая.",
+  "exampleUz": "Bu yil qish iliq.",
+  "gender": "f",
+  "cases": [
+   "зимы́",
+   "зиме́",
+   "зи́му",
+   "зимо́й",
+   "зиме́"
+  ]
+ },
+ {
+  "id": "vesna",
+  "ru": "весна́",
+  "uz": "bahor",
+  "partOfSpeech": "noun",
+  "topic": "time",
+  "level": 1,
+  "emoji": "🌷",
+  "exampleRu": "Весна́ в Ташке́нте о́чень краси́вая.",
+  "exampleUz": "Toshkentda bahor juda go'zal.",
+  "gender": "f",
+  "cases": [
+   "весны́",
+   "весне́",
+   "весну́",
+   "весно́й",
+   "весне́"
+  ],
+  "plural": "вёсны"
+ },
+ {
+  "id": "leto",
+  "ru": "ле́то",
+  "uz": "yoz",
+  "partOfSpeech": "noun",
+  "topic": "time",
+  "level": 1,
+  "emoji": "🌞",
+  "exampleRu": "Ле́то у нас жа́ркое.",
+  "exampleUz": "Yozimiz issiq.",
+  "gender": "n",
+  "cases": [
+   "ле́та",
+   "ле́ту",
+   "ле́то",
+   "ле́том",
+   "ле́те"
+  ]
+ },
+ {
+  "id": "osenj",
+  "ru": "о́сень",
+  "uz": "kuz",
+  "partOfSpeech": "noun",
+  "topic": "time",
+  "level": 1,
+  "emoji": "🍂",
+  "exampleRu": "О́сень — лу́чшее вре́мя для пое́здок.",
+  "exampleUz": "Kuz — sayohat uchun eng yaxshi payt.",
+  "gender": "f",
+  "cases": [
+   "о́сени",
+   "о́сени",
+   "о́сень",
+   "о́сенью",
+   "о́сени"
+  ]
+ },
+ {
+  "id": "rabochiy-denj",
+  "ru": "рабо́чий день",
+  "uz": "ish kuni",
+  "partOfSpeech": "phrase",
+  "topic": "time",
+  "level": 2,
+  "emoji": "🏢",
+  "exampleRu": "Рабо́чий день конча́ется в шесть.",
+  "exampleUz": "Ish kuni oltida tugaydi."
+ },
+ {
+  "id": "srok",
+  "ru": "срок",
+  "uz": "muddat",
+  "partOfSpeech": "noun",
+  "topic": "time",
+  "level": 3,
+  "emoji": "⏳",
+  "exampleRu": "Срок опла́ты — до пя́тницы.",
+  "exampleUz": "To'lov muddati — jumagacha.",
+  "gender": "m",
+  "cases": [
+   "сро́ка",
+   "сро́ку",
+   "срок",
+   "сро́ком",
+   "сро́ке"
+  ]
+ },
+ {
+  "id": "zaderzhka",
+  "ru": "заде́ржка",
+  "uz": "kechikish, ushlanib qolish",
+  "partOfSpeech": "noun",
+  "topic": "time",
+  "level": 3,
+  "emoji": "⏰",
+  "exampleRu": "Извини́те за заде́ржку отве́та.",
+  "exampleUz": "Javob kechikkani uchun uzr.",
+  "gender": "f",
+  "cases": [
+   "заде́ржки",
+   "заде́ржке",
+   "заде́ржку",
+   "заде́ржкой",
+   "заде́ржке"
+  ]
+ },
+ {
+  "id": "zaranee",
+  "ru": "зара́нее",
+  "uz": "oldindan",
+  "partOfSpeech": "adverb",
+  "topic": "time",
+  "level": 3,
+  "emoji": "📌",
+  "exampleRu": "Предупреди́те меня́ зара́нее, пожа́луйста.",
+  "exampleUz": "Meni oldindan ogohlantiring, iltimos."
+ },
+ {
+  "id": "srazu",
+  "ru": "сра́зу",
+  "uz": "darrov, birdaniga",
+  "partOfSpeech": "adverb",
+  "topic": "time",
+  "level": 2,
+  "emoji": "⚡",
+  "exampleRu": "Я сра́зу вам перезвоню́.",
+  "exampleUz": "Sizga darrov qayta qo'ng'iroq qilaman."
+ },
+ {
+  "id": "postoyanno",
+  "ru": "постоя́нно",
+  "uz": "doimo, nuqul",
+  "partOfSpeech": "adverb",
+  "topic": "time",
+  "level": 3,
+  "emoji": "🔂",
+  "exampleRu": "Он постоя́нно опа́здывает.",
+  "exampleUz": "U nuqul kechikadi."
+ },
+ {
+  "id": "pozavchera",
+  "ru": "позавчера́",
+  "uz": "kechadan oldingi kun",
+  "partOfSpeech": "adverb",
+  "topic": "time",
+  "level": 2,
+  "emoji": "⏮️",
+  "exampleRu": "Позавчера́ шёл си́льный дождь.",
+  "exampleUz": "Oldingi kuni kuchli yomg'ir yog'di."
+ },
+ {
+  "id": "poslezavtra",
+  "ru": "послеза́втра",
+  "uz": "indinga",
+  "partOfSpeech": "adverb",
+  "topic": "time",
+  "level": 2,
+  "emoji": "⏭️",
+  "exampleRu": "Послеза́втра я улета́ю в Каза́нь.",
+  "exampleUz": "Indinga Qozonga uchib ketaman."
+ },
+ {
+  "id": "sutki",
+  "ru": "су́тки",
+  "uz": "bir kecha-kunduz",
+  "partOfSpeech": "noun",
+  "topic": "time",
+  "level": 4,
+  "emoji": "🌗",
+  "exampleRu": "Апте́ка рабо́тает кру́глые су́тки.",
+  "exampleUz": "Dorixona kecha-kunduz ishlaydi.",
+  "gender": "pl",
+  "cases": [
+   "су́ток",
+   "су́ткам",
+   "су́тки",
+   "су́тками",
+   "су́тках"
+  ]
+ }
+]

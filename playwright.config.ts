@@ -6,8 +6,9 @@ export default defineConfig({
   testDir: './e2e',
   timeout: 90_000,
   expect: { timeout: 10_000 },
-  fullyParallel: false,
-  workers: 1,
+  // Har test o'z brauzer kontekstida — bir vaqtda ishlashi xavfsiz
+  fullyParallel: true,
+  workers: 4,
   retries: 0,
   reporter: [['list']],
   use: {

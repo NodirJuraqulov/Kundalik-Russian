@@ -3,20 +3,20 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
-    <title>Kundalik Ingliz</title>
-    <meta name="description" content="Kundalik inglizchani qayta jonlantiring: so'zlar, gaplar, nutq va kino sahnalari — har kuni bir necha daqiqa." />
+    <title>Kundalik Rus</title>
+    <meta name="description" content="Kundalik ruschada erkin gapiring: so'zlar, gaplar, nutq va kino sahnalari — har kuni bir necha daqiqa." />
     <meta name="theme-color" content="#0C3A22" media="(prefers-color-scheme: light)" />
     <meta name="theme-color" content="#0C3A22" media="(prefers-color-scheme: dark)" />
     <meta name="apple-mobile-web-app-capable" content="yes" />
     <meta name="mobile-web-app-capable" content="yes" />
     <meta name="apple-mobile-web-app-status-bar-style" content="default" />
-    <meta name="apple-mobile-web-app-title" content="Ingliz" />
+    <meta name="apple-mobile-web-app-title" content="Rus" />
     <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
     <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
     <script>
       ;(function () {
         try {
-          var s = JSON.parse(localStorage.getItem('ki-settings') || '{}').state || {}
+          var s = JSON.parse(localStorage.getItem('kr-settings') || '{}').state || {}
           var t = s.theme || 'system'
           var dark = t === 'dark' || (t === 'system' && window.matchMedia('(prefers-color-scheme: dark)').matches)
           if (dark) document.documentElement.classList.add('dark')
@@ -30,8 +30,8 @@
     </style>
   </head>
   <body>
-    <div id="root"><div class="boot" aria-busy="true" aria-label="Yuklanmoqda"><div><img src="/favicon.svg" alt="" width="72" height="72" /><p>Kundalik Ingliz</p></div></div></div>
-    <noscript>Kundalik Ingliz ishlashi uchun JavaScript yoqilgan bo'lishi kerak.</noscript>
+    <div id="root"><div class="boot" aria-busy="true" aria-label="Yuklanmoqda"><div><img src="/favicon.svg" alt="" width="72" height="72" /><p>Kundalik Rus</p></div></div></div>
+    <noscript>Kundalik Rus ishlashi uchun JavaScript yoqilgan bo'lishi kerak.</noscript>
     <script type="module" src="/src/main.tsx"></script>
   </body>
 </html>

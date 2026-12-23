@@ -7,6 +7,7 @@ import { Button } from '../../ui/Button'
 import { Kbd } from '../../ui/Card'
 import { cn } from '../../ui/cn'
 import type { Feedback } from './exercises/types'
+import { Ru } from '../../ui/Ru'
 
 export function FeedbackBar({ feedback, xp, onContinue }: { feedback: Feedback; xp: number; onContinue: () => void }) {
   const btn = useRef<HTMLButtonElement>(null)
@@ -39,9 +40,7 @@ export function FeedbackBar({ feedback, xp, onContinue }: { feedback: Feedback; 
               {title} {xp > 0 && <span className="ml-1 text-base font-bold opacity-80">+{xp} XP</span>}
             </p>
             {feedback.answer && (
-              <p className="mt-0.5 text-[1.0625rem] font-bold text-ink" lang="en">
-                {feedback.answer}
-              </p>
+              <p className="mt-0.5 text-[1.0625rem] font-bold text-ink" lang="ru"><Ru>{feedback.answer}</Ru></p>
             )}
             {feedback.uz && <p className="text-ink-2">{feedback.uz}</p>}
             {feedback.note && <p className="mt-1 text-sm text-ink-2">{feedback.note}</p>}

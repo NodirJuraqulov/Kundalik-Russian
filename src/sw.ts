@@ -22,7 +22,7 @@ self.addEventListener('activate', (event) => {
 // ---- Yumshoq eslatma (Periodic Background Sync, faqat o'rnatilgan PWA va ruxsat bo'lsa) ----
 function readLastActiveDay(): Promise<string | null> {
   return new Promise((resolve) => {
-    const req = indexedDB.open('kundalik-ingliz')
+    const req = indexedDB.open('kundalik-rus')
     req.onerror = () => resolve(null)
     req.onsuccess = () => {
       try {
@@ -52,7 +52,7 @@ const MESSAGES = [
 
 self.addEventListener('periodicsync', (event: Event) => {
   const e = event as Event & { tag: string; waitUntil: (p: Promise<unknown>) => void }
-  if (e.tag !== 'ki-daily-reminder') return
+  if (e.tag !== 'kr-daily-reminder') return
   e.waitUntil(
     (async () => {
       const h = new Date().getHours()
@@ -60,7 +60,7 @@ self.addEventListener('periodicsync', (event: Event) => {
       const last = await readLastActiveDay()
       if (last === todayKey()) return
       const body = MESSAGES[new Date().getDate() % MESSAGES.length] as string
-      await self.registration.showNotification('Kundalik Ingliz', { body, icon: '/icons/icon-192.png', badge: '/icons/icon-192.png', tag: 'ki-daily' })
+      await self.registration.showNotification('Kundalik Rus', { body, icon: '/icons/icon-192.png', badge: '/icons/icon-192.png', tag: 'kr-daily' })
     })(),
   )
 })

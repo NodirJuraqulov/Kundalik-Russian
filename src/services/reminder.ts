@@ -20,7 +20,7 @@ interface PeriodicSyncManager {
   unregister(tag: string): Promise<void>
 }
 
-const TAG = 'ki-daily-reminder'
+const TAG = 'kr-daily-reminder'
 
 export async function enableReminder(): Promise<'enabled' | 'denied' | 'unsupported'> {
   if (reminderSupport() !== 'ok') return 'unsupported'

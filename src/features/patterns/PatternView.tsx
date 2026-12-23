@@ -2,6 +2,7 @@ import { CircleAlert, MessageCircleQuestion } from 'lucide-react'
 import type { Pattern } from '../../content/types'
 import { AudioButton } from '../../ui/AudioButton'
 import { Pill } from '../../ui/Card'
+import { Ru } from '../../ui/Ru'
 
 /** Andozani o'qish uchun to'liq ko'rinish: formula, tushuntirish, misollar, xatolar. */
 export function PatternView({ pattern, compact = false, showPrompts = true }: { pattern: Pattern; compact?: boolean; showPrompts?: boolean }) {
@@ -10,9 +11,7 @@ export function PatternView({ pattern, compact = false, showPrompts = true }: { 
     <div className="space-y-6">
       <div className="rounded-[20px] bg-gradient-to-br from-brand-soft to-sun-soft p-5 sm:p-6">
         <p className="mb-1 text-xs font-extrabold uppercase tracking-[0.08em] text-brand-ink">Formula</p>
-        <p className="font-display text-2xl font-extrabold leading-snug sm:text-[1.75rem]" lang="en">
-          {pattern.formula}
-        </p>
+        <p className="font-display text-2xl font-extrabold leading-snug sm:text-[1.75rem]" lang="ru"><Ru>{pattern.formula}</Ru></p>
         <p className="mt-3 text-[1.0625rem] leading-relaxed text-ink">{pattern.explanation}</p>
       </div>
 
@@ -20,12 +19,12 @@ export function PatternView({ pattern, compact = false, showPrompts = true }: { 
         <h3 className="mb-3 text-lg font-bold">Misollar</h3>
         <ul className="divide-y divide-line overflow-hidden rounded-[20px] border border-line bg-surface">
           {examples.map((e) => (
-            <li key={e.en} className="flex items-center gap-3 px-4 py-3">
+            <li key={e.ru} className="flex items-center gap-3 px-4 py-3">
               <div className="min-w-0 flex-1">
-                <p className="font-bold" lang="en">{e.en}</p>
+                <p className="font-bold" lang="ru"><Ru>{e.ru}</Ru></p>
                 <p className="text-[0.9375rem] text-ink-2">{e.uz}</p>
               </div>
-              <AudioButton text={e.en} size="sm" />
+              <AudioButton text={e.ru} size="sm" />
             </li>
           ))}
         </ul>
@@ -38,10 +37,8 @@ export function PatternView({ pattern, compact = false, showPrompts = true }: { 
         <ul className="grid gap-3 lg:grid-cols-3">
           {pattern.mistakes.map((m) => (
             <li key={m.wrong} className="rounded-[18px] border border-line bg-surface p-4">
-              <p className="font-semibold text-berry-ink line-through decoration-2" lang="en">
-                {m.wrong}
-              </p>
-              <p className="mt-1 font-extrabold text-leaf-ink" lang="en">
+              <p className="font-semibold text-berry-ink line-through decoration-2" lang="ru"><Ru>{m.wrong}</Ru></p>
+              <p className="mt-1 font-extrabold text-leaf-ink" lang="ru">
                 ✓ {m.right}
               </p>
               <p className="mt-2 text-sm text-ink-2">{m.why}</p>

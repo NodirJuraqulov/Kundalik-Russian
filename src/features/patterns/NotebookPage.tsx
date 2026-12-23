@@ -1,7 +1,7 @@
-import { useEffect, useMemo, useState } from 'react'
+import { useEffect, useMemo, useRef, useState } from 'react'
 import { Mic, Pencil, Play, Search, Star, Trash2 } from 'lucide-react'
 import type { Sentence } from '../../core/items'
-import { normalize } from '../../core/text'
+import { normalize, stripStress } from '../../core/text'
 import { XP } from '../../core/xp'
 import { deleteAudio, getAudio, putAudio } from '../../data/db'
 import { playBlob } from '../../services/recorder'
@@ -12,12 +12,15 @@ import { toast } from '../../stores/ui'
 import { AudioButton } from '../../ui/AudioButton'
 import { Button, IconButton } from '../../ui/Button'
 import { LinkButton } from '../../ui/LinkButton'
+import { useCyrInputMode } from '../../hooks/useCyrInputMode'
+import { CyrillicKeyboard } from '../../ui/CyrillicKeyboard'
 import { cn } from '../../ui/cn'
 import { EmptyState, Page, PageHeader } from '../../ui/Page'
 import { Sheet } from '../../ui/Sheet'
 import { SpeakPanel } from '../../ui/SpeakPanel'
 import { Segmented } from '../../ui/Switch'
 import { GaplarNav } from './GaplarNav'
+import { Ru } from '../../ui/Ru'
 
 type Filter = 'all' | 'fav'
 
@@ -87,7 +90,7 @@ export default function NotebookPage() {
                 <div className="flex items-start gap-3">
                   <AudioButton text={s.text} size="sm" />
                   <div className="min-w-0 flex-1">
-                    <p className="text-lg font-extrabold leading-snug" lang="en">{s.text}</p>
+                    <p className="text-lg font-extrabold leading-snug" lang="ru"><Ru>{s.text}</Ru></p>
                     {s.uz && <p className="text-ink-2">{s.uz}</p>}
                     <p className="mt-1 text-xs font-semibold text-ink-3">
                       {patternTitle(s.patternId) ?? 'Erkin gap'} · {new Date(s.createdAt).toLocaleDateString('uz-UZ')}
@@ -133,7 +136,7 @@ export default function NotebookPage() {
       <Sheet open={!!practice} onClose={() => setPractice(null)} title="Ovoz chiqarib ayting">
         {practice && (
           <>
-            <p className="mb-1 text-center font-display text-xl font-extrabold" lang="en">{practice.text}</p>
+            <p className="mb-1 text-center font-display text-xl font-extrabold" lang="ru"><Ru>{practice.text}</Ru></p>
             {practice.uz && <p className="text-center text-ink-2">{practice.uz}</p>}
             <SpeakPanel
               target={practice.text}
@@ -156,13 +159,16 @@ export default function NotebookPage() {
 function EditSheet({ sentence, onClose }: { sentence: Sentence | null; onClose: () => void }) {
   const [text, setText] = useState('')
   const [uz, setUz] = useState('')
+  const area = useRef<HTMLTextAreaElement>(null)
+  const inputMode = useCyrInputMode()
   useEffect(() => {
-    setText(sentence?.text ?? '')
+    // Tahrirda urg'u belgilari xalaqit bermasin; matn o'zgarmasa, asl urg'ulari qoladi
+    setText(stripStress(sentence?.text ?? ''))
     setUz(sentence?.uz ?? '')
   }, [sentence])
   const save = () => {
     if (!sentence || !text.trim()) return
-    updateSentence(sentence.id, { text: text.trim(), uz: uz.trim() || undefined })
+    updateSentence(sentence.id, { text: text.trim() === stripStress(sentence.text) ? sentence.text : text.trim(), uz: uz.trim() || undefined })
     toast('Saqlandi.', 'success')
     onClose()
   }
@@ -177,17 +183,22 @@ function EditSheet({ sentence, onClose }: { sentence: Sentence | null; onClose: 
         </Button>
       }
     >
-      <label htmlFor="edit-en" className="mb-1 block text-sm font-bold text-ink-3">
-        Inglizcha
+      <label htmlFor="edit-ru" className="mb-1 block text-sm font-bold text-ink-3">
+        Ruscha
       </label>
       <textarea
-        id="edit-en"
-        lang="en"
+        id="edit-ru"
+        ref={area}
+        inputMode={inputMode}
+        lang="ru"
         rows={3}
         value={text}
         onChange={(e) => setText(e.target.value)}
         className="w-full resize-none rounded-[14px] border-2 border-line bg-surface p-3 text-lg font-bold outline-none focus:border-sky"
       />
+      <div className="mt-3">
+        <CyrillicKeyboard fieldRef={area} value={text} onChange={setText} sentence />
+      </div>
       <label htmlFor="edit-uz" className="mb-1 mt-4 block text-sm font-bold text-ink-3">
         O‘zbekcha
       </label>

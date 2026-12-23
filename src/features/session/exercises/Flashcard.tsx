@@ -10,9 +10,12 @@ import { AudioButton } from '../../../ui/AudioButton'
 import { Button } from '../../../ui/Button'
 import { Kbd, Pill } from '../../../ui/Card'
 import { cn } from '../../../ui/cn'
+import { useRu } from '../../../hooks/useRu'
+import { grammarLabel } from '../../learn/grammar-label'
+import { WordGrammar } from '../../learn/WordGrammar'
 import { TOPICS } from '../../../content/meta'
 import { useSettings } from '../../../stores/settings'
-import { ActionBar, En, Instruction } from './parts'
+import { ActionBar, Ru, Instruction } from './parts'
 import type { ExerciseProps } from './types'
 import { useWord } from './useWord'
 import type { Word } from '../../../content/types'
@@ -24,10 +27,6 @@ const GRADES: Array<{ g: Grade; label: string; hint: string; cls: string }> = [
   { g: 3, label: 'Oson', hint: '1 haftadan keyin', cls: 'border-sky/40 bg-sky-soft text-sky-ink hover:border-sky' },
 ]
 
-const POS_UZ: Record<string, string> = {
-  noun: 'ot', verb: 'fe’l', adjective: 'sifat', adverb: 'ravish', phrase: 'ibora', 'phrasal verb': 'phrasal fe’l', pronoun: 'olmosh',
-  preposition: 'predlog', conjunction: 'bog‘lovchi', interjection: 'undov', number: 'son', determiner: 'aniqlovchi', 'question word': 'so‘roq so‘z',
-}
 
 export function Flashcard(props: ExerciseProps<FlashcardStep>) {
   const w = useWord(props.step.wordId)
@@ -37,13 +36,14 @@ export function Flashcard(props: ExerciseProps<FlashcardStep>) {
 function FlashcardCard({ step, submit, locked, w }: ExerciseProps<FlashcardStep> & { w: Word }) {
   const [flipped, setFlipped] = useState(false)
   const { say } = useSpeak()
+  const ru = useRu()
   const desktop = useIsDesktop()
   const showKeys = useSettings((s) => s.showShortcuts) && desktop
   const touch = useRef<{ x: number; y: number } | null>(null)
   const [drag, setDrag] = useState(0)
 
   useEffect(() => {
-    const t = setTimeout(() => say(w.en), 250)
+    const t = setTimeout(() => say(w.ru), 250)
     return () => clearTimeout(t)
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [])
@@ -66,15 +66,15 @@ function FlashcardCard({ step, submit, locked, w }: ExerciseProps<FlashcardStep>
 
   useHotkeys(
     {
-      Space: () => (flipped ? say(w.en) : flip()),
+      Space: () => (flipped ? say(w.ru) : flip()),
       Enter: () => (flipped ? grade(2) : flip()),
       '1': () => flipped && grade(0),
       '2': () => flipped && grade(1),
       '3': () => flipped && grade(2),
       '4': () => flipped && grade(3),
       k: () => step.fresh && !flipped && known(),
-      r: () => say(w.en),
-      s: () => say(w.en, { slow: true }),
+      r: () => say(w.ru),
+      s: () => say(w.ru, { slow: true }),
     },
     !locked,
   )
@@ -104,7 +104,7 @@ function FlashcardCard({ step, submit, locked, w }: ExerciseProps<FlashcardStep>
       <div
         role="button"
         tabIndex={0}
-        aria-label={flipped ? `${w.en} — ${w.uz}` : `${w.en}. Tarjimani ko‘rish uchun bosing`}
+        aria-label={flipped ? `${ru(w.ru)} — ${w.uz}` : `${ru(w.ru)}. Tarjimani ko‘rish uchun bosing`}
         onClick={flip}
         onKeyDown={(e) => e.key === 'Enter' && flip()}
         onTouchStart={onTouchStart}
@@ -122,27 +122,28 @@ function FlashcardCard({ step, submit, locked, w }: ExerciseProps<FlashcardStep>
           <Pill tone={topic.hue}>{topic.emoji} {topic.title}</Pill>
         </div>
         <div className="absolute right-3 top-3">
-          <AudioButton text={w.en} size="sm" withSlow={flipped} />
+          <AudioButton text={w.ru} size="sm" withSlow={flipped} />
         </div>
         <div className="mb-3 text-6xl sm:text-7xl" aria-hidden>
           {w.emoji}
         </div>
         <h2 className="font-display text-[2.25rem] font-extrabold leading-tight sm:text-5xl">
-          <En>{w.en}</En>
+          <Ru>{w.ru}</Ru>
         </h2>
-        <p className="mt-1 text-sm font-semibold text-ink-3">{POS_UZ[w.partOfSpeech] ?? w.partOfSpeech}</p>
+        <p className="mt-1 text-sm font-semibold text-ink-3">{grammarLabel(w)}</p>
         {flipped ? (
           <div className="mt-5 w-full max-w-md animate-rise space-y-3">
             <p className="text-2xl font-extrabold text-brand-ink">{w.uz}</p>
             <div className="rounded-[16px] bg-surface-2 p-4 text-left">
               <div className="flex items-start gap-2">
                 <p className="flex-1 font-bold">
-                  <En>{w.exampleEn}</En>
+                  <Ru>{w.exampleRu}</Ru>
                 </p>
-                <AudioButton text={w.exampleEn} size="sm" label="Misolni tinglash" />
+                <AudioButton text={w.exampleRu} size="sm" label="Misolni tinglash" />
               </div>
               <p className="mt-1 text-ink-2">{w.exampleUz}</p>
             </div>
+            <WordGrammar w={w} />
             {w.note && <p className="text-left text-sm text-ink-2">💡 {w.note}</p>}
           </div>
         ) : (

@@ -1,0 +1,923 @@
+[
+ {
+  "id": "telefon",
+  "ru": "телефо́н",
+  "uz": "telefon",
+  "partOfSpeech": "noun",
+  "topic": "tech",
+  "level": 1,
+  "emoji": "📱",
+  "exampleRu": "У меня́ сел телефо́н.",
+  "exampleUz": "Telefonimning quvvati tugadi.",
+  "gender": "m",
+  "cases": [
+   "телефо́на",
+   "телефо́ну",
+   "телефо́н",
+   "телефо́ном",
+   "телефо́не"
+  ]
+ },
+ {
+  "id": "pozvonitj",
+  "ru": "позвони́ть",
+  "uz": "qo'ng'iroq qilmoq",
+  "partOfSpeech": "verb",
+  "topic": "tech",
+  "level": 1,
+  "emoji": "📞",
+  "exampleRu": "Мо́жно позвони́ть с ва́шего телефо́на?",
+  "exampleUz": "Telefoningizdan qo'ng'iroq qilsam bo'ladimi?",
+  "aspect": "pf",
+  "pair": "звони́ть",
+  "forms": [
+   "позвоню́",
+   "позвони́шь",
+   "позвоня́т"
+  ],
+  "note": "звонить кому? — Dativ: позвони маме."
+ },
+ {
+  "id": "zvonitj",
+  "ru": "звони́ть",
+  "uz": "qo'ng'iroq qilmoq (takroriy)",
+  "partOfSpeech": "verb",
+  "topic": "tech",
+  "level": 1,
+  "emoji": "📲",
+  "exampleRu": "Кто звони́т так по́здно?",
+  "exampleUz": "Buncha kech kim qo'ng'iroq qilyapti?",
+  "aspect": "ipf",
+  "pair": "позвони́ть",
+  "forms": [
+   "звоню́",
+   "звони́шь",
+   "звоня́т"
+  ],
+  "note": "Urg'u oxirida: звони́т, «зво́нит» emas."
+ },
+ {
+  "id": "nomer",
+  "ru": "но́мер",
+  "uz": "raqam; mehmonxona xonasi",
+  "partOfSpeech": "noun",
+  "topic": "tech",
+  "level": 1,
+  "emoji": "#️⃣",
+  "exampleRu": "Запиши́те мой но́мер, пожа́луйста.",
+  "exampleUz": "Raqamimni yozib oling, iltimos.",
+  "gender": "m",
+  "cases": [
+   "но́мера",
+   "но́меру",
+   "но́мер",
+   "но́мером",
+   "но́мере"
+  ],
+  "plural": "номера́"
+ },
+ {
+  "id": "soobschenie",
+  "ru": "сообще́ние",
+  "uz": "xabar",
+  "partOfSpeech": "noun",
+  "topic": "tech",
+  "level": 1,
+  "emoji": "💬",
+  "exampleRu": "Я {отпра́вил|отпра́вила} тебе́ сообще́ние.",
+  "exampleUz": "Senga xabar yubordim.",
+  "gender": "n",
+  "cases": [
+   "сообще́ния",
+   "сообще́нию",
+   "сообще́ние",
+   "сообще́нием",
+   "сообще́нии"
+  ]
+ },
+ {
+  "id": "internet",
+  "ru": "интерне́т",
+  "uz": "internet",
+  "partOfSpeech": "noun",
+  "topic": "tech",
+  "level": 1,
+  "emoji": "🌐",
+  "exampleRu": "У вас интерне́т рабо́тает?",
+  "exampleUz": "Sizda internet ishlayaptimi?",
+  "gender": "m",
+  "cases": [
+   "интерне́та",
+   "интерне́ту",
+   "интерне́т",
+   "интерне́том",
+   "интерне́те"
+  ],
+  "place": "в"
+ },
+ {
+  "id": "parolj",
+  "ru": "паро́ль",
+  "uz": "parol",
+  "partOfSpeech": "noun",
+  "topic": "tech",
+  "level": 1,
+  "emoji": "🔑",
+  "exampleRu": "Како́й у вас паро́ль от вай-фа́я?",
+  "exampleUz": "Wi-Fi parolingiz qanday?",
+  "gender": "m",
+  "cases": [
+   "паро́ля",
+   "паро́лю",
+   "паро́ль",
+   "паро́лем",
+   "паро́ле"
+  ]
+ },
+ {
+  "id": "vay-fay",
+  "ru": "вай-фай",
+  "uz": "Wi-Fi",
+  "partOfSpeech": "noun",
+  "topic": "tech",
+  "level": 1,
+  "emoji": "📶",
+  "exampleRu": "Здесь есть беспла́тный вай-фай?",
+  "exampleUz": "Bu yerda bepul Wi-Fi bormi?",
+  "gender": "m",
+  "cases": [
+   "вай-фа́я",
+   "вай-фа́ю",
+   "вай-фа́й",
+   "вай-фа́ем",
+   "вай-фа́е"
+  ]
+ },
+ {
+  "id": "zaryadka",
+  "ru": "заря́дка",
+  "uz": "quvvatlagich",
+  "partOfSpeech": "noun",
+  "topic": "tech",
+  "level": 1,
+  "emoji": "🔌",
+  "exampleRu": "У кого́ есть заря́дка?",
+  "exampleUz": "Kimda quvvatlagich bor?",
+  "gender": "f",
+  "cases": [
+   "заря́дки",
+   "заря́дке",
+   "заря́дку",
+   "заря́дкой",
+   "заря́дке"
+  ]
+ },
+ {
+  "id": "zaryaditj",
+  "ru": "заряди́ть",
+  "uz": "quvvatlamoq",
+  "partOfSpeech": "verb",
+  "topic": "tech",
+  "level": 2,
+  "emoji": "🔋",
+  "exampleRu": "Мне на́до заряди́ть телефо́н.",
+  "exampleUz": "Telefonimni quvvatlashim kerak.",
+  "aspect": "pf",
+  "pair": "заряжа́ть",
+  "forms": [
+   "заряжу́",
+   "заряди́шь",
+   "зарядя́т"
+  ]
+ },
+ {
+  "id": "allo",
+  "ru": "алло́",
+  "uz": "allo",
+  "partOfSpeech": "interjection",
+  "topic": "tech",
+  "level": 1,
+  "emoji": "☎️",
+  "exampleRu": "Алло́, кто э́то?",
+  "exampleUz": "Allo, bu kim?"
+ },
+ {
+  "id": "perezvonitj",
+  "ru": "перезвони́ть",
+  "uz": "qayta qo'ng'iroq qilmoq",
+  "partOfSpeech": "verb",
+  "topic": "tech",
+  "level": 1,
+  "emoji": "🔁",
+  "exampleRu": "Я вам перезвоню́ че́рез час.",
+  "exampleUz": "Bir soatdan keyin qayta qo'ng'iroq qilaman.",
+  "aspect": "pf",
+  "pair": "перезва́нивать",
+  "forms": [
+   "перезвоню́",
+   "перезвони́шь",
+   "перезвоня́т"
+  ]
+ },
+ {
+  "id": "svyazj",
+  "ru": "связь",
+  "uz": "aloqa",
+  "partOfSpeech": "noun",
+  "topic": "tech",
+  "level": 1,
+  "emoji": "📡",
+  "exampleRu": "Плоха́я связь, я вас не слы́шу.",
+  "exampleUz": "Aloqa yomon, sizni eshitmayapman.",
+  "gender": "f",
+  "cases": [
+   "свя́зи",
+   "свя́зи",
+   "связь",
+   "свя́зью",
+   "свя́зи"
+  ]
+ },
+ {
+  "id": "ekran",
+  "ru": "экра́н",
+  "uz": "ekran",
+  "partOfSpeech": "noun",
+  "topic": "tech",
+  "level": 2,
+  "emoji": "🖥️",
+  "exampleRu": "На экра́не ма́ленькая тре́щина.",
+  "exampleUz": "Ekranda kichik darz bor.",
+  "gender": "m",
+  "cases": [
+   "экра́на",
+   "экра́ну",
+   "экра́н",
+   "экра́ном",
+   "экра́не"
+  ],
+  "place": "на"
+ },
+ {
+  "id": "fotografiya",
+  "ru": "фотогра́фия",
+  "uz": "surat, foto",
+  "partOfSpeech": "noun",
+  "topic": "tech",
+  "level": 1,
+  "emoji": "🖼️",
+  "exampleRu": "Скинь мне э́ту фотогра́фию.",
+  "exampleUz": "Bu suratni menga tashla.",
+  "gender": "f",
+  "cases": [
+   "фотогра́фии",
+   "фотогра́фии",
+   "фотогра́фию",
+   "фотогра́фией",
+   "фотогра́фии"
+  ]
+ },
+ {
+  "id": "prilozhenie",
+  "ru": "приложе́ние",
+  "uz": "ilova",
+  "partOfSpeech": "noun",
+  "topic": "tech",
+  "level": 2,
+  "emoji": "📲",
+  "exampleRu": "Скача́йте на́ше приложе́ние беспла́тно.",
+  "exampleUz": "Ilovamizni bepul yuklab oling.",
+  "gender": "n",
+  "cases": [
+   "приложе́ния",
+   "приложе́нию",
+   "приложе́ние",
+   "приложе́нием",
+   "приложе́нии"
+  ]
+ },
+ {
+  "id": "skachatj",
+  "ru": "скача́ть",
+  "uz": "yuklab olmoq",
+  "partOfSpeech": "verb",
+  "topic": "tech",
+  "level": 2,
+  "emoji": "⬇️",
+  "exampleRu": "Где мо́жно скача́ть э́ту пе́сню?",
+  "exampleUz": "Bu qo'shiqni qayerdan yuklab olsa bo'ladi?",
+  "aspect": "pf",
+  "pair": "ска́чивать",
+  "forms": [
+   "скачáю",
+   "скачáешь",
+   "скачáют"
+  ]
+ },
+ {
+  "id": "vklyuchatj",
+  "ru": "включа́ть",
+  "uz": "yoqmoq (odatda)",
+  "partOfSpeech": "verb",
+  "topic": "tech",
+  "level": 2,
+  "emoji": "🔛",
+  "exampleRu": "Я включа́ю телеви́зор то́лько ве́чером.",
+  "exampleUz": "Televizorni faqat kechqurun yoqaman.",
+  "aspect": "ipf",
+  "pair": "включи́ть",
+  "forms": [
+   "включа́ю",
+   "включа́ешь",
+   "включа́ют"
+  ]
+ },
+ {
+  "id": "kompjyuter",
+  "ru": "компью́тер",
+  "uz": "kompyuter",
+  "partOfSpeech": "noun",
+  "topic": "tech",
+  "level": 1,
+  "emoji": "💻",
+  "exampleRu": "Мой компью́тер опя́ть зави́с.",
+  "exampleUz": "Kompyuterim yana qotib qoldi.",
+  "gender": "m",
+  "cases": [
+   "компью́тера",
+   "компью́теру",
+   "компью́тер",
+   "компью́тером",
+   "компью́тере"
+  ]
+ },
+ {
+  "id": "fayl",
+  "ru": "файл",
+  "uz": "fayl",
+  "partOfSpeech": "noun",
+  "topic": "tech",
+  "level": 2,
+  "emoji": "📁",
+  "exampleRu": "Файл сли́шком большо́й, не открыва́ется.",
+  "exampleUz": "Fayl juda katta, ochilmayapti.",
+  "gender": "m",
+  "cases": [
+   "фа́йла",
+   "фа́йлу",
+   "файл",
+   "фа́йлом",
+   "фа́йле"
+  ]
+ },
+ {
+  "id": "ssylka",
+  "ru": "ссы́лка",
+  "uz": "havola",
+  "partOfSpeech": "noun",
+  "topic": "tech",
+  "level": 2,
+  "emoji": "🔗",
+  "exampleRu": "Пришли́те мне ссы́лку, пожа́луйста.",
+  "exampleUz": "Menga havolani yuboring, iltimos.",
+  "gender": "f",
+  "cases": [
+   "ссы́лки",
+   "ссы́лке",
+   "ссы́лку",
+   "ссы́лкой",
+   "ссы́лке"
+  ]
+ },
+ {
+  "id": "sayt",
+  "ru": "сайт",
+  "uz": "sayt",
+  "partOfSpeech": "noun",
+  "topic": "tech",
+  "level": 2,
+  "emoji": "🌍",
+  "exampleRu": "На са́йте есть все це́ны.",
+  "exampleUz": "Saytda hamma narxlar bor.",
+  "gender": "m",
+  "cases": [
+   "са́йта",
+   "са́йту",
+   "сайт",
+   "са́йтом",
+   "са́йте"
+  ],
+  "place": "на"
+ },
+ {
+  "id": "nazhatj",
+  "ru": "нажа́ть",
+  "uz": "bosmoq",
+  "partOfSpeech": "verb",
+  "topic": "tech",
+  "level": 2,
+  "emoji": "👆",
+  "exampleRu": "Нажми́те на зелёную кно́пку.",
+  "exampleUz": "Yashil tugmani bosing.",
+  "aspect": "pf",
+  "pair": "нажима́ть",
+  "forms": [
+   "нажму́",
+   "нажмёшь",
+   "нажму́т"
+  ],
+  "also": [
+   "нажмите"
+  ]
+ },
+ {
+  "id": "knopka",
+  "ru": "кно́пка",
+  "uz": "tugma",
+  "partOfSpeech": "noun",
+  "topic": "tech",
+  "level": 2,
+  "emoji": "🔘",
+  "exampleRu": "Э́та кно́пка не рабо́тает.",
+  "exampleUz": "Bu tugma ishlamayapti.",
+  "gender": "f",
+  "cases": [
+   "кно́пки",
+   "кно́пке",
+   "кно́пку",
+   "кно́пкой",
+   "кно́пке"
+  ]
+ },
+ {
+  "id": "naushniki",
+  "ru": "нау́шники",
+  "uz": "quloqchin",
+  "partOfSpeech": "noun",
+  "topic": "tech",
+  "level": 2,
+  "emoji": "🎧",
+  "exampleRu": "Я не слы́шу, я в нау́шниках.",
+  "exampleUz": "Eshitmayapman, quloqchindaman.",
+  "gender": "pl",
+  "cases": [
+   "нау́шников",
+   "нау́шникам",
+   "нау́шники",
+   "нау́шниками",
+   "нау́шниках"
+  ]
+ },
+ {
+  "id": "udalitj",
+  "ru": "удали́ть",
+  "uz": "o'chirib tashlamoq",
+  "partOfSpeech": "verb",
+  "topic": "tech",
+  "level": 2,
+  "emoji": "🗑️",
+  "exampleRu": "Я случа́йно {удали́л|удали́ла} все фотогра́фии.",
+  "exampleUz": "Bexosdan hamma suratlarni o'chirib yubordim.",
+  "aspect": "pf",
+  "pair": "удаля́ть",
+  "forms": [
+   "удалю́",
+   "удали́шь",
+   "удаля́т"
+  ]
+ },
+ {
+  "id": "sokhranitj",
+  "ru": "сохрани́ть",
+  "uz": "saqlab qo'ymoq",
+  "partOfSpeech": "verb",
+  "topic": "tech",
+  "level": 2,
+  "emoji": "💾",
+  "exampleRu": "Не забу́дьте сохрани́ть файл.",
+  "exampleUz": "Faylni saqlashni unutmang.",
+  "aspect": "pf",
+  "pair": "сохраня́ть",
+  "forms": [
+   "сохраню́",
+   "сохрани́шь",
+   "сохраня́т"
+  ]
+ },
+ {
+  "id": "obnovitj",
+  "ru": "обнови́ть",
+  "uz": "yangilamoq",
+  "partOfSpeech": "verb",
+  "topic": "tech",
+  "level": 2,
+  "emoji": "🔄",
+  "exampleRu": "На́до обнови́ть приложе́ние.",
+  "exampleUz": "Ilovani yangilash kerak.",
+  "aspect": "pf",
+  "pair": "обновля́ть",
+  "forms": [
+   "обновлю́",
+   "обнови́шь",
+   "обновя́т"
+  ]
+ },
+ {
+  "id": "golosovoe",
+  "ru": "голосово́е",
+  "uz": "ovozli xabar",
+  "partOfSpeech": "noun",
+  "topic": "tech",
+  "level": 2,
+  "emoji": "🎙️",
+  "exampleRu": "Не могу́ слу́шать голосово́е, я на встре́че.",
+  "exampleUz": "Ovozli xabarni tinglay olmayman, uchrashuvdaman.",
+  "gender": "n",
+  "cases": [
+   "голосово́го",
+   "голосово́му",
+   "голосово́е",
+   "голосовы́м",
+   "голосово́м"
+  ]
+ },
+ {
+  "id": "gruppa",
+  "ru": "гру́ппа",
+  "uz": "guruh",
+  "partOfSpeech": "noun",
+  "topic": "tech",
+  "level": 2,
+  "emoji": "👥",
+  "exampleRu": "Напиши́ об э́том в гру́ппе.",
+  "exampleUz": "Bu haqda guruhga yoz.",
+  "gender": "f",
+  "cases": [
+   "гру́ппы",
+   "гру́ппе",
+   "гру́ппу",
+   "гру́ппой",
+   "гру́ппе"
+  ],
+  "place": "в"
+ },
+ {
+  "id": "zavisnutj",
+  "ru": "зави́снуть",
+  "uz": "qotib qolmoq",
+  "partOfSpeech": "verb",
+  "topic": "tech",
+  "level": 3,
+  "emoji": "🧊",
+  "exampleRu": "Подожди́те, у меня́ всё зави́сло.",
+  "exampleUz": "Kutib turing, menda hammasi qotib qoldi.",
+  "aspect": "pf",
+  "pair": "зависа́ть",
+  "forms": [
+   "зави́сну",
+   "зави́снешь",
+   "зави́снут"
+  ],
+  "also": [
+   "зависло",
+   "завис"
+  ]
+ },
+ {
+  "id": "kamera",
+  "ru": "ка́мера",
+  "uz": "kamera",
+  "partOfSpeech": "noun",
+  "topic": "tech",
+  "level": 2,
+  "emoji": "📷",
+  "exampleRu": "Включи́те ка́меру, вас не ви́дно.",
+  "exampleUz": "Kamerani yoqing, ko'rinmayapsiz.",
+  "gender": "f",
+  "cases": [
+   "ка́меры",
+   "ка́мере",
+   "ка́меру",
+   "ка́мерой",
+   "ка́мере"
+  ]
+ },
+ {
+  "id": "otklyuchitjsya",
+  "ru": "отключи́ться",
+  "uz": "uzilib qolmoq",
+  "partOfSpeech": "verb",
+  "topic": "tech",
+  "level": 2,
+  "emoji": "🔕",
+  "exampleRu": "Извини́те, у меня́ отключи́лся звук.",
+  "exampleUz": "Kechirasiz, ovozim o'chib qoldi.",
+  "aspect": "pf",
+  "pair": "отключа́ться",
+  "forms": [
+   "отключу́сь",
+   "отключи́шься",
+   "отключа́тся"
+  ]
+ },
+ {
+  "id": "zvuk",
+  "ru": "звук",
+  "uz": "ovoz, tovush",
+  "partOfSpeech": "noun",
+  "topic": "tech",
+  "level": 2,
+  "emoji": "🔊",
+  "exampleRu": "Сде́лай, пожа́луйста, звук поти́ше.",
+  "exampleUz": "Ovozini pasaytir, iltimos.",
+  "gender": "m",
+  "cases": [
+   "зву́ка",
+   "зву́ку",
+   "звук",
+   "зву́ком",
+   "зву́ке"
+  ]
+ },
+ {
+  "id": "proverka",
+  "ru": "прове́рка",
+  "uz": "tekshiruv",
+  "partOfSpeech": "noun",
+  "topic": "tech",
+  "level": 3,
+  "emoji": "🛡️",
+  "exampleRu": "Идёт прове́рка да́нных, подожди́те.",
+  "exampleUz": "Ma'lumotlar tekshirilyapti, kuting.",
+  "gender": "f",
+  "cases": [
+   "прове́рки",
+   "прове́рке",
+   "прове́рку",
+   "прове́ркой",
+   "прове́рке"
+  ]
+ },
+ {
+  "id": "kod",
+  "ru": "код",
+  "uz": "kod",
+  "partOfSpeech": "noun",
+  "topic": "tech",
+  "level": 1,
+  "emoji": "🔢",
+  "exampleRu": "Никому́ не говори́те код из сообще́ния.",
+  "exampleUz": "Xabardagi kodni hech kimga aytmang.",
+  "gender": "m",
+  "cases": [
+   "ко́да",
+   "ко́ду",
+   "код",
+   "ко́дом",
+   "ко́де"
+  ]
+ },
+ {
+  "id": "noutbuk",
+  "ru": "ноутбу́к",
+  "uz": "noutbuk",
+  "partOfSpeech": "noun",
+  "topic": "tech",
+  "level": 2,
+  "emoji": "💻",
+  "exampleRu": "Я рабо́таю на ста́ром ноутбу́ке.",
+  "exampleUz": "Eski noutbukda ishlayman.",
+  "gender": "m",
+  "cases": [
+   "ноутбу́ка",
+   "ноутбу́ку",
+   "ноутбу́к",
+   "ноутбу́ком",
+   "ноутбу́ке"
+  ]
+ },
+ {
+  "id": "registratsiya",
+  "ru": "регистра́ция",
+  "uz": "ro'yxatdan o'tish",
+  "partOfSpeech": "noun",
+  "topic": "tech",
+  "level": 3,
+  "emoji": "📝",
+  "exampleRu": "Регистра́ция займёт две мину́ты.",
+  "exampleUz": "Ro'yxatdan o'tish ikki daqiqa oladi.",
+  "gender": "f",
+  "cases": [
+   "регистра́ции",
+   "регистра́ции",
+   "регистра́цию",
+   "регистра́цией",
+   "регистра́ции"
+  ]
+ },
+ {
+  "id": "zablokirovatj",
+  "ru": "заблоки́ровать",
+  "uz": "bloklamoq",
+  "partOfSpeech": "verb",
+  "topic": "tech",
+  "level": 3,
+  "emoji": "🔒",
+  "exampleRu": "Банк заблоки́ровал мо́ю ка́рту.",
+  "exampleUz": "Bank kartamni bloklab qo'ydi.",
+  "aspect": "pf",
+  "pair": "блоки́ровать",
+  "forms": [
+   "заблоки́рую",
+   "заблоки́руешь",
+   "заблоки́руют"
+  ]
+ },
+ {
+  "id": "razryaditjsya",
+  "ru": "разряди́ться",
+  "uz": "quvvati tugamoq",
+  "partOfSpeech": "verb",
+  "topic": "tech",
+  "level": 3,
+  "emoji": "🪫",
+  "exampleRu": "Телефо́н разряди́лся в са́мый ва́жный моме́нт.",
+  "exampleUz": "Eng muhim paytda telefon o'chib qoldi.",
+  "aspect": "pf",
+  "pair": "разряжа́ться",
+  "forms": [
+   "разряжу́сь",
+   "разря́дишься",
+   "разря́дятся"
+  ]
+ },
+ {
+  "id": "skinutj",
+  "ru": "ски́нуть",
+  "uz": "tashlab bermoq, yubormoq",
+  "partOfSpeech": "verb",
+  "topic": "tech",
+  "level": 3,
+  "emoji": "📨",
+  "exampleRu": "Скинь мне а́дрес в телегра́м.",
+  "exampleUz": "Manzilni telegramga tashlab yubor.",
+  "aspect": "pf",
+  "pair": "ски́дывать",
+  "forms": [
+   "ски́ну",
+   "ски́нешь",
+   "ски́нут"
+  ]
+ },
+ {
+  "id": "na-svyazi",
+  "ru": "на свя́зи",
+  "uz": "aloqada bo'lmoq",
+  "partOfSpeech": "phrase",
+  "topic": "tech",
+  "level": 2,
+  "emoji": "🤙",
+  "exampleRu": "Я весь день на свя́зи.",
+  "exampleUz": "Kun bo'yi aloqadaman.",
+  "also": [
+   "есть"
+  ]
+ },
+ {
+  "id": "nabratj",
+  "ru": "набра́ть",
+  "uz": "terib qo'ng'iroq qilmoq",
+  "partOfSpeech": "verb",
+  "topic": "tech",
+  "level": 3,
+  "emoji": "☎️",
+  "exampleRu": "Набери́те меня́ по́сле обе́да.",
+  "exampleUz": "Tushdan keyin menga qo'ng'iroq qiling.",
+  "aspect": "pf",
+  "pair": "набира́ть",
+  "forms": [
+   "наберу́",
+   "наберёшь",
+   "наберу́т"
+  ],
+  "also": [
+   "наберите"
+  ]
+ },
+ {
+  "id": "podklyuchitj",
+  "ru": "подключи́ть",
+  "uz": "ulamoq",
+  "partOfSpeech": "verb",
+  "topic": "tech",
+  "level": 3,
+  "emoji": "🔌",
+  "exampleRu": "Когда́ нам подключа́т интерне́т?",
+  "exampleUz": "Bizga internetni qachon ulashadi?",
+  "aspect": "pf",
+  "pair": "подключа́ть",
+  "forms": [
+   "подключу́",
+   "подключи́шь",
+   "подключа́т"
+  ]
+ },
+ {
+  "id": "nepraviljnyy-nomer",
+  "ru": "непра́вильный но́мер",
+  "uz": "noto'g'ri raqam",
+  "partOfSpeech": "phrase",
+  "topic": "tech",
+  "level": 3,
+  "emoji": "🚫",
+  "exampleRu": "У вас, наве́рное, непра́вильный но́мер.",
+  "exampleUz": "Sizda raqam noto'g'ri bo'lsa kerak."
+ },
+ {
+  "id": "vy-oshiblisj-nomerom",
+  "ru": "вы оши́блись но́мером",
+  "uz": "raqamdan adashdingiz",
+  "partOfSpeech": "phrase",
+  "topic": "tech",
+  "level": 3,
+  "emoji": "☎️",
+  "exampleRu": "Извини́те, вы оши́блись но́мером.",
+  "exampleUz": "Kechirasiz, raqamdan adashdingiz."
+ },
+ {
+  "id": "podpisatjsya",
+  "ru": "подписа́ться",
+  "uz": "obuna bo'lmoq",
+  "partOfSpeech": "verb",
+  "topic": "tech",
+  "level": 3,
+  "emoji": "🔔",
+  "exampleRu": "Я подписа́лся на э́тот кана́л.",
+  "exampleUz": "Bu kanalga obuna bo'ldim.",
+  "aspect": "pf",
+  "pair": "подпи́сываться",
+  "forms": [
+   "подпишу́сь",
+   "подпи́шешься",
+   "подпи́шутся"
+  ]
+ },
+ {
+  "id": "pereslatj",
+  "ru": "пересла́ть",
+  "uz": "boshqaga yo'naltirmoq",
+  "partOfSpeech": "verb",
+  "topic": "tech",
+  "level": 3,
+  "emoji": "↪️",
+  "exampleRu": "Перешли́те мне э́то письмо́.",
+  "exampleUz": "Bu xatni menga yo'naltiring.",
+  "aspect": "pf",
+  "pair": "пересыла́ть",
+  "forms": [
+   "перешлю́",
+   "перешлёшь",
+   "перешлю́т"
+  ],
+  "also": [
+   "перешлите"
+  ]
+ },
+ {
+  "id": "trubka",
+  "ru": "тру́бка",
+  "uz": "go'shak",
+  "partOfSpeech": "noun",
+  "topic": "tech",
+  "level": 4,
+  "emoji": "📞",
+  "exampleRu": "Он не берёт тру́бку.",
+  "exampleUz": "U go'shakni ko'tarmayapti.",
+  "gender": "f",
+  "cases": [
+   "тру́бки",
+   "тру́бке",
+   "тру́бку",
+   "тру́бкой",
+   "тру́бке"
+  ]
+ },
+ {
+  "id": "glyuchitj",
+  "ru": "глю́чить",
+  "uz": "ishlamay g'alati bo'lmoq (texnika)",
+  "partOfSpeech": "verb",
+  "topic": "tech",
+  "level": 4,
+  "emoji": "👾",
+  "exampleRu": "Мой телефо́н с утра́ глю́чит.",
+  "exampleUz": "Telefonim ertalabdan beri g'alati ishlayapti.",
+  "aspect": "ipf",
+  "forms": [
+   "глючу́",
+   "глючи́шь",
+   "глюча́т"
+  ],
+  "note": "Og'zaki so'z."
+ }
+]

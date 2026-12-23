@@ -1,0 +1,884 @@
+[
+ {
+  "id": "pasport",
+  "ru": "па́спорт",
+  "uz": "pasport",
+  "partOfSpeech": "noun",
+  "topic": "travel",
+  "level": 1,
+  "emoji": "🛂",
+  "exampleRu": "Покажи́те ваш па́спорт, пожа́луйста.",
+  "exampleUz": "Pasportingizni ko'rsating, iltimos.",
+  "gender": "m",
+  "cases": [
+   "па́спорта",
+   "па́спорту",
+   "па́спорт",
+   "па́спортом",
+   "па́спорте"
+  ],
+  "plural": "паспорта́"
+ },
+ {
+  "id": "bagazh",
+  "ru": "бага́ж",
+  "uz": "yuk, bagaj",
+  "partOfSpeech": "noun",
+  "topic": "travel",
+  "level": 1,
+  "emoji": "🧳",
+  "exampleRu": "Где получи́ть бага́ж?",
+  "exampleUz": "Yukni qayerdan olish mumkin?",
+  "gender": "m",
+  "cases": [
+   "багажа́",
+   "багажу́",
+   "бага́ж",
+   "багажо́м",
+   "багаже́"
+  ]
+ },
+ {
+  "id": "chemodan",
+  "ru": "чемода́н",
+  "uz": "chamadon",
+  "partOfSpeech": "noun",
+  "topic": "travel",
+  "level": 1,
+  "emoji": "🧳",
+  "exampleRu": "Мой чемода́н не прилете́л.",
+  "exampleUz": "Chamadonim kelmadi.",
+  "gender": "m",
+  "cases": [
+   "чемода́на",
+   "чемода́ну",
+   "чемода́н",
+   "чемода́ном",
+   "чемода́не"
+  ]
+ },
+ {
+  "id": "poezdka",
+  "ru": "пое́здка",
+  "uz": "safar",
+  "partOfSpeech": "noun",
+  "topic": "travel",
+  "level": 1,
+  "emoji": "🗺️",
+  "exampleRu": "Как прошла́ ва́ша пое́здка?",
+  "exampleUz": "Safaringiz qanday o'tdi?",
+  "gender": "f",
+  "cases": [
+   "пое́здки",
+   "пое́здке",
+   "пое́здку",
+   "пое́здкой",
+   "пое́здке"
+  ]
+ },
+ {
+  "id": "granitsa",
+  "ru": "грани́ца",
+  "uz": "chegara",
+  "partOfSpeech": "noun",
+  "topic": "travel",
+  "level": 2,
+  "emoji": "🚧",
+  "exampleRu": "На грани́це была́ больша́я о́чередь.",
+  "exampleUz": "Chegarada navbat katta edi.",
+  "gender": "f",
+  "cases": [
+   "грани́цы",
+   "грани́це",
+   "грани́цу",
+   "грани́цей",
+   "грани́це"
+  ],
+  "place": "на"
+ },
+ {
+  "id": "viza",
+  "ru": "ви́за",
+  "uz": "viza",
+  "partOfSpeech": "noun",
+  "topic": "travel",
+  "level": 2,
+  "emoji": "📘",
+  "exampleRu": "Для э́той страны́ нужна́ ви́за?",
+  "exampleUz": "Bu mamlakatga viza kerakmi?",
+  "gender": "f",
+  "cases": [
+   "ви́зы",
+   "ви́зе",
+   "ви́зу",
+   "ви́зой",
+   "ви́зе"
+  ]
+ },
+ {
+  "id": "reys",
+  "ru": "рейс",
+  "uz": "reys",
+  "partOfSpeech": "noun",
+  "topic": "travel",
+  "level": 2,
+  "emoji": "🛫",
+  "exampleRu": "Наш рейс задержа́ли на два часа́.",
+  "exampleUz": "Reysimizni ikki soatga kechiktirishdi.",
+  "gender": "m",
+  "cases": [
+   "ре́йса",
+   "ре́йсу",
+   "рейс",
+   "ре́йсом",
+   "ре́йсе"
+  ]
+ },
+ {
+  "id": "zabronirovatj",
+  "ru": "заброни́ровать",
+  "uz": "bron qilmoq",
+  "partOfSpeech": "verb",
+  "topic": "travel",
+  "level": 2,
+  "emoji": "📲",
+  "exampleRu": "Я хочу́ заброни́ровать но́мер.",
+  "exampleUz": "Xona bron qilmoqchiman.",
+  "aspect": "pf",
+  "pair": "брони́ровать",
+  "forms": [
+   "заброни́рую",
+   "заброни́руешь",
+   "заброни́руют"
+  ]
+ },
+ {
+  "id": "puteshestvovatj",
+  "ru": "путеше́ствовать",
+  "uz": "sayohat qilmoq",
+  "partOfSpeech": "verb",
+  "topic": "travel",
+  "level": 2,
+  "emoji": "🌍",
+  "exampleRu": "Мы лю́бим путеше́ствовать на маши́не.",
+  "exampleUz": "Mashinada sayohat qilishni yaxshi ko'ramiz.",
+  "aspect": "ipf",
+  "forms": [
+   "путеше́ствую",
+   "путеше́ствуешь",
+   "путеше́ствуют"
+  ]
+ },
+ {
+  "id": "puteshestvie",
+  "ru": "путеше́ствие",
+  "uz": "sayohat",
+  "partOfSpeech": "noun",
+  "topic": "travel",
+  "level": 2,
+  "emoji": "🧭",
+  "exampleRu": "Э́то бы́ло незабыва́емое путеше́ствие.",
+  "exampleUz": "Bu unutilmas sayohat edi.",
+  "gender": "n",
+  "cases": [
+   "путеше́ствия",
+   "путеше́ствию",
+   "путеше́ствие",
+   "путеше́ствием",
+   "путеше́ствии"
+  ]
+ },
+ {
+  "id": "zapolnitj",
+  "ru": "запо́лнить",
+  "uz": "to'ldirmoq (blanka)",
+  "partOfSpeech": "verb",
+  "topic": "travel",
+  "level": 2,
+  "emoji": "📝",
+  "exampleRu": "Запо́лните э́ту анке́ту, пожа́луйста.",
+  "exampleUz": "Bu anketani to'ldiring, iltimos.",
+  "aspect": "pf",
+  "pair": "заполня́ть",
+  "forms": [
+   "запо́лню",
+   "запо́лнишь",
+   "запо́лнят"
+  ]
+ },
+ {
+  "id": "tamozhnya",
+  "ru": "тамо́жня",
+  "uz": "bojxona",
+  "partOfSpeech": "noun",
+  "topic": "travel",
+  "level": 3,
+  "emoji": "🛃",
+  "exampleRu": "На тамо́жне прове́рили все су́мки.",
+  "exampleUz": "Bojxonada hamma sumkalarni tekshirishdi.",
+  "gender": "f",
+  "cases": [
+   "тамо́жни",
+   "тамо́жне",
+   "тамо́жню",
+   "тамо́жней",
+   "тамо́жне"
+  ],
+  "place": "на"
+ },
+ {
+  "id": "inostranets",
+  "ru": "иностра́нец",
+  "uz": "chet ellik",
+  "partOfSpeech": "noun",
+  "topic": "travel",
+  "level": 2,
+  "emoji": "🌐",
+  "exampleRu": "Здесь мно́го иностра́нцев.",
+  "exampleUz": "Bu yerda chet elliklar ko'p.",
+  "gender": "m",
+  "animate": true,
+  "cases": [
+   "иностра́нца",
+   "иностра́нцу",
+   "иностра́нца",
+   "иностра́нцем",
+   "иностра́нце"
+  ],
+  "plural": "иностра́нцы",
+  "genitive": "иностра́нца"
+ },
+ {
+  "id": "grazhdanstvo",
+  "ru": "гражда́нство",
+  "uz": "fuqarolik",
+  "partOfSpeech": "noun",
+  "topic": "travel",
+  "level": 3,
+  "emoji": "🏳️",
+  "exampleRu": "Како́е у вас гражда́нство?",
+  "exampleUz": "Fuqaroligingiz qanday?",
+  "gender": "n",
+  "cases": [
+   "гражда́нства",
+   "гражда́нству",
+   "гражда́нство",
+   "гражда́нством",
+   "гражда́нстве"
+  ]
+ },
+ {
+  "id": "registratsiya-po-mestu-zhiteljstva",
+  "ru": "регистра́ция по ме́сту жи́тельства",
+  "uz": "yashash joyi bo'yicha ro'yxat",
+  "partOfSpeech": "phrase",
+  "topic": "travel",
+  "level": 4,
+  "emoji": "📄",
+  "exampleRu": "Нужна́ регистра́ция по ме́сту жи́тельства.",
+  "exampleUz": "Yashash joyi bo'yicha ro'yxatdan o'tish kerak."
+ },
+ {
+  "id": "migratsionnaya-karta",
+  "ru": "миграцио́нная ка́рта",
+  "uz": "migratsiya kartasi",
+  "partOfSpeech": "phrase",
+  "topic": "travel",
+  "level": 3,
+  "emoji": "🪪",
+  "exampleRu": "Не потеря́йте миграцио́нную ка́рту.",
+  "exampleUz": "Migratsiya kartasini yo'qotmang.",
+  "also": [
+   "миграционную"
+  ]
+ },
+ {
+  "id": "poteryatj",
+  "ru": "потеря́ть",
+  "uz": "yo'qotib qo'ymoq",
+  "partOfSpeech": "verb",
+  "topic": "travel",
+  "level": 1,
+  "emoji": "😰",
+  "exampleRu": "Я {потеря́л|потеря́ла} свой биле́т.",
+  "exampleUz": "Chiptamni yo'qotib qo'ydim.",
+  "aspect": "pf",
+  "pair": "теря́ть",
+  "forms": [
+   "потеря́ю",
+   "потеря́ешь",
+   "потеря́ют"
+  ]
+ },
+ {
+  "id": "perevod",
+  "ru": "перево́д",
+  "uz": "tarjima; pul o'tkazma",
+  "partOfSpeech": "noun",
+  "topic": "travel",
+  "level": 2,
+  "emoji": "🔤",
+  "exampleRu": "Мне ну́жен перево́д докуме́нтов.",
+  "exampleUz": "Menga hujjatlar tarjimasi kerak.",
+  "gender": "m",
+  "cases": [
+   "перево́да",
+   "перево́ду",
+   "перево́д",
+   "перево́дом",
+   "перево́де"
+  ]
+ },
+ {
+  "id": "perevodchik",
+  "ru": "перево́дчик",
+  "uz": "tarjimon",
+  "partOfSpeech": "noun",
+  "topic": "travel",
+  "level": 2,
+  "emoji": "🗣️",
+  "exampleRu": "Нам ну́жен перево́дчик с узбе́кского.",
+  "exampleUz": "Bizga o'zbek tilidan tarjimon kerak.",
+  "gender": "m",
+  "animate": true,
+  "cases": [
+   "перево́дчика",
+   "перево́дчику",
+   "перево́дчика",
+   "перево́дчиком",
+   "перево́дчике"
+  ]
+ },
+ {
+  "id": "yazyk",
+  "ru": "язы́к",
+  "uz": "til",
+  "partOfSpeech": "noun",
+  "topic": "travel",
+  "level": 1,
+  "emoji": "👅",
+  "exampleRu": "Ру́сский язы́к не тако́й тру́дный.",
+  "exampleUz": "Rus tili unchalik qiyin emas.",
+  "gender": "m",
+  "cases": [
+   "языка́",
+   "языку́",
+   "язы́к",
+   "языко́м",
+   "языке́"
+  ]
+ },
+ {
+  "id": "po-russki",
+  "ru": "по-ру́сски",
+  "uz": "ruscha",
+  "partOfSpeech": "adverb",
+  "topic": "travel",
+  "level": 1,
+  "emoji": "🇷🇺",
+  "exampleRu": "Как э́то бу́дет по-ру́сски?",
+  "exampleUz": "Bu ruscha qanday bo'ladi?"
+ },
+ {
+  "id": "po-uzbekski",
+  "ru": "по-узбе́кски",
+  "uz": "o'zbekcha",
+  "partOfSpeech": "adverb",
+  "topic": "travel",
+  "level": 1,
+  "emoji": "🇺🇿",
+  "exampleRu": "Здесь кто-нибудь говори́т по-узбе́кски?",
+  "exampleUz": "Bu yerda kimdir o'zbekcha gapiradimi?"
+ },
+ {
+  "id": "ekskursiya",
+  "ru": "экску́рсия",
+  "uz": "ekskursiya",
+  "partOfSpeech": "noun",
+  "topic": "travel",
+  "level": 2,
+  "emoji": "🎧",
+  "exampleRu": "Экску́рсия начина́ется у музе́я.",
+  "exampleUz": "Ekskursiya muzey oldidan boshlanadi.",
+  "gender": "f",
+  "cases": [
+   "экску́рсии",
+   "экску́рсии",
+   "экску́рсию",
+   "экску́рсией",
+   "экску́рсии"
+  ],
+  "place": "на"
+ },
+ {
+  "id": "turist",
+  "ru": "тури́ст",
+  "uz": "sayyoh",
+  "partOfSpeech": "noun",
+  "topic": "travel",
+  "level": 2,
+  "emoji": "📸",
+  "exampleRu": "Ле́том в Самарка́нде мно́го тури́стов.",
+  "exampleUz": "Yozda Samarqandda sayyohlar ko'p.",
+  "gender": "m",
+  "animate": true,
+  "cases": [
+   "тури́ста",
+   "тури́сту",
+   "тури́ста",
+   "тури́стом",
+   "тури́сте"
+  ]
+ },
+ {
+  "id": "suvenir",
+  "ru": "сувени́р",
+  "uz": "esdalik sovg'a",
+  "partOfSpeech": "noun",
+  "topic": "travel",
+  "level": 2,
+  "emoji": "🎎",
+  "exampleRu": "Я {купи́л|купи́ла} сувени́ры для родны́х.",
+  "exampleUz": "Yaqinlarimga esdalik sovg'alar oldim.",
+  "gender": "m",
+  "cases": [
+   "сувени́ра",
+   "сувени́ру",
+   "сувени́р",
+   "сувени́ром",
+   "сувени́ре"
+  ]
+ },
+ {
+  "id": "plyazh",
+  "ru": "пляж",
+  "uz": "plyaj",
+  "partOfSpeech": "noun",
+  "topic": "travel",
+  "level": 2,
+  "emoji": "🏖️",
+  "exampleRu": "До пля́жа пять мину́т пешко́м.",
+  "exampleUz": "Plyajgacha piyoda besh daqiqa.",
+  "gender": "m",
+  "cases": [
+   "пля́жа",
+   "пля́жу",
+   "пляж",
+   "пля́жем",
+   "пля́же"
+  ],
+  "place": "на"
+ },
+ {
+  "id": "posadka",
+  "ru": "поса́дка",
+  "uz": "bortga chiqish; qo'nish",
+  "partOfSpeech": "noun",
+  "topic": "travel",
+  "level": 3,
+  "emoji": "🛬",
+  "exampleRu": "Поса́дка на рейс уже́ начала́сь.",
+  "exampleUz": "Reysga chiqish boshlandi.",
+  "gender": "f",
+  "cases": [
+   "поса́дки",
+   "поса́дке",
+   "поса́дку",
+   "поса́дкой",
+   "поса́дке"
+  ]
+ },
+ {
+  "id": "kupe",
+  "ru": "купе́",
+  "uz": "kupe",
+  "partOfSpeech": "noun",
+  "topic": "travel",
+  "level": 3,
+  "emoji": "🚃",
+  "exampleRu": "У нас биле́ты в купе́.",
+  "exampleUz": "Chiptalarimiz kupega.",
+  "gender": "n",
+  "indeclinable": true,
+  "place": "в"
+ },
+ {
+  "id": "vagon",
+  "ru": "ваго́н",
+  "uz": "vagon",
+  "partOfSpeech": "noun",
+  "topic": "travel",
+  "level": 2,
+  "emoji": "🚃",
+  "exampleRu": "Наш ваго́н — седьмо́й.",
+  "exampleUz": "Vagonimiz — yettinchi.",
+  "gender": "m",
+  "cases": [
+   "ваго́на",
+   "ваго́ну",
+   "ваго́н",
+   "ваго́ном",
+   "ваго́не"
+  ],
+  "place": "в"
+ },
+ {
+  "id": "polka",
+  "ru": "по́лка",
+  "uz": "tokcha; poyezddagi joy",
+  "partOfSpeech": "noun",
+  "topic": "travel",
+  "level": 2,
+  "emoji": "🛏️",
+  "exampleRu": "У меня́ ни́жняя по́лка.",
+  "exampleUz": "Mening joyim pastki.",
+  "gender": "f",
+  "cases": [
+   "по́лки",
+   "по́лке",
+   "по́лку",
+   "по́лкой",
+   "по́лке"
+  ],
+  "place": "на"
+ },
+ {
+  "id": "provodnik",
+  "ru": "проводни́к",
+  "uz": "poyezd kuzatuvchisi",
+  "partOfSpeech": "noun",
+  "topic": "travel",
+  "level": 3,
+  "emoji": "🧑‍✈️",
+  "exampleRu": "Проводни́к принесёт чай и бельё.",
+  "exampleUz": "Kuzatuvchi choy va choyshab keltiradi.",
+  "gender": "m",
+  "animate": true,
+  "cases": [
+   "проводника́",
+   "проводнику́",
+   "проводника́",
+   "проводнико́м",
+   "проводнике́"
+  ]
+ },
+ {
+  "id": "opozdanie",
+  "ru": "опозда́ние",
+  "uz": "kechikish",
+  "partOfSpeech": "noun",
+  "topic": "travel",
+  "level": 3,
+  "emoji": "⏰",
+  "exampleRu": "Опозда́ние по́езда — со́рок мину́т.",
+  "exampleUz": "Poyezd kechikishi — qirq daqiqa.",
+  "gender": "n",
+  "cases": [
+   "опозда́ния",
+   "опозда́нию",
+   "опозда́ние",
+   "опозда́нием",
+   "опозда́нии"
+  ]
+ },
+ {
+  "id": "obratnyy-bilet",
+  "ru": "обра́тный биле́т",
+  "uz": "qaytish chiptasi",
+  "partOfSpeech": "phrase",
+  "topic": "travel",
+  "level": 2,
+  "emoji": "🎟️",
+  "exampleRu": "Вам ну́жен обра́тный биле́т?",
+  "exampleUz": "Sizga qaytish chiptasi kerakmi?"
+ },
+ {
+  "id": "tuda-i-obratno",
+  "ru": "туда́ и обра́тно",
+  "uz": "borib-kelish",
+  "partOfSpeech": "phrase",
+  "topic": "travel",
+  "level": 2,
+  "emoji": "🔄",
+  "exampleRu": "Два биле́та туда́ и обра́тно.",
+  "exampleUz": "Ikkita borib-kelish chiptasi."
+ },
+ {
+  "id": "svobodnyy-nomer",
+  "ru": "свобо́дный но́мер",
+  "uz": "bo'sh xona",
+  "partOfSpeech": "phrase",
+  "topic": "travel",
+  "level": 2,
+  "emoji": "🛎️",
+  "exampleRu": "У вас есть свобо́дный но́мер?",
+  "exampleUz": "Sizda bo'sh xona bormi?"
+ },
+ {
+  "id": "nochyovka",
+  "ru": "ночёвка",
+  "uz": "tunash",
+  "partOfSpeech": "noun",
+  "topic": "travel",
+  "level": 4,
+  "emoji": "🏕️",
+  "exampleRu": "Пое́здка в го́ры с ночёвкой.",
+  "exampleUz": "Tunab kelinadigan tog' safari.",
+  "gender": "f",
+  "cases": [
+   "ночёвки",
+   "ночёвке",
+   "ночёвку",
+   "ночёвкой",
+   "ночёвке"
+  ]
+ },
+ {
+  "id": "otpravlenie",
+  "ru": "отправле́ние",
+  "uz": "jo'nash",
+  "partOfSpeech": "noun",
+  "topic": "travel",
+  "level": 3,
+  "emoji": "🚉",
+  "exampleRu": "До отправле́ния по́езда де́сять мину́т.",
+  "exampleUz": "Poyezd jo'nashiga o'n daqiqa bor.",
+  "gender": "n",
+  "cases": [
+   "отправле́ния",
+   "отправле́нию",
+   "отправле́ние",
+   "отправле́нием",
+   "отправле́нии"
+  ]
+ },
+ {
+  "id": "pribytie",
+  "ru": "прибы́тие",
+  "uz": "yetib kelish",
+  "partOfSpeech": "noun",
+  "topic": "travel",
+  "level": 3,
+  "emoji": "🛬",
+  "exampleRu": "Прибы́тие по расписа́нию в семь.",
+  "exampleUz": "Jadval bo'yicha yettida yetib keladi.",
+  "gender": "n",
+  "cases": [
+   "прибы́тия",
+   "прибы́тию",
+   "прибы́тие",
+   "прибы́тием",
+   "прибы́тии"
+  ]
+ },
+ {
+  "id": "raspisanie",
+  "ru": "расписа́ние",
+  "uz": "jadval",
+  "partOfSpeech": "noun",
+  "topic": "travel",
+  "level": 2,
+  "emoji": "🗓️",
+  "exampleRu": "Посмотри́ расписа́ние авто́бусов.",
+  "exampleUz": "Avtobuslar jadvaliga qara.",
+  "gender": "n",
+  "cases": [
+   "расписа́ния",
+   "расписа́нию",
+   "расписа́ние",
+   "расписа́нием",
+   "расписа́нии"
+  ]
+ },
+ {
+  "id": "platforma",
+  "ru": "платфо́рма",
+  "uz": "platforma",
+  "partOfSpeech": "noun",
+  "topic": "travel",
+  "level": 2,
+  "emoji": "🚉",
+  "exampleRu": "По́езд отхо́дит от второ́й платфо́рмы.",
+  "exampleUz": "Poyezd ikkinchi platformadan jo'naydi.",
+  "gender": "f",
+  "cases": [
+   "платфо́рмы",
+   "платфо́рме",
+   "платфо́рму",
+   "платфо́рмой",
+   "платфо́рме"
+  ],
+  "place": "на"
+ },
+ {
+  "id": "karta-goroda",
+  "ru": "ка́рта го́рода",
+  "uz": "shahar xaritasi",
+  "partOfSpeech": "phrase",
+  "topic": "travel",
+  "level": 2,
+  "emoji": "🗺️",
+  "exampleRu": "У вас есть ка́рта го́рода?",
+  "exampleUz": "Shahar xaritasi bormi?"
+ },
+ {
+  "id": "sobratj",
+  "ru": "собра́ть",
+  "uz": "yig'moq",
+  "partOfSpeech": "verb",
+  "topic": "travel",
+  "level": 2,
+  "emoji": "🧳",
+  "exampleRu": "Я ещё не {собра́л|собрала́} ве́щи.",
+  "exampleUz": "Narsalarimni hali yig'maganman.",
+  "aspect": "pf",
+  "pair": "собира́ть",
+  "forms": [
+   "соберу́",
+   "соберёшь",
+   "соберу́т"
+  ]
+ },
+ {
+  "id": "veschj",
+  "ru": "вещь",
+  "uz": "narsa, buyum",
+  "partOfSpeech": "noun",
+  "topic": "travel",
+  "level": 1,
+  "emoji": "📦",
+  "exampleRu": "Не забу́дьте свои́ ве́щи.",
+  "exampleUz": "Narsalaringizni unutmang.",
+  "gender": "f",
+  "cases": [
+   "ве́щи",
+   "ве́щи",
+   "вещь",
+   "ве́щью",
+   "ве́щи"
+  ]
+ },
+ {
+  "id": "razreshenie",
+  "ru": "разреше́ние",
+  "uz": "ruxsat, ruxsatnoma",
+  "partOfSpeech": "noun",
+  "topic": "travel",
+  "level": 3,
+  "emoji": "✅",
+  "exampleRu": "Для рабо́ты ну́жно разреше́ние.",
+  "exampleUz": "Ishlash uchun ruxsatnoma kerak.",
+  "gender": "n",
+  "cases": [
+   "разреше́ния",
+   "разреше́нию",
+   "разреше́ние",
+   "разреше́нием",
+   "разреше́нии"
+  ]
+ },
+ {
+  "id": "anketa",
+  "ru": "анке́та",
+  "uz": "anketa",
+  "partOfSpeech": "noun",
+  "topic": "travel",
+  "level": 2,
+  "emoji": "📋",
+  "exampleRu": "Анке́ту на́до запо́лнить печа́тными бу́квами.",
+  "exampleUz": "Anketani bosma harflar bilan to'ldirish kerak.",
+  "gender": "f",
+  "cases": [
+   "анке́ты",
+   "анке́те",
+   "анке́ту",
+   "анке́той",
+   "анке́те"
+  ]
+ },
+ {
+  "id": "familiya",
+  "ru": "фами́лия",
+  "uz": "familiya",
+  "partOfSpeech": "noun",
+  "topic": "travel",
+  "level": 1,
+  "emoji": "📛",
+  "exampleRu": "Как пи́шется ва́ша фами́лия?",
+  "exampleUz": "Familiyangiz qanday yoziladi?",
+  "gender": "f",
+  "cases": [
+   "фами́лии",
+   "фами́лии",
+   "фами́лию",
+   "фами́лией",
+   "фами́лии"
+  ]
+ },
+ {
+  "id": "otchestvo",
+  "ru": "о́тчество",
+  "uz": "otasining ismi",
+  "partOfSpeech": "noun",
+  "topic": "travel",
+  "level": 2,
+  "emoji": "🧔",
+  "exampleRu": "Укажи́те и́мя, фами́лию и о́тчество.",
+  "exampleUz": "Ism, familiya va otangiz ismini ko'rsating.",
+  "gender": "n",
+  "cases": [
+   "о́тчества",
+   "о́тчеству",
+   "о́тчество",
+   "о́тчеством",
+   "о́тчестве"
+  ],
+  "note": "Rasmiy murojaat: ism + отчество (Анна Сергеевна)."
+ },
+ {
+  "id": "data-rozhdeniya",
+  "ru": "да́та рожде́ния",
+  "uz": "tug'ilgan sana",
+  "partOfSpeech": "phrase",
+  "topic": "travel",
+  "level": 2,
+  "emoji": "🎂",
+  "exampleRu": "Напиши́те да́ту рожде́ния здесь.",
+  "exampleUz": "Tug'ilgan sanangizni shu yerga yozing.",
+  "also": [
+   "дату"
+  ]
+ },
+ {
+  "id": "grazhdanin",
+  "ru": "{граждани́н|гражда́нка}",
+  "uz": "fuqaro",
+  "partOfSpeech": "noun",
+  "topic": "travel",
+  "level": 3,
+  "emoji": "🧍",
+  "exampleRu": "Я {граждани́н|гражда́нка} Узбекиста́на.",
+  "exampleUz": "Men O'zbekiston fuqarosiman.",
+  "gender": "m",
+  "animate": true
+ },
+ {
+  "id": "shtraf",
+  "ru": "штраф",
+  "uz": "jarima",
+  "partOfSpeech": "noun",
+  "topic": "travel",
+  "level": 4,
+  "emoji": "🧾",
+  "exampleRu": "Мне вы́писали штраф за парко́вку.",
+  "exampleUz": "To'xtash joyi uchun jarima yozishdi.",
+  "gender": "m",
+  "cases": [
+   "штра́фа",
+   "штра́фу",
+   "штраф",
+   "штра́фом",
+   "штра́фе"
+  ]
+ }
+]

@@ -1,66 +1,98 @@
-import type { Pattern, SlotType, Word } from '../content/types'
-import { normalize } from './text'
+import type { NounCase, Pattern, StudioSpec, Word } from '../content/types'
+import { genderVariants, normalize } from './text'
 
-const ING_IRREGULAR: Record<string, string> = {
-  be: 'being', see: 'seeing', flee: 'fleeing', agree: 'agreeing', die: 'dying', lie: 'lying', tie: 'tying',
-  visit: 'visiting', open: 'opening', listen: 'listening', happen: 'happening', travel: 'traveling', cancel: 'canceling',
-  enter: 'entering', offer: 'offering', order: 'ordering', answer: 'answering', remember: 'remembering', wonder: 'wondering',
-  cover: 'covering', deliver: 'delivering', borrow: 'borrowing', follow: 'following', fix: 'fixing', mix: 'mixing',
-  relax: 'relaxing', snow: 'snowing', show: 'showing', grow: 'growing', play: 'playing', stay: 'staying', pay: 'paying',
-  forget: 'forgetting', begin: 'beginning', prefer: 'preferring', admit: 'admitting', refer: 'referring',
-  edit: 'editing', limit: 'limiting', wait: 'waiting', eat: 'eating', rain: 'raining', cook: 'cooking',
-  meet: 'meeting', sleep: 'sleeping', need: 'needing', feel: 'feeling', look: 'looking', read: 'reading', cool: 'cooling',
+const CASES: NounCase[] = ['gen', 'dat', 'acc', 'ins', 'pre']
+
+/** Otning kerakli kelishigi; turlanmaydigan so'z (метро, кофе) o'zgarmaydi. */
+export function caseForm(w: Word, c: NounCase): string {
+  return w.cases?.[CASES.indexOf(c)] ?? w.ru
 }
 
-/** Fe'lga -ing qo'shish (phrasal fe'lda birinchi so'zga). */
-export function toIng(verb: string): string {
-  const [head = '', ...rest] = verb.trim().split(/\s+/)
-  const w = head.toLowerCase()
-  let ing: string
-  if (ING_IRREGULAR[w]) ing = ING_IRREGULAR[w] as string
-  else if (w.endsWith('ie')) ing = `${w.slice(0, -2)}ying`
-  else if (w.endsWith('ee') || w.endsWith('ye') || w.endsWith('oe')) ing = `${w}ing`
-  else if (w.endsWith('e') && w.length > 2) ing = `${w.slice(0, -1)}ing`
-  else if (/^[^aeiou]*[aeiou][bdgklmnprtv]$/.test(w) && w.length <= 4) ing = `${w}${w.slice(-1)}ing`
-  else ing = `${w}ing`
-  return [ing, ...rest].join(' ')
+/** Fe'lning kerakli aspekti: o'zi mos kelmasa — juftining birinchisi. */
+export function aspectForm(w: Word, aspect: 'ipf' | 'pf'): string {
+  if (!w.aspect || w.aspect === aspect || w.aspect === 'both' || !w.pair) return w.ru
+  return (w.pair.split(/\s*\/\s*/)[0] as string) || w.ru
 }
 
-export function withArticle(noun: string): string {
-  const n = noun.trim()
-  if (/^(the|a|an|my|your|some|any)\s/i.test(n)) return n
-  return /^[aeiou]/i.test(n) && !/^(u[nr]i|use|eu|one)/i.test(n) ? `an ${n}` : `a ${n}`
+function adjForm(w: Word, code: 'f' | 'n' | 'pl'): string {
+  return w.adj?.[code === 'f' ? 0 : code === 'n' ? 1 : 2] ?? w.ru
 }
 
-/** Shablonni to'ldirish: {x}, {x:ing}, {x:a}. */
-export function fillTemplate(template: string, word: string): string {
+/**
+ * Shablonni to'ldirish:
+ *  {x} — lug'at shakli; {x:gen|dat|acc|ins|pre} — ot kelishigi; {x:ipf|pf} — fe'l aspekti;
+ *  {x:f|n|pl} — sifat shakli; {agr:нужен|нужна|нужно|нужны} — ot jinsiga moslashuvchi so'z; {vna} — в/на.
+ */
+export function fillTemplate(template: string, w: Word): string {
   return template
-    .replace(/\{x:ing\}/g, toIng(word))
-    .replace(/\{x:a\}/g, withArticle(word))
-    .replace(/\{x\}/g, word.trim())
+    .replace(/\{agr:([^{}|]*)\|([^{}|]*)\|([^{}|]*)\|([^{}|]*)\}/g, (_, m: string, f: string, n: string, pl: string) => ({ m, f, n, pl })[w.gender ?? 'm'])
+    .replace(/\{vna\}/g, w.place ?? 'в')
+    .replace(/\{x(?::(\w+))?\}/g, (_, code?: string) => {
+      if (!code) return w.ru
+      if ((CASES as string[]).includes(code)) return caseForm(w, code as NounCase)
+      if (code === 'ipf' || code === 'pf') return aspectForm(w, code)
+      return adjForm(w, code as 'f' | 'n' | 'pl')
+    })
 }
 
-/** Studiyada tanlash mumkin bo'lgan so'zlar: slot turiga mos. */
-export function slotMatches(slot: SlotType, w: Word): boolean {
-  switch (slot) {
+/** Tanlanmagan shablonning ko'rinishi: bo'sh joylar ___ bilan. */
+export function previewTemplate(template: string): string {
+  return template
+    .replace(/\{agr:([^{}|]*)\|[^{}]*\}/g, '$1…')
+    .replace(/\{vna\}/g, 'в/на')
+    .replace(/\{x(:\w+)?\}/g, '___')
+}
+
+const CASE_UZ: Record<NounCase, string> = {
+  gen: 'родительный (кого? чего?)', dat: 'дательный (кому? чему?)', acc: 'винительный (кого? что?)', ins: 'творительный (кем? чем?)', pre: 'предложный (о ком? где?)',
+}
+
+/** Foydalanuvchiga: bo'sh joyga qanday shakl tushadi. */
+export function slotLabel(spec: StudioSpec, template: string): string {
+  const code = template.match(/\{x:(\w+)\}/)?.[1]
+  switch (spec.slot) {
     case 'verb':
-      return w.partOfSpeech === 'verb' || w.partOfSpeech === 'phrasal verb'
+      return code === 'pf' ? 'fe’l, tugallangan (совершенный)' : code === 'ipf' ? 'fe’l, davomli (несовершенный)' : 'fe’l, infinitiv'
     case 'noun':
-      return w.partOfSpeech === 'noun'
+      return code && code in CASE_UZ ? `ot, ${CASE_UZ[code as NounCase]}` : 'ot, именительный (кто? что?)'
     case 'adjective':
-      return w.partOfSpeech === 'adjective'
+      return code === 'f' ? 'sifat, женский род' : code === 'n' ? 'sifat, средний род' : code === 'pl' ? 'sifat, ko‘plik' : 'sifat, мужской род'
+    case 'none':
+      return ''
+  }
+}
+
+/** Studiyada tanlash mumkin bo'lgan so'zlar: slot turi, kelishik va aspektga mos. */
+export function slotMatches(spec: StudioSpec, w: Word): boolean {
+  const all = [spec.template, ...spec.alternatives].join(' ')
+  switch (spec.slot) {
+    case 'verb': {
+      if (w.partOfSpeech !== 'verb') return false
+      const need = all.includes('{x:pf}') ? 'pf' : all.includes('{x:ipf}') ? 'ipf' : null
+      return !need || w.aspect === need || w.aspect === 'both' || !!w.pair
+    }
+    case 'noun':
+      if (w.partOfSpeech !== 'noun' || !w.gender) return false
+      if (/\{x:(gen|dat|acc|ins|pre)\}/.test(all) && !w.cases && !w.indeclinable) return false
+      if (spec.only === 'place') return !!w.place
+      if (spec.only === 'person') return !!w.animate
+      if (spec.only === 'thing') return !w.animate && !w.place
+      return true
+    case 'adjective':
+      return w.partOfSpeech === 'adjective' && !!w.adj
     case 'none':
       return false
   }
 }
 
-/** Foydalanuvchi o'zi yozgan gap andozaga mosmi? */
+/** Foydalanuvchi o'zi yozgan gap andozaga mosmi? Bo'lak so'z boshidan mos kelsa yetadi (нуж → нужен/нужна). */
 export function matchesCheck(sentence: string, checks: readonly string[]): boolean {
-  const s = ` ${normalize(sentence)} `
-  return checks.some((frag) => {
-    if (frag.startsWith('re:')) return new RegExp(frag.slice(3), 'i').test(s)
-    const f = normalize(frag)
-    return s.includes(` ${f} `) || s.includes(` ${f}`)
+  return genderVariants(sentence).some((variant) => {
+    const s = ` ${normalize(variant)} `
+    return checks.some((frag) => {
+      if (frag.startsWith('re:')) return new RegExp(frag.slice(3), 'iu').test(s)
+      return genderVariants(frag).some((f) => s.includes(` ${normalize(f)}`))
+    })
   })
 }
 
@@ -73,5 +105,5 @@ export function capitalize(s: string): string {
 }
 
 export function wordCount(s: string): number {
-  return s.trim().split(/\s+/).filter(Boolean).length
+  return s.trim().split(/\s+/).filter((t) => /[\p{L}\d]/u.test(t)).length
 }

@@ -1,7 +1,7 @@
 import type { Course, Lesson, Pattern, Scene, TopicId, Word } from '../../content/types'
 import { createRng, hashString, sample, shuffle, type Rng } from '../rng'
 import { isLearned, sortByUrgency, type SrsCard } from '../srs'
-import { blankTarget, tokenize } from '../text'
+import { blankTarget, normalize, tokenize } from '../text'
 import { SESSION_VERSION, type SessionMode, type SessionState, type Section, type Step, type StepDraft } from './types'
 
 /** Sessiya qurish uchun kerak bo'lgan hamma narsa — sof funksiya, test qilinadi. */
@@ -109,7 +109,7 @@ function learnedWordIds(ctx: BuildContext): string[] {
 // ---------- mashq generatorlari ----------
 
 function distractorWords(ctx: BuildContext, target: Word, n: number, rng: Rng): string[] {
-  const all = Object.values(ctx.words).filter((w) => w.id !== target.id && w.uz !== target.uz && w.en.toLowerCase() !== target.en.toLowerCase())
+  const all = Object.values(ctx.words).filter((w) => w.id !== target.id && w.uz !== target.uz && w.ru.toLowerCase() !== target.ru.toLowerCase())
   const sameTopic = all.filter((w) => w.topic === target.topic && w.partOfSpeech === target.partOfSpeech)
   const samePos = all.filter((w) => w.partOfSpeech === target.partOfSpeech)
   const picked: string[] = []
@@ -129,11 +129,11 @@ function choiceOptions(ctx: BuildContext, w: Word, rng: Rng, n = 3): string[] {
 
 /** Chiplar uchun ortiqcha so'zlar: boshqa gaplardan, maqsad gapda yo'qlari. */
 function extraChips(ctx: BuildContext, sentence: string, n: number, rng: Rng): string[] {
-  const inSentence = new Set(tokenize(sentence).map((t) => t.toLowerCase().replace(/[.,!?]/g, '')))
+  const inSentence = new Set(tokenize(sentence).map(normalize))
   const pool = Object.values(ctx.words)
-    .flatMap((w) => tokenize(w.exampleEn))
-    .map((t) => t.replace(/[.,!?]/g, ''))
-    .filter((t) => t.length > 1 && !inSentence.has(t.toLowerCase()))
+    .flatMap((w) => tokenize(w.exampleRu))
+    .map((t) => t.replace(/[.,!?;:«»"…]/g, ''))
+    .filter((t) => normalize(t).length > 1 && !t.includes('{') && !/^\p{Lu}/u.test(t) && !inSentence.has(normalize(t)))
   return sample(Array.from(new Set(pool)), n, rng)
 }
 
@@ -159,7 +159,7 @@ function addNewWordBlock(b: Builder, ctx: BuildContext, ids: string[], rng: Rng,
   order.forEach((id, i) => {
     const w = ctx.words[id] as Word
     const k = i % 3
-    if (k === 0) b.add('new', { kind: 'mc', wordId: id, dir: 'uz-en', options: choiceOptions(ctx, w, rng) })
+    if (k === 0) b.add('new', { kind: 'mc', wordId: id, dir: 'uz-ru', options: choiceOptions(ctx, w, rng) })
     else if (k === 1) b.add('new', { kind: 'listening', wordId: id, options: choiceOptions(ctx, w, rng) })
     else b.add('new', { kind: 'type', wordId: id })
   })
@@ -168,15 +168,15 @@ function addNewWordBlock(b: Builder, ctx: BuildContext, ids: string[], rng: Rng,
 function addPatternBlock(b: Builder, ctx: BuildContext, p: Pattern, review: boolean, rng: Rng, count: number) {
   b.add('pattern', { kind: 'pattern', patternId: p.id, review })
   const ex = shuffle(p.examples, rng)
-  const kinds = ['order', 'uz-en', 'en-uz', 'order', 'uz-en'] as const
+  const kinds = ['order', 'uz-ru', 'ru-uz', 'order', 'uz-ru'] as const
   for (let i = 0; i < Math.min(count, ex.length); i++) {
-    const e = ex[i] as { en: string; uz: string }
+    const e = ex[i] as { ru: string; uz: string }
     const kind = kinds[i % kinds.length]
-    if (kind === 'order') b.add('pattern', { kind: 'order', en: e.en, uz: e.uz, extra: extraChips(ctx, e.en, 2, rng), patternId: p.id })
-    else if (kind === 'uz-en') b.add('pattern', { kind: 'uz-en', en: e.en, uz: e.uz, extra: extraChips(ctx, e.en, 3, rng), patternId: p.id })
+    if (kind === 'order') b.add('pattern', { kind: 'order', ru: e.ru, uz: e.uz, extra: extraChips(ctx, e.ru, 2, rng), patternId: p.id })
+    else if (kind === 'uz-ru') b.add('pattern', { kind: 'uz-ru', ru: e.ru, uz: e.uz, extra: extraChips(ctx, e.ru, 3, rng), patternId: p.id })
     else {
       const { options, answer } = uzOptionsFor(ctx, e.uz, rng, [...p.examples.map((x) => x.uz), ...allPatternUz(ctx)])
-      b.add('pattern', { kind: 'en-uz', en: e.en, options, answer, patternId: p.id })
+      b.add('pattern', { kind: 'ru-uz', ru: e.ru, options, answer, patternId: p.id })
     }
   }
 }
@@ -186,23 +186,47 @@ function addBuilderGame(b: Builder, ctx: BuildContext, wordIds: string[], rng: R
   ids.forEach((id, i) => {
     const w = ctx.words[id] as Word
     if (i % 2 === 0) {
-      b.add('builder', { kind: 'order', en: w.exampleEn, uz: w.exampleUz, extra: extraChips(ctx, w.exampleEn, 2, rng), wordId: w.id })
+      b.add('builder', { kind: 'order', ru: w.exampleRu, uz: w.exampleUz, extra: extraChips(ctx, w.exampleRu, 2, rng), wordId: w.id })
     } else {
       const gap = gapStepFor(ctx, w, rng)
       if (gap) b.add('builder', gap)
-      else b.add('builder', { kind: 'uz-en', en: w.exampleEn, uz: w.exampleUz, extra: extraChips(ctx, w.exampleEn, 3, rng), wordId: w.id })
+      else b.add('builder', { kind: 'uz-ru', ru: w.exampleRu, uz: w.exampleUz, extra: extraChips(ctx, w.exampleRu, 3, rng), wordId: w.id })
     }
   })
 }
 
+function commonSuffix(a: string, b: string): number {
+  let n = 0
+  while (n < a.length && n < b.length && a[a.length - 1 - n] === b[b.length - 1 - n]) n++
+  return n
+}
+
+/**
+ * Bo'sh joy: javob — so'zning gapdagi haqiqiy shakli (работе, купила). Chalg'ituvchilar ham boshqa misollardagi
+ * tayyor shakllar: qo'shimchasi o'xshashlari oldinga olinadi, shunda javobni qo'shimchadan "topib" bo'lmaydi.
+ */
 function gapStepFor(ctx: BuildContext, w: Word, rng: Rng): StepDraft | null {
-  const blank = blankTarget(w.exampleEn, w.en)
+  const blank = blankTarget(w.exampleRu, w)
   if (!blank) return null
-  const wrong = distractorWords(ctx, w, 6, rng)
-    .map((id) => (ctx.words[id] as Word).en)
-    .filter((en) => en.toLowerCase() !== blank.answer.toLowerCase())
+  const answer = normalize(blank.answer)
+  const upper = /^\p{Lu}/u.test(blank.answer)
+  const seen = new Set([answer])
+  const wrong = distractorWords(ctx, w, 24, rng)
+    .map((id) => {
+      const d = ctx.words[id] as Word
+      return blankTarget(d.exampleRu, d)?.answer ?? d.ru
+    })
+    .filter((t) => {
+      const n = normalize(t)
+      if (seen.has(n)) return false
+      seen.add(n)
+      return true
+    })
+    .map((t, i) => ({ t, i, score: commonSuffix(normalize(t), answer) }))
+    .sort((a, b) => b.score - a.score || a.i - b.i)
     .slice(0, 3)
-  return { kind: 'gap', text: blank.text, full: w.exampleEn, uz: w.exampleUz, answer: blank.answer, options: shuffle([blank.answer, ...wrong], rng), wordId: w.id }
+    .map(({ t }) => (upper ? t.charAt(0).toUpperCase() : t.charAt(0).toLowerCase()) + t.slice(1))
+  return { kind: 'gap', text: blank.text, full: w.exampleRu, uz: w.exampleUz, answer: blank.answer, options: shuffle([blank.answer, ...wrong], rng), wordId: w.id }
 }
 
 function pickScene(ctx: BuildContext, rng: Rng, preferId?: string): Scene | undefined {
@@ -219,9 +243,9 @@ function pickScene(ctx: BuildContext, rng: Rng, preferId?: string): Scene | unde
 export function dialogueStepFor(ctx: BuildContext, scene: Scene, rng: Rng): StepDraft | null {
   if (!ctx.scenes || scene.lines.length < 3) return null
   const i = 1 + Math.floor(rng() * (scene.lines.length - 2))
-  const context = scene.lines.slice(Math.max(0, i - 2), i + 1).map((l) => ({ speaker: speakerName(scene, l.speaker), en: l.en, uz: l.uz }))
-  const correct = (scene.lines[i + 1] as { en: string }).en
-  const others = ctx.scenes.filter((s) => s.id !== scene.id).flatMap((s) => s.lines.map((l) => l.en))
+  const context = scene.lines.slice(Math.max(0, i - 2), i + 1).map((l) => ({ speaker: speakerName(scene, l.speaker), ru: l.ru, uz: l.uz }))
+  const correct = (scene.lines[i + 1] as { ru: string }).ru
+  const others = ctx.scenes.filter((s) => s.id !== scene.id).flatMap((s) => s.lines.map((l) => l.ru))
   const wrong = sample(others.filter((o) => o !== correct && o.length < 70), 2, rng)
   const options = shuffle([correct, ...wrong], rng)
   return { kind: 'dialogue', sceneId: scene.id, context, options, answer: options.indexOf(correct) }
@@ -240,13 +264,13 @@ function addProduce(b: Builder, p: Pattern) {
 }
 
 function addSpeakingDrill(b: Builder, ctx: BuildContext, p: Pattern | undefined, wordIds: string[], rng: Rng) {
-  const sentences: Array<{ en: string; uz: string; patternId?: string }> = []
+  const sentences: Array<{ ru: string; uz: string; patternId?: string }> = []
   if (p) sentences.push(...shuffle(p.examples, rng).slice(0, 2).map((e) => ({ ...e, patternId: p.id })))
   for (const id of shuffle(wordIds, rng)) {
     const w = ctx.words[id]
-    if (w && sentences.length < 3) sentences.push({ en: w.exampleEn, uz: w.exampleUz })
+    if (w && sentences.length < 3) sentences.push({ ru: w.exampleRu, uz: w.exampleUz })
   }
-  for (const s of sentences) b.add('speak', { kind: 'speak', en: s.en, uz: s.uz, patternId: s.patternId })
+  for (const s of sentences) b.add('speak', { kind: 'speak', ru: s.ru, uz: s.uz, patternId: s.patternId })
 }
 
 function quickGame(b: Builder, ctx: BuildContext, ids: string[], rng: Rng) {
@@ -361,10 +385,10 @@ export function buildBoss(ctx: BuildContext, topic: TopicId, topicTitle: string)
   pool.forEach((id, i) => {
     const w = ctx.words[id] as Word
     const k = i % 4
-    if (k === 0) b.add('quiz', { kind: 'mc', wordId: id, dir: 'en-uz', options: choiceOptions(ctx, w, rng) })
+    if (k === 0) b.add('quiz', { kind: 'mc', wordId: id, dir: 'ru-uz', options: choiceOptions(ctx, w, rng) })
     else if (k === 1) b.add('quiz', { kind: 'listening', wordId: id, options: choiceOptions(ctx, w, rng) })
     else if (k === 2) b.add('quiz', { kind: 'type', wordId: id })
-    else b.add('quiz', gapStepFor(ctx, w, rng) ?? { kind: 'mc', wordId: id, dir: 'uz-en', options: choiceOptions(ctx, w, rng) })
+    else b.add('quiz', gapStepFor(ctx, w, rng) ?? { kind: 'mc', wordId: id, dir: 'uz-ru', options: choiceOptions(ctx, w, rng) })
   })
   return base('boss', `Boss: ${topicTitle}`, ctx, b.steps, { target: topic })
 }
@@ -378,10 +402,10 @@ export function buildBonus(ctx: BuildContext, surprise: boolean): SessionState {
   ids.forEach((id, i) => {
     const w = ctx.words[id] as Word
     const kind = kinds[i % kinds.length]
-    if (kind === 'gap') b.add('bonus', gapStepFor(ctx, w, rng) ?? { kind: 'mc', wordId: id, dir: 'en-uz', options: choiceOptions(ctx, w, rng) })
+    if (kind === 'gap') b.add('bonus', gapStepFor(ctx, w, rng) ?? { kind: 'mc', wordId: id, dir: 'ru-uz', options: choiceOptions(ctx, w, rng) })
     else if (kind === 'type') b.add('bonus', { kind: 'type', wordId: id })
     else if (kind === 'listening') b.add('bonus', { kind: 'listening', wordId: id, options: choiceOptions(ctx, w, rng) })
-    else b.add('bonus', { kind: 'mc', wordId: id, dir: i % 2 ? 'uz-en' : 'en-uz', options: choiceOptions(ctx, w, rng) })
+    else b.add('bonus', { kind: 'mc', wordId: id, dir: i % 2 ? 'uz-ru' : 'ru-uz', options: choiceOptions(ctx, w, rng) })
   })
   return base('bonus', surprise ? 'Kutilmagan bonus raund!' : 'Yana bir raund', ctx, b.steps, { bonus: surprise })
 }

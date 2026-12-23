@@ -1,10 +1,10 @@
 /**
- * Kundalik nutq qamrovi bahosi. So'zlar foydalilik tartibida joylashgan;
- * Zipf qonuniga o'xshash og'irlik beriladi (1 / (rank + K)). Tadqiqotlarga ko'ra
- * eng ko'p ishlatiladigan ~1000 so'z oilasi og'zaki nutqning taxminan 80-85% ini qamraydi,
- * shuning uchun maksimal qiymat 85% ga cheklangan. Bu — rag'batlantiruvchi taxmin, aniq o'lchov emas.
+ * Kundalik nutq qamrovi bahosi. So'zlar foydalilik tartibida joylashgan; Zipf qonuniga o'xshash
+ * og'irlik beriladi (1 / (rank + K)). Rus tilida bitta so'zning shakllari ko'p (kelishik, jins, aspekt):
+ * lug'at shaklini bilish har bir shaklni taniy olishni bildirmaydi, shuning uchun 1000 so'z uchun
+ * yuqori chegara 75% (inglizchadagi 85% emas). Bu — rag'batlantiruvchi taxmin, aniq o'lchov emas.
  */
-export const MAX_COVERAGE = 85
+export const MAX_COVERAGE = 75
 const K = 8
 
 export function wordWeight(rank: number): number {

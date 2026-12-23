@@ -1,0 +1,922 @@
+[
+ {
+  "id": "kupitj",
+  "ru": "купи́ть",
+  "uz": "sotib olmoq",
+  "partOfSpeech": "verb",
+  "topic": "shopping",
+  "level": 1,
+  "emoji": "🛍️",
+  "exampleRu": "Мне на́до купи́ть хлеб.",
+  "exampleUz": "Non sotib olishim kerak.",
+  "aspect": "pf",
+  "pair": "покупа́ть",
+  "forms": [
+   "куплю́",
+   "ку́пишь",
+   "ку́пят"
+  ]
+ },
+ {
+  "id": "magazin",
+  "ru": "магази́н",
+  "uz": "do'kon",
+  "partOfSpeech": "noun",
+  "topic": "shopping",
+  "level": 1,
+  "emoji": "🏪",
+  "exampleRu": "Магази́н рабо́тает без выходны́х.",
+  "exampleUz": "Do'kon dam olish kunisiz ishlaydi.",
+  "gender": "m",
+  "cases": [
+   "магази́на",
+   "магази́ну",
+   "магази́н",
+   "магази́ном",
+   "магази́не"
+  ],
+  "place": "в"
+ },
+ {
+  "id": "bazar",
+  "ru": "база́р",
+  "uz": "bozor",
+  "partOfSpeech": "noun",
+  "topic": "shopping",
+  "level": 1,
+  "emoji": "🧺",
+  "exampleRu": "На база́ре всё деше́вле.",
+  "exampleUz": "Bozorda hamma narsa arzonroq.",
+  "gender": "m",
+  "cases": [
+   "база́ра",
+   "база́ру",
+   "база́р",
+   "база́ром",
+   "база́ре"
+  ],
+  "place": "на"
+ },
+ {
+  "id": "denjgi",
+  "ru": "де́ньги",
+  "uz": "pul",
+  "partOfSpeech": "noun",
+  "topic": "shopping",
+  "level": 1,
+  "emoji": "💵",
+  "exampleRu": "У меня́ нет с собо́й де́нег.",
+  "exampleUz": "Yonimda pulim yo'q.",
+  "gender": "pl",
+  "cases": [
+   "де́нег",
+   "деньга́м",
+   "де́ньги",
+   "деньга́ми",
+   "деньга́х"
+  ],
+  "also": [
+   "денег"
+  ]
+ },
+ {
+  "id": "tsena",
+  "ru": "цена́",
+  "uz": "narx",
+  "partOfSpeech": "noun",
+  "topic": "shopping",
+  "level": 1,
+  "emoji": "🏷️",
+  "exampleRu": "Э́то после́дняя цена́?",
+  "exampleUz": "Bu oxirgi narxmi?",
+  "gender": "f",
+  "cases": [
+   "цены́",
+   "цене́",
+   "це́ну",
+   "цено́й",
+   "цене́"
+  ]
+ },
+ {
+  "id": "dorogo",
+  "ru": "до́рого",
+  "uz": "qimmat",
+  "partOfSpeech": "adverb",
+  "topic": "shopping",
+  "level": 1,
+  "emoji": "💸",
+  "exampleRu": "Для меня́ э́то сли́шком до́рого.",
+  "exampleUz": "Men uchun bu juda qimmat."
+ },
+ {
+  "id": "dyoshevo",
+  "ru": "дёшево",
+  "uz": "arzon",
+  "partOfSpeech": "adverb",
+  "topic": "shopping",
+  "level": 1,
+  "emoji": "🤑",
+  "exampleRu": "Здесь мо́жно пое́сть дёшево.",
+  "exampleUz": "Bu yerda arzon ovqatlansa bo'ladi."
+ },
+ {
+  "id": "platitj",
+  "ru": "плати́ть",
+  "uz": "to'lamoq",
+  "partOfSpeech": "verb",
+  "topic": "shopping",
+  "level": 1,
+  "emoji": "💳",
+  "exampleRu": "Я плачу́ ка́ртой.",
+  "exampleUz": "Karta bilan to'layman.",
+  "aspect": "ipf",
+  "pair": "заплати́ть",
+  "forms": [
+   "плачу́",
+   "пла́тишь",
+   "пла́тят"
+  ],
+  "note": "я плачу́ — to'layman; я пла́чу — yig'layapman."
+ },
+ {
+  "id": "karta",
+  "ru": "ка́рта",
+  "uz": "karta; xarita",
+  "partOfSpeech": "noun",
+  "topic": "shopping",
+  "level": 1,
+  "emoji": "💳",
+  "exampleRu": "Мо́жно оплати́ть ка́ртой?",
+  "exampleUz": "Karta bilan to'lasa bo'ladimi?",
+  "gender": "f",
+  "cases": [
+   "ка́рты",
+   "ка́рте",
+   "ка́рту",
+   "ка́ртой",
+   "ка́рте"
+  ]
+ },
+ {
+  "id": "nalichnye",
+  "ru": "нали́чные",
+  "uz": "naqd pul",
+  "partOfSpeech": "noun",
+  "topic": "shopping",
+  "level": 1,
+  "emoji": "💵",
+  "exampleRu": "У вас нали́чные и́ли ка́рта?",
+  "exampleUz": "Naqdmi yoki karta?",
+  "gender": "pl",
+  "cases": [
+   "нали́чных",
+   "нали́чным",
+   "нали́чные",
+   "нали́чными",
+   "нали́чных"
+  ]
+ },
+ {
+  "id": "sdacha",
+  "ru": "сда́ча",
+  "uz": "qaytim",
+  "partOfSpeech": "noun",
+  "topic": "shopping",
+  "level": 1,
+  "emoji": "🪙",
+  "exampleRu": "Возьми́те сда́чу, пожа́луйста.",
+  "exampleUz": "Qaytimni oling, iltimos.",
+  "gender": "f",
+  "cases": [
+   "сда́чи",
+   "сда́че",
+   "сда́чу",
+   "сда́чей",
+   "сда́че"
+  ]
+ },
+ {
+  "id": "kassa",
+  "ru": "ка́сса",
+  "uz": "kassa",
+  "partOfSpeech": "noun",
+  "topic": "shopping",
+  "level": 1,
+  "emoji": "🧾",
+  "exampleRu": "Оплати́те, пожа́луйста, на ка́ссе.",
+  "exampleUz": "Kassada to'lang, iltimos.",
+  "gender": "f",
+  "cases": [
+   "ка́ссы",
+   "ка́ссе",
+   "ка́ссу",
+   "ка́ссой",
+   "ка́ссе"
+  ],
+  "place": "на"
+ },
+ {
+  "id": "razmer",
+  "ru": "разме́р",
+  "uz": "o'lcham",
+  "partOfSpeech": "noun",
+  "topic": "shopping",
+  "level": 1,
+  "emoji": "📏",
+  "exampleRu": "У вас есть разме́р побо́льше?",
+  "exampleUz": "Kattaroq o'lchami bormi?",
+  "gender": "m",
+  "cases": [
+   "разме́ра",
+   "разме́ру",
+   "разме́р",
+   "разме́ром",
+   "разме́ре"
+  ]
+ },
+ {
+  "id": "sumka",
+  "ru": "су́мка",
+  "uz": "sumka",
+  "partOfSpeech": "noun",
+  "topic": "shopping",
+  "level": 1,
+  "emoji": "👜",
+  "exampleRu": "Э́та су́мка мне о́чень нра́вится.",
+  "exampleUz": "Bu sumka menga juda yoqadi.",
+  "gender": "f",
+  "cases": [
+   "су́мки",
+   "су́мке",
+   "су́мку",
+   "су́мкой",
+   "су́мке"
+  ]
+ },
+ {
+  "id": "paket",
+  "ru": "паке́т",
+  "uz": "paket, salafan xalta",
+  "partOfSpeech": "noun",
+  "topic": "shopping",
+  "level": 1,
+  "emoji": "🛍️",
+  "exampleRu": "Вам ну́жен паке́т?",
+  "exampleUz": "Sizga paket kerakmi?",
+  "gender": "m",
+  "cases": [
+   "паке́та",
+   "паке́ту",
+   "паке́т",
+   "паке́том",
+   "паке́те"
+  ]
+ },
+ {
+  "id": "prodavatj",
+  "ru": "продава́ть",
+  "uz": "sotmoq",
+  "partOfSpeech": "verb",
+  "topic": "shopping",
+  "level": 1,
+  "emoji": "🏬",
+  "exampleRu": "Здесь продаю́т све́жие лепёшки.",
+  "exampleUz": "Bu yerda issiq non sotishadi.",
+  "aspect": "ipf",
+  "pair": "прода́ть",
+  "forms": [
+   "продаю́",
+   "продаёшь",
+   "продаю́т"
+  ]
+ },
+ {
+  "id": "prodavets",
+  "ru": "продаве́ц",
+  "uz": "sotuvchi",
+  "partOfSpeech": "noun",
+  "topic": "shopping",
+  "level": 1,
+  "emoji": "🧑‍💼",
+  "exampleRu": "Спроси́те у продавца́, ско́лько э́то сто́ит.",
+  "exampleUz": "Sotuvchidan so'rang, bu qancha turadi.",
+  "gender": "m",
+  "animate": true,
+  "cases": [
+   "продавца́",
+   "продавцу́",
+   "продавца́",
+   "продавцо́м",
+   "продавце́"
+  ],
+  "plural": "продавцы́",
+  "genitive": "продавца́"
+ },
+ {
+  "id": "ocheredj",
+  "ru": "о́чередь",
+  "uz": "navbat",
+  "partOfSpeech": "noun",
+  "topic": "shopping",
+  "level": 1,
+  "emoji": "🧍‍♂️",
+  "exampleRu": "Кто после́дний в о́череди?",
+  "exampleUz": "Navbatda oxirgi kim?",
+  "gender": "f",
+  "cases": [
+   "о́череди",
+   "о́череди",
+   "о́чередь",
+   "о́чередью",
+   "о́череди"
+  ],
+  "note": "Navbatga turganda: Кто последний? — Я за вами."
+ },
+ {
+  "id": "skidka",
+  "ru": "ски́дка",
+  "uz": "chegirma",
+  "partOfSpeech": "noun",
+  "topic": "shopping",
+  "level": 2,
+  "emoji": "🏷️",
+  "exampleRu": "На э́ту ку́ртку есть ски́дка?",
+  "exampleUz": "Bu kurtkaga chegirma bormi?",
+  "gender": "f",
+  "cases": [
+   "ски́дки",
+   "ски́дке",
+   "ски́дку",
+   "ски́дкой",
+   "ски́дке"
+  ]
+ },
+ {
+  "id": "kilogramm",
+  "ru": "килогра́мм",
+  "uz": "kilogramm",
+  "partOfSpeech": "noun",
+  "topic": "shopping",
+  "level": 1,
+  "emoji": "⚖️",
+  "exampleRu": "Взве́сьте мне килогра́мм я́блок.",
+  "exampleUz": "Menga bir kilo olma torting.",
+  "gender": "m",
+  "cases": [
+   "килогра́мма",
+   "килогра́мму",
+   "килогра́мм",
+   "килогра́ммом",
+   "килогра́мме"
+  ]
+ },
+ {
+  "id": "vybratj",
+  "ru": "вы́брать",
+  "uz": "tanlamoq",
+  "partOfSpeech": "verb",
+  "topic": "shopping",
+  "level": 2,
+  "emoji": "👆",
+  "exampleRu": "Помоги́те мне вы́брать пода́рок.",
+  "exampleUz": "Sovg'a tanlashga yordam bering.",
+  "aspect": "pf",
+  "pair": "выбира́ть",
+  "forms": [
+   "вы́беру",
+   "вы́берешь",
+   "вы́берут"
+  ]
+ },
+ {
+  "id": "pokazatj",
+  "ru": "показа́ть",
+  "uz": "ko'rsatmoq",
+  "partOfSpeech": "verb",
+  "topic": "shopping",
+  "level": 1,
+  "emoji": "👉",
+  "exampleRu": "Покажи́те, пожа́луйста, вон ту.",
+  "exampleUz": "Anavisini ko'rsating, iltimos.",
+  "aspect": "pf",
+  "pair": "пока́зывать",
+  "forms": [
+   "покажу́",
+   "пока́жешь",
+   "пока́жут"
+  ]
+ },
+ {
+  "id": "odezhda",
+  "ru": "оде́жда",
+  "uz": "kiyim",
+  "partOfSpeech": "noun",
+  "topic": "shopping",
+  "level": 1,
+  "emoji": "👚",
+  "exampleRu": "Де́тская оде́жда на второ́м этаже́.",
+  "exampleUz": "Bolalar kiyimi ikkinchi qavatda.",
+  "gender": "f",
+  "cases": [
+   "оде́жды",
+   "оде́жде",
+   "оде́жду",
+   "оде́ждой",
+   "оде́жде"
+  ]
+ },
+ {
+  "id": "obuvj",
+  "ru": "о́бувь",
+  "uz": "oyoq kiyim",
+  "partOfSpeech": "noun",
+  "topic": "shopping",
+  "level": 2,
+  "emoji": "👞",
+  "exampleRu": "Где у вас зи́мняя о́бувь?",
+  "exampleUz": "Qishki oyoq kiyimlar qayerda?",
+  "gender": "f",
+  "cases": [
+   "о́буви",
+   "о́буви",
+   "о́бувь",
+   "о́бувью",
+   "о́буви"
+  ]
+ },
+ {
+  "id": "kurtka",
+  "ru": "ку́ртка",
+  "uz": "kurtka",
+  "partOfSpeech": "noun",
+  "topic": "shopping",
+  "level": 1,
+  "emoji": "🧥",
+  "exampleRu": "Э́та ку́ртка вам идёт.",
+  "exampleUz": "Bu kurtka sizga yarashadi.",
+  "gender": "f",
+  "cases": [
+   "ку́ртки",
+   "ку́ртке",
+   "ку́ртку",
+   "ку́рткой",
+   "ку́ртке"
+  ]
+ },
+ {
+  "id": "bryuki",
+  "ru": "брю́ки",
+  "uz": "shim",
+  "partOfSpeech": "noun",
+  "topic": "shopping",
+  "level": 2,
+  "emoji": "👖",
+  "exampleRu": "Брю́ки немно́го дли́нные.",
+  "exampleUz": "Shim biroz uzun.",
+  "gender": "pl",
+  "cases": [
+   "брюк",
+   "брю́кам",
+   "брю́ки",
+   "брю́ками",
+   "брю́ках"
+  ]
+ },
+ {
+  "id": "platje",
+  "ru": "пла́тье",
+  "uz": "ko'ylak (ayollar)",
+  "partOfSpeech": "noun",
+  "topic": "shopping",
+  "level": 2,
+  "emoji": "👗",
+  "exampleRu": "Како́е краси́вое пла́тье!",
+  "exampleUz": "Qanday chiroyli ko'ylak!",
+  "gender": "n",
+  "cases": [
+   "пла́тья",
+   "пла́тью",
+   "пла́тье",
+   "пла́тьем",
+   "пла́тье"
+  ]
+ },
+ {
+  "id": "rubashka",
+  "ru": "руба́шка",
+  "uz": "ko'ylak (erkaklar)",
+  "partOfSpeech": "noun",
+  "topic": "shopping",
+  "level": 2,
+  "emoji": "👔",
+  "exampleRu": "Мне нужна́ бе́лая руба́шка.",
+  "exampleUz": "Menga oq ko'ylak kerak.",
+  "gender": "f",
+  "cases": [
+   "руба́шки",
+   "руба́шке",
+   "руба́шку",
+   "руба́шкой",
+   "руба́шке"
+  ]
+ },
+ {
+  "id": "tufli",
+  "ru": "ту́фли",
+  "uz": "tufli",
+  "partOfSpeech": "noun",
+  "topic": "shopping",
+  "level": 2,
+  "emoji": "👠",
+  "exampleRu": "Э́ти ту́фли мне малы́.",
+  "exampleUz": "Bu tufli menga kichik.",
+  "gender": "pl",
+  "cases": [
+   "ту́фель",
+   "ту́флям",
+   "ту́фли",
+   "ту́флями",
+   "ту́флях"
+  ]
+ },
+ {
+  "id": "primeritj",
+  "ru": "приме́рить",
+  "uz": "kiyib ko'rmoq",
+  "partOfSpeech": "verb",
+  "topic": "shopping",
+  "level": 2,
+  "emoji": "🪞",
+  "exampleRu": "Мо́жно приме́рить э́ти джи́нсы?",
+  "exampleUz": "Bu jinsini kiyib ko'rsam bo'ladimi?",
+  "aspect": "pf",
+  "pair": "примеря́ть",
+  "forms": [
+   "приме́рю",
+   "приме́ришь",
+   "приме́рят"
+  ]
+ },
+ {
+  "id": "podoyti",
+  "ru": "подойти́",
+  "uz": "mos kelmoq; yaqinlashmoq",
+  "partOfSpeech": "verb",
+  "topic": "shopping",
+  "level": 2,
+  "emoji": "✅",
+  "exampleRu": "Вам подойдёт друго́й цвет.",
+  "exampleUz": "Sizga boshqa rang mos keladi.",
+  "aspect": "pf",
+  "pair": "подходи́ть",
+  "forms": [
+   "подойду́",
+   "подойдёшь",
+   "подойду́т"
+  ]
+ },
+ {
+  "id": "vernutj",
+  "ru": "верну́ть",
+  "uz": "qaytarmoq",
+  "partOfSpeech": "verb",
+  "topic": "shopping",
+  "level": 2,
+  "emoji": "↩️",
+  "exampleRu": "Я хочу́ верну́ть э́тот това́р.",
+  "exampleUz": "Bu tovarni qaytarmoqchiman.",
+  "aspect": "pf",
+  "pair": "возвраща́ть",
+  "forms": [
+   "верну́",
+   "вернёшь",
+   "верну́т"
+  ]
+ },
+ {
+  "id": "chek",
+  "ru": "чек",
+  "uz": "chek",
+  "partOfSpeech": "noun",
+  "topic": "shopping",
+  "level": 1,
+  "emoji": "🧾",
+  "exampleRu": "Чек вам ну́жен?",
+  "exampleUz": "Sizga chek kerakmi?",
+  "gender": "m",
+  "cases": [
+   "че́ка",
+   "че́ку",
+   "чек",
+   "че́ком",
+   "че́ке"
+  ]
+ },
+ {
+  "id": "torgovatjsya",
+  "ru": "торгова́ться",
+  "uz": "savdolashmoq",
+  "partOfSpeech": "verb",
+  "topic": "shopping",
+  "level": 2,
+  "emoji": "🤝",
+  "exampleRu": "На база́ре на́до уме́ть торгова́ться.",
+  "exampleUz": "Bozorda savdolasha bilish kerak.",
+  "aspect": "ipf",
+  "pair": "поторгова́ться",
+  "forms": [
+   "торгу́юсь",
+   "торгу́ешься",
+   "торгу́ются"
+  ]
+ },
+ {
+  "id": "ustupitj",
+  "ru": "уступи́ть",
+  "uz": "narxdan tushmoq; yon bermoq",
+  "partOfSpeech": "verb",
+  "topic": "shopping",
+  "level": 2,
+  "emoji": "📉",
+  "exampleRu": "Уступи́те немно́го, я возьму́ два.",
+  "exampleUz": "Ozgina tushing, ikkita olaman.",
+  "aspect": "pf",
+  "pair": "уступа́ть",
+  "forms": [
+   "уступлю́",
+   "усту́пишь",
+   "усту́пят"
+  ]
+ },
+ {
+  "id": "podeshevle",
+  "ru": "подеше́вле",
+  "uz": "arzonroq",
+  "partOfSpeech": "adverb",
+  "topic": "shopping",
+  "level": 2,
+  "emoji": "⬇️",
+  "exampleRu": "А есть что-нибудь подеше́вле?",
+  "exampleUz": "Arzonroq biror narsa bormi?"
+ },
+ {
+  "id": "kachestvo",
+  "ru": "ка́чество",
+  "uz": "sifat",
+  "partOfSpeech": "noun",
+  "topic": "shopping",
+  "level": 2,
+  "emoji": "🏅",
+  "exampleRu": "Ка́чество хоро́шее, не сомнева́йтесь.",
+  "exampleUz": "Sifati yaxshi, shubha qilmang.",
+  "gender": "n",
+  "cases": [
+   "ка́чества",
+   "ка́честву",
+   "ка́чество",
+   "ка́чеством",
+   "ка́честве"
+  ]
+ },
+ {
+  "id": "tovar",
+  "ru": "това́р",
+  "uz": "tovar, mahsulot",
+  "partOfSpeech": "noun",
+  "topic": "shopping",
+  "level": 2,
+  "emoji": "📦",
+  "exampleRu": "Весь това́р сего́дня со ски́дкой.",
+  "exampleUz": "Bugun hamma tovar chegirmada.",
+  "gender": "m",
+  "cases": [
+   "това́ра",
+   "това́ру",
+   "това́р",
+   "това́ром",
+   "това́ре"
+  ]
+ },
+ {
+  "id": "rynok",
+  "ru": "ры́нок",
+  "uz": "bozor (rasmiyroq)",
+  "partOfSpeech": "noun",
+  "topic": "shopping",
+  "level": 2,
+  "emoji": "🥕",
+  "exampleRu": "Э́тот ры́нок откры́т до пяти́.",
+  "exampleUz": "Bu bozor beshgacha ochiq.",
+  "gender": "m",
+  "cases": [
+   "ры́нка",
+   "ры́нку",
+   "ры́нок",
+   "ры́нком",
+   "ры́нке"
+  ],
+  "plural": "ры́нки",
+  "genitive": "ры́нка",
+  "place": "на"
+ },
+ {
+  "id": "rassrochka",
+  "ru": "рассро́чка",
+  "uz": "muddatli to'lov",
+  "partOfSpeech": "noun",
+  "topic": "shopping",
+  "level": 3,
+  "emoji": "📆",
+  "exampleRu": "Мо́жно взять в рассро́чку?",
+  "exampleUz": "Muddatli to'lovga olsa bo'ladimi?",
+  "gender": "f",
+  "cases": [
+   "рассро́чки",
+   "рассро́чке",
+   "рассро́чку",
+   "рассро́чкой",
+   "рассро́чке"
+  ]
+ },
+ {
+  "id": "potratitj",
+  "ru": "потра́тить",
+  "uz": "sarflamoq",
+  "partOfSpeech": "verb",
+  "topic": "shopping",
+  "level": 2,
+  "emoji": "💸",
+  "exampleRu": "Я {потра́тил|потра́тила} почти́ всю зарпла́ту.",
+  "exampleUz": "Oyligimning deyarli hammasini sarfladim.",
+  "aspect": "pf",
+  "pair": "тра́тить",
+  "forms": [
+   "потра́чу",
+   "потра́тишь",
+   "потра́тят"
+  ]
+ },
+ {
+  "id": "kopitj",
+  "ru": "копи́ть",
+  "uz": "pul yig'moq",
+  "partOfSpeech": "verb",
+  "topic": "shopping",
+  "level": 3,
+  "emoji": "🐷",
+  "exampleRu": "Мы ко́пим де́ньги на маши́ну.",
+  "exampleUz": "Mashinaga pul yig'yapmiz.",
+  "aspect": "ipf",
+  "pair": "накопи́ть",
+  "forms": [
+   "коплю́",
+   "ко́пишь",
+   "ко́пят"
+  ]
+ },
+ {
+  "id": "dolg",
+  "ru": "долг",
+  "uz": "qarz",
+  "partOfSpeech": "noun",
+  "topic": "shopping",
+  "level": 3,
+  "emoji": "📒",
+  "exampleRu": "Я верну́ долг в понеде́льник.",
+  "exampleUz": "Qarzni dushanba kuni qaytaraman.",
+  "gender": "m",
+  "cases": [
+   "до́лга",
+   "до́лгу",
+   "долг",
+   "до́лгом",
+   "до́лге"
+  ]
+ },
+ {
+  "id": "zanyatj",
+  "ru": "заня́ть",
+  "uz": "qarz olmoq; egallamoq",
+  "partOfSpeech": "verb",
+  "topic": "shopping",
+  "level": 3,
+  "emoji": "🤲",
+  "exampleRu": "Мо́жно заня́ть у тебя́ сто ты́сяч?",
+  "exampleUz": "Sendan yuz ming qarz olsam bo'ladimi?",
+  "aspect": "pf",
+  "pair": "занима́ть",
+  "forms": [
+   "займу́",
+   "займёшь",
+   "займу́т"
+  ]
+ },
+ {
+  "id": "odolzhitj",
+  "ru": "одолжи́ть",
+  "uz": "qarzga bermoq",
+  "partOfSpeech": "verb",
+  "topic": "shopping",
+  "level": 3,
+  "emoji": "🫴",
+  "exampleRu": "Одолжи́ мне немно́го до зарпла́ты.",
+  "exampleUz": "Oylikkacha menga ozgina qarz berib tur.",
+  "aspect": "pf",
+  "pair": "ода́лживать",
+  "forms": [
+   "одолжу́",
+   "одолжи́шь",
+   "одолжа́т"
+  ],
+  "also": [
+   "одолжи",
+   "одолжите"
+  ]
+ },
+ {
+  "id": "obmen",
+  "ru": "обме́н",
+  "uz": "almashtirish; valyuta ayirboshlash",
+  "partOfSpeech": "noun",
+  "topic": "shopping",
+  "level": 2,
+  "emoji": "💱",
+  "exampleRu": "Где здесь обме́н валю́ты?",
+  "exampleUz": "Bu yerda valyuta ayirboshlash qayerda?",
+  "gender": "m",
+  "cases": [
+   "обме́на",
+   "обме́ну",
+   "обме́н",
+   "обме́ном",
+   "обме́не"
+  ]
+ },
+ {
+  "id": "dostavka",
+  "ru": "доста́вка",
+  "uz": "yetkazib berish",
+  "partOfSpeech": "noun",
+  "topic": "shopping",
+  "level": 2,
+  "emoji": "🚚",
+  "exampleRu": "Доста́вка беспла́тная и́ли пла́тная?",
+  "exampleUz": "Yetkazib berish bepulmi yoki pullikmi?",
+  "gender": "f",
+  "cases": [
+   "доста́вки",
+   "доста́вке",
+   "доста́вку",
+   "доста́вкой",
+   "доста́вке"
+  ]
+ },
+ {
+  "id": "besplatno",
+  "ru": "беспла́тно",
+  "uz": "bepul",
+  "partOfSpeech": "adverb",
+  "topic": "shopping",
+  "level": 2,
+  "emoji": "🆓",
+  "exampleRu": "Де́тям до семи́ лет — беспла́тно.",
+  "exampleUz": "Yetti yoshgacha bolalarga bepul."
+ },
+ {
+  "id": "sekonomitj",
+  "ru": "сэконо́мить",
+  "uz": "tejab qolmoq",
+  "partOfSpeech": "verb",
+  "topic": "shopping",
+  "level": 3,
+  "emoji": "💡",
+  "exampleRu": "Так мы сэконо́мим ку́чу де́нег.",
+  "exampleUz": "Shunday qilsak, ancha pul tejaymiz.",
+  "aspect": "pf",
+  "pair": "эконо́мить",
+  "forms": [
+   "сэконо́млю",
+   "сэконо́мишь",
+   "сэконо́мят"
+  ]
+ },
+ {
+  "id": "obmanutj",
+  "ru": "обману́ть",
+  "uz": "aldamoq",
+  "partOfSpeech": "verb",
+  "topic": "shopping",
+  "level": 4,
+  "emoji": "🎭",
+  "exampleRu": "Нас обману́ли на ры́нке.",
+  "exampleUz": "Bozorda bizni aldashdi.",
+  "aspect": "pf",
+  "pair": "обма́нывать",
+  "forms": [
+   "обману́",
+   "обма́нешь",
+   "обма́нут"
+  ]
+ }
+]

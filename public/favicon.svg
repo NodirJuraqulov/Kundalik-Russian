@@ -11,7 +11,8 @@
     <path d="M372 62v-18M372 232v-18M448 138h18M278 138h18M426 84l13-13M305 205l13-13M426 192l13 13"/>
   </g>
   <path d="M120 176c0-30 24-54 54-54h132c30 0 54 24 54 54v108c0 30-24 54-54 54h-86l-62 52c-8 7-20 1-20-9v-43h-4c-30 0-54-24-54-54z" fill="#FFFFFF"/>
-  <circle cx="186" cy="232" r="20" fill="#166534"/>
-  <circle cx="246" cy="232" r="20" fill="#F28C28"/>
-  <circle cx="306" cy="232" r="20" fill="#166534"/>
+  <g fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="26">
+    <path d="M176 292V172h34a34 34 0 0 1 0 68h-34" stroke="#166534"/>
+    <path d="M266 212l28 58M322 212l-38 84c-5 11-13 15-24 13" stroke="#F28C28"/>
+  </g>
 </svg>

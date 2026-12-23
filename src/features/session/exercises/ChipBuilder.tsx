@@ -1,18 +1,21 @@
-import { useMemo, useState } from 'react'
+import { useMemo, useRef, useState } from 'react'
 import { Delete, Keyboard, LayoutGrid } from 'lucide-react'
 import { createRng, hashString, shuffle } from '../../../core/rng'
 import { sameSentence, tokenize } from '../../../core/text'
 import { useHotkeys } from '../../../hooks/useHotkeys'
 import { cue } from '../../../services/feedback'
 import { Button } from '../../../ui/Button'
+import { useCyrInputMode } from '../../../hooks/useCyrInputMode'
+import { CyrillicKeyboard } from '../../../ui/CyrillicKeyboard'
+import { Ru } from '../../../ui/Ru'
 import { cn } from '../../../ui/cn'
 import { ActionBar } from './parts'
 import type { Submission } from './types'
 
-const strip = (t: string) => t.replace(/[.,!?;:]+$/g, '')
+const strip = (t: string) => t.replace(/^[«"]+|[.,!?;:»"…]+$/g, '')
 
 /**
- * So'z chiplaridan gap yig'ish (word order / UZ→EN).
+ * So'z chiplaridan gap yig'ish (word order / UZ→RU).
  * allowTyping — klaviatura bilan yozish rejimi ham bor.
  */
 export function ChipBuilder({
@@ -43,6 +46,8 @@ export function ChipBuilder({
   const [typing, setTyping] = useState(false)
   const [typed, setTyped] = useState('')
   const [result, setResult] = useState<boolean | null>(null)
+  const area = useRef<HTMLTextAreaElement>(null)
+  const inputMode = useCyrInputMode()
 
   const sentence = typing ? typed : picked.map((k) => chips.find((c) => c.key === k)?.text ?? '').join(' ')
   const check = () => {
@@ -73,7 +78,9 @@ export function ChipBuilder({
       >
         {typing ? (
           <textarea
-            lang="en"
+            ref={area}
+            lang="ru"
+            inputMode={inputMode}
             value={typed}
             onChange={(e) => setTyped(e.target.value)}
             onKeyDown={(e) => {
@@ -87,8 +94,8 @@ export function ChipBuilder({
             rows={2}
             autoCapitalize="sentences"
             spellCheck={false}
-            placeholder="Inglizcha yozing…"
-            aria-label="Inglizcha tarjima"
+            placeholder="Ruscha yozing…"
+            aria-label="Ruscha tarjima"
             className="w-full resize-none bg-transparent text-xl font-bold outline-none placeholder:text-ink-3"
           />
         ) : picked.length === 0 ? (
@@ -100,12 +107,12 @@ export function ChipBuilder({
               <button
                 key={k}
                 type="button"
-                lang="en"
+                lang="ru"
                 disabled={locked}
                 onClick={() => setPicked((p) => p.filter((x) => x !== k))}
                 className="min-h-11 animate-pop rounded-[12px] border-2 border-sky/50 bg-surface px-3 text-[1.0625rem] font-bold shadow-[0_2px_0_0_var(--line-strong)]"
               >
-                {c?.text}
+                <Ru>{c?.text}</Ru>
               </button>
             )
           })
@@ -119,7 +126,7 @@ export function ChipBuilder({
               <button
                 key={c.key}
                 type="button"
-                lang="en"
+                lang="ru"
                 disabled={used || locked}
                 onClick={() => {
                   cue('tap')
@@ -130,7 +137,7 @@ export function ChipBuilder({
                   used ? 'border-line bg-surface-2 text-transparent shadow-none' : 'border-line-strong bg-surface shadow-[0_2px_0_0_var(--line-strong)] hover:bg-surface-2 active:translate-y-[1px]',
                 )}
               >
-                {c.text}
+                <Ru>{c.text}</Ru>
               </button>
             )
           })}
@@ -150,6 +157,11 @@ export function ChipBuilder({
         )}
       </div>
       <ActionBar>
+        {typing && !locked && (
+          <div className="mb-3">
+            <CyrillicKeyboard fieldRef={area} value={typed} onChange={setTyped} sentence />
+          </div>
+        )}
         <Button type="submit" block size="lg" disabled={locked || !sentence.trim()}>
           Tekshirish
         </Button>

@@ -46,7 +46,7 @@ export function listen(cb: ListenCallbacks): ListenHandle | null {
   const C = ctor()
   if (!C) return null
   const r = new C()
-  r.lang = 'en-US'
+  r.lang = 'ru-RU'
   r.interimResults = true
   r.maxAlternatives = 1
   r.continuous = false

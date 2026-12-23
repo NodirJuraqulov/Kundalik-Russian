@@ -1,6 +1,6 @@
 import { kindOfKey, type Item } from '../core/items'
 
-export const BACKUP_APP = 'kundalik-ingliz'
+export const BACKUP_APP = 'kundalik-rus'
 export const BACKUP_VERSION = 1
 
 export interface BackupFile {
@@ -33,7 +33,7 @@ export function parseBackup(text: string): { items: Item[]; settings?: Record<st
   }
   if (!json || typeof json !== 'object') throw new BackupError('Fayl tuzilishi noto‘g‘ri.')
   const f = json as Partial<BackupFile>
-  if (f.app !== BACKUP_APP) throw new BackupError('Bu fayl Kundalik Ingliz zaxira nusxasi emas.')
+  if (f.app !== BACKUP_APP) throw new BackupError('Bu fayl Kundalik Rus zaxira nusxasi emas.')
   if (typeof f.version !== 'number' || f.version > BACKUP_VERSION) throw new BackupError('Zaxira nusxasi versiyasi qo‘llab-quvvatlanmaydi.')
   if (!Array.isArray(f.items)) throw new BackupError('Faylda progress topilmadi.')
   const items: Item[] = []
@@ -47,5 +47,5 @@ export function parseBackup(text: string): { items: Item[]; settings?: Record<st
 
 export function backupFileName(now = new Date()): string {
   const d = now.toISOString().slice(0, 10)
-  return `kundalik-ingliz-${d}.json`
+  return `kundalik-rus-${d}.json`
 }

@@ -1,0 +1,930 @@
+[
+ {
+  "id": "eda",
+  "ru": "еда́",
+  "uz": "ovqat, taom",
+  "partOfSpeech": "noun",
+  "topic": "food",
+  "level": 1,
+  "emoji": "🍲",
+  "exampleRu": "Дома́шняя еда́ са́мая вку́сная.",
+  "exampleUz": "Uy ovqati eng mazalisi.",
+  "gender": "f",
+  "cases": [
+   "еды́",
+   "еде́",
+   "еду́",
+   "едо́й",
+   "еде́"
+  ]
+ },
+ {
+  "id": "khleb",
+  "ru": "хлеб",
+  "uz": "non",
+  "partOfSpeech": "noun",
+  "topic": "food",
+  "level": 1,
+  "emoji": "🍞",
+  "exampleRu": "Купи́ све́жий хлеб, пожа́луйста.",
+  "exampleUz": "Yangi non olib kel, iltimos.",
+  "gender": "m",
+  "cases": [
+   "хле́ба",
+   "хле́бу",
+   "хлеб",
+   "хле́бом",
+   "хле́бе"
+  ]
+ },
+ {
+  "id": "chay",
+  "ru": "чай",
+  "uz": "choy",
+  "partOfSpeech": "noun",
+  "topic": "food",
+  "level": 1,
+  "emoji": "🍵",
+  "exampleRu": "Вам чай чёрный и́ли зелёный?",
+  "exampleUz": "Sizga qora choymi yoki ko'k choy?",
+  "gender": "m",
+  "cases": [
+   "ча́я",
+   "ча́ю",
+   "чай",
+   "ча́ем",
+   "ча́е"
+  ]
+ },
+ {
+  "id": "kofe",
+  "ru": "ко́фе",
+  "uz": "qahva",
+  "partOfSpeech": "noun",
+  "topic": "food",
+  "level": 1,
+  "emoji": "☕",
+  "exampleRu": "Я пью чёрный ко́фе.",
+  "exampleUz": "Men qora qahva ichaman.",
+  "gender": "m",
+  "indeclinable": true,
+  "note": "«Кофе» — мужской род: чёрный кофе."
+ },
+ {
+  "id": "myaso",
+  "ru": "мя́со",
+  "uz": "go'sht",
+  "partOfSpeech": "noun",
+  "topic": "food",
+  "level": 1,
+  "emoji": "🥩",
+  "exampleRu": "Э́то мя́со о́чень мя́гкое.",
+  "exampleUz": "Bu go'sht juda yumshoq.",
+  "gender": "n",
+  "cases": [
+   "мя́са",
+   "мя́су",
+   "мя́со",
+   "мя́сом",
+   "мя́се"
+  ]
+ },
+ {
+  "id": "ris",
+  "ru": "рис",
+  "uz": "guruch",
+  "partOfSpeech": "noun",
+  "topic": "food",
+  "level": 1,
+  "emoji": "🍚",
+  "exampleRu": "Для пло́ва ну́жен хоро́ший рис.",
+  "exampleUz": "Osh uchun yaxshi guruch kerak.",
+  "gender": "m",
+  "cases": [
+   "ри́са",
+   "ри́су",
+   "рис",
+   "ри́сом",
+   "ри́се"
+  ]
+ },
+ {
+  "id": "moloko",
+  "ru": "молоко́",
+  "uz": "sut",
+  "partOfSpeech": "noun",
+  "topic": "food",
+  "level": 1,
+  "emoji": "🥛",
+  "exampleRu": "Молоко́ стои́т в холоди́льнике.",
+  "exampleUz": "Sut muzlatkichda turibdi.",
+  "gender": "n",
+  "cases": [
+   "молока́",
+   "молоку́",
+   "молоко́",
+   "молоко́м",
+   "молоке́"
+  ]
+ },
+ {
+  "id": "sakhar",
+  "ru": "са́хар",
+  "uz": "shakar",
+  "partOfSpeech": "noun",
+  "topic": "food",
+  "level": 1,
+  "emoji": "🍬",
+  "exampleRu": "Вам ко́фе с са́харом?",
+  "exampleUz": "Qahvangizga shakar solinsinmi?",
+  "gender": "m",
+  "cases": [
+   "са́хара",
+   "са́хару",
+   "са́хар",
+   "са́харом",
+   "са́харе"
+  ]
+ },
+ {
+  "id": "solj",
+  "ru": "соль",
+  "uz": "tuz",
+  "partOfSpeech": "noun",
+  "topic": "food",
+  "level": 1,
+  "emoji": "🧂",
+  "exampleRu": "Переда́йте, пожа́луйста, соль.",
+  "exampleUz": "Tuzni uzatib yuboring, iltimos.",
+  "gender": "f",
+  "cases": [
+   "со́ли",
+   "со́ли",
+   "соль",
+   "со́лью",
+   "со́ли"
+  ]
+ },
+ {
+  "id": "yaytso",
+  "ru": "яйцо́",
+  "uz": "tuxum",
+  "partOfSpeech": "noun",
+  "topic": "food",
+  "level": 1,
+  "emoji": "🥚",
+  "exampleRu": "На за́втрак я ем я́йца.",
+  "exampleUz": "Nonushtaga tuxum yeyman.",
+  "gender": "n",
+  "cases": [
+   "яйца́",
+   "яйцу́",
+   "яйцо́",
+   "яйцо́м",
+   "яйце́"
+  ]
+ },
+ {
+  "id": "estj",
+  "ru": "есть",
+  "uz": "yemoq",
+  "partOfSpeech": "verb",
+  "topic": "food",
+  "level": 1,
+  "emoji": "🍽️",
+  "exampleRu": "Я не ем о́строе.",
+  "exampleUz": "Men achchiq yemayman.",
+  "aspect": "ipf",
+  "pair": "съесть",
+  "forms": [
+   "ем",
+   "ешь",
+   "едя́т"
+  ],
+  "also": [
+   "ел",
+   "ела",
+   "ели"
+  ],
+  "note": "Xuddi shunday yoziladigan «есть» = bor: У меня есть."
+ },
+ {
+  "id": "pitj",
+  "ru": "пить",
+  "uz": "ichmoq",
+  "partOfSpeech": "verb",
+  "topic": "food",
+  "level": 1,
+  "emoji": "🥤",
+  "exampleRu": "Мы пьём чай без са́хара.",
+  "exampleUz": "Biz choyni shakarsiz ichamiz.",
+  "aspect": "ipf",
+  "pair": "вы́пить",
+  "forms": [
+   "пью",
+   "пьёшь",
+   "пьют"
+  ]
+ },
+ {
+  "id": "gotovitj",
+  "ru": "гото́вить",
+  "uz": "ovqat pishirmoq; tayyorlamoq",
+  "partOfSpeech": "verb",
+  "topic": "food",
+  "level": 1,
+  "emoji": "👨‍🍳",
+  "exampleRu": "Кто у вас гото́вит дома́?",
+  "exampleUz": "Uyingizda kim ovqat pishiradi?",
+  "aspect": "ipf",
+  "pair": "пригото́вить",
+  "forms": [
+   "гото́влю",
+   "гото́вишь",
+   "гото́вят"
+  ]
+ },
+ {
+  "id": "zavtrak",
+  "ru": "за́втрак",
+  "uz": "nonushta",
+  "partOfSpeech": "noun",
+  "topic": "food",
+  "level": 1,
+  "emoji": "🍳",
+  "exampleRu": "За́втрак уже́ на столе́.",
+  "exampleUz": "Nonushta allaqachon stolda.",
+  "gender": "m",
+  "cases": [
+   "за́втрака",
+   "за́втраку",
+   "за́втрак",
+   "за́втраком",
+   "за́втраке"
+  ]
+ },
+ {
+  "id": "obed",
+  "ru": "обе́д",
+  "uz": "tushlik",
+  "partOfSpeech": "noun",
+  "topic": "food",
+  "level": 1,
+  "emoji": "🥘",
+  "exampleRu": "Что сего́дня на обе́д?",
+  "exampleUz": "Bugun tushlikka nima bor?",
+  "gender": "m",
+  "cases": [
+   "обе́да",
+   "обе́ду",
+   "обе́д",
+   "обе́дом",
+   "обе́де"
+  ]
+ },
+ {
+  "id": "uzhin",
+  "ru": "у́жин",
+  "uz": "kechki ovqat",
+  "partOfSpeech": "noun",
+  "topic": "food",
+  "level": 1,
+  "emoji": "🌙",
+  "exampleRu": "У́жин бу́дет че́рез полчаса́.",
+  "exampleUz": "Kechki ovqat yarim soatdan keyin bo'ladi.",
+  "gender": "m",
+  "cases": [
+   "у́жина",
+   "у́жину",
+   "у́жин",
+   "у́жином",
+   "у́жине"
+  ]
+ },
+ {
+  "id": "vkusnyy",
+  "ru": "вку́сный",
+  "uz": "mazali",
+  "partOfSpeech": "adjective",
+  "topic": "food",
+  "level": 1,
+  "emoji": "😋",
+  "exampleRu": "Како́й вку́сный у вас плов!",
+  "exampleUz": "Oshingiz qanday mazali!",
+  "adj": [
+   "вку́сная",
+   "вку́сное",
+   "вку́сные"
+  ]
+ },
+ {
+  "id": "golodnyy",
+  "ru": "голо́дный",
+  "uz": "och",
+  "partOfSpeech": "adjective",
+  "topic": "food",
+  "level": 1,
+  "emoji": "🤤",
+  "exampleRu": "Я {голо́дный|голо́дная}, дава́йте поеди́м.",
+  "exampleUz": "Qornim och, kelinglar, ovqatlanamiz.",
+  "adj": [
+   "голо́дная",
+   "голо́дное",
+   "голо́дные"
+  ]
+ },
+ {
+  "id": "sup",
+  "ru": "суп",
+  "uz": "sho'rva",
+  "partOfSpeech": "noun",
+  "topic": "food",
+  "level": 1,
+  "emoji": "🍜",
+  "exampleRu": "Суп горя́чий, осторо́жно.",
+  "exampleUz": "Sho'rva issiq, ehtiyot bo'ling.",
+  "gender": "m",
+  "cases": [
+   "су́па",
+   "су́пу",
+   "суп",
+   "су́пом",
+   "су́пе"
+  ]
+ },
+ {
+  "id": "ovoschi",
+  "ru": "о́вощи",
+  "uz": "sabzavotlar",
+  "partOfSpeech": "noun",
+  "topic": "food",
+  "level": 1,
+  "emoji": "🥕",
+  "exampleRu": "О́вощи лу́чше брать на база́ре.",
+  "exampleUz": "Sabzavotni bozordan olgan yaxshi.",
+  "gender": "pl",
+  "cases": [
+   "овоще́й",
+   "овоща́м",
+   "о́вощи",
+   "овоща́ми",
+   "овоща́х"
+  ]
+ },
+ {
+  "id": "frukty",
+  "ru": "фру́кты",
+  "uz": "mevalar",
+  "partOfSpeech": "noun",
+  "topic": "food",
+  "level": 1,
+  "emoji": "🍎",
+  "exampleRu": "Ле́том у нас дешёвые фру́кты.",
+  "exampleUz": "Yozda bizda mevalar arzon.",
+  "gender": "pl",
+  "cases": [
+   "фру́ктов",
+   "фру́ктам",
+   "фру́кты",
+   "фру́ктами",
+   "фру́ктах"
+  ]
+ },
+ {
+  "id": "kartoshka",
+  "ru": "карто́шка",
+  "uz": "kartoshka",
+  "partOfSpeech": "noun",
+  "topic": "food",
+  "level": 1,
+  "emoji": "🥔",
+  "exampleRu": "Мне жа́реную карто́шку, пожа́луйста.",
+  "exampleUz": "Menga qovurilgan kartoshka, iltimos.",
+  "gender": "f",
+  "cases": [
+   "карто́шки",
+   "карто́шке",
+   "карто́шку",
+   "карто́шкой",
+   "карто́шке"
+  ]
+ },
+ {
+  "id": "luk",
+  "ru": "лук",
+  "uz": "piyoz",
+  "partOfSpeech": "noun",
+  "topic": "food",
+  "level": 1,
+  "emoji": "🧅",
+  "exampleRu": "Мне шаурму́ без лу́ка.",
+  "exampleUz": "Menga piyozsiz shaurma.",
+  "gender": "m",
+  "cases": [
+   "лу́ка",
+   "лу́ку",
+   "лук",
+   "лу́ком",
+   "лу́ке"
+  ]
+ },
+ {
+  "id": "pomidor",
+  "ru": "помидо́р",
+  "uz": "pomidor",
+  "partOfSpeech": "noun",
+  "topic": "food",
+  "level": 1,
+  "emoji": "🍅",
+  "exampleRu": "Помидо́ры сего́дня о́чень сла́дкие.",
+  "exampleUz": "Bugun pomidorlar juda shirin.",
+  "gender": "m",
+  "cases": [
+   "помидо́ра",
+   "помидо́ру",
+   "помидо́р",
+   "помидо́ром",
+   "помидо́ре"
+  ]
+ },
+ {
+  "id": "yabloko",
+  "ru": "я́блоко",
+  "uz": "olma",
+  "partOfSpeech": "noun",
+  "topic": "food",
+  "level": 1,
+  "emoji": "🍏",
+  "exampleRu": "Дай ребёнку одно́ я́блоко.",
+  "exampleUz": "Bolaga bitta olma ber.",
+  "gender": "n",
+  "cases": [
+   "я́блока",
+   "я́блоку",
+   "я́блоко",
+   "я́блоком",
+   "я́блоке"
+  ],
+  "plural": "я́блоки"
+ },
+ {
+  "id": "ryba",
+  "ru": "ры́ба",
+  "uz": "baliq",
+  "partOfSpeech": "noun",
+  "topic": "food",
+  "level": 1,
+  "emoji": "🐟",
+  "exampleRu": "По четверга́м мы еди́м ры́бу.",
+  "exampleUz": "Payshanba kunlari baliq yeymiz.",
+  "gender": "f",
+  "animate": true,
+  "cases": [
+   "ры́бы",
+   "ры́бе",
+   "ры́бу",
+   "ры́бой",
+   "ры́бе"
+  ]
+ },
+ {
+  "id": "kuritsa",
+  "ru": "ку́рица",
+  "uz": "tovuq",
+  "partOfSpeech": "noun",
+  "topic": "food",
+  "level": 1,
+  "emoji": "🍗",
+  "exampleRu": "Ку́рица с ри́сом гото́ва.",
+  "exampleUz": "Guruchli tovuq tayyor.",
+  "gender": "f",
+  "animate": true,
+  "cases": [
+   "ку́рицы",
+   "ку́рице",
+   "ку́рицу",
+   "ку́рицей",
+   "ку́рице"
+  ],
+  "plural": "ку́ры"
+ },
+ {
+  "id": "maslo",
+  "ru": "ма́сло",
+  "uz": "yog'; sariyog'",
+  "partOfSpeech": "noun",
+  "topic": "food",
+  "level": 1,
+  "emoji": "🧈",
+  "exampleRu": "Доба́вь немно́го ма́сла.",
+  "exampleUz": "Ozgina yog' qo'sh.",
+  "gender": "n",
+  "cases": [
+   "ма́сла",
+   "ма́слу",
+   "ма́сло",
+   "ма́слом",
+   "ма́сле"
+  ]
+ },
+ {
+  "id": "menyu",
+  "ru": "меню́",
+  "uz": "menyu",
+  "partOfSpeech": "noun",
+  "topic": "food",
+  "level": 1,
+  "emoji": "📋",
+  "exampleRu": "Мо́жно меню́ на ру́сском?",
+  "exampleUz": "Ruscha menyu bormi?",
+  "gender": "n",
+  "indeclinable": true
+ },
+ {
+  "id": "zakazatj",
+  "ru": "заказа́ть",
+  "uz": "buyurtma bermoq",
+  "partOfSpeech": "verb",
+  "topic": "food",
+  "level": 2,
+  "emoji": "🛎️",
+  "exampleRu": "Дава́йте зака́жем пи́ццу домо́й.",
+  "exampleUz": "Kelinglar, uyga pitsa buyuramiz.",
+  "aspect": "pf",
+  "pair": "зака́зывать",
+  "forms": [
+   "закажу́",
+   "зака́жешь",
+   "зака́жут"
+  ]
+ },
+ {
+  "id": "poprobovatj",
+  "ru": "попро́бовать",
+  "uz": "tatib ko'rmoq; urinib ko'rmoq",
+  "partOfSpeech": "verb",
+  "topic": "food",
+  "level": 2,
+  "emoji": "🥄",
+  "exampleRu": "Попро́буйте, э́то о́чень вку́сно.",
+  "exampleUz": "Tatib ko'ring, bu juda mazali.",
+  "aspect": "pf",
+  "pair": "про́бовать",
+  "forms": [
+   "попро́бую",
+   "попро́буешь",
+   "попро́буют"
+  ]
+ },
+ {
+  "id": "ofitsiant",
+  "ru": "официа́нт",
+  "uz": "ofitsiant",
+  "partOfSpeech": "noun",
+  "topic": "food",
+  "level": 2,
+  "emoji": "🤵",
+  "exampleRu": "Официа́нт принёс нам счёт.",
+  "exampleUz": "Ofitsiant bizga hisobni keltirdi.",
+  "gender": "m",
+  "animate": true,
+  "cases": [
+   "официа́нта",
+   "официа́нту",
+   "официа́нта",
+   "официа́нтом",
+   "официа́нте"
+  ]
+ },
+ {
+  "id": "schyot",
+  "ru": "счёт",
+  "uz": "hisob, chek",
+  "partOfSpeech": "noun",
+  "topic": "food",
+  "level": 2,
+  "emoji": "🧾",
+  "exampleRu": "Принеси́те счёт, пожа́луйста.",
+  "exampleUz": "Hisobni keltiring, iltimos.",
+  "gender": "m",
+  "cases": [
+   "счёта",
+   "счёту",
+   "счёт",
+   "счётом",
+   "счёте"
+  ],
+  "plural": "счета́"
+ },
+ {
+  "id": "stakan",
+  "ru": "стака́н",
+  "uz": "stakan",
+  "partOfSpeech": "noun",
+  "topic": "food",
+  "level": 2,
+  "emoji": "🥛",
+  "exampleRu": "Мо́жно стака́н воды́?",
+  "exampleUz": "Bir stakan suv mumkinmi?",
+  "gender": "m",
+  "cases": [
+   "стака́на",
+   "стака́ну",
+   "стака́н",
+   "стака́ном",
+   "стака́не"
+  ]
+ },
+ {
+  "id": "chashka",
+  "ru": "ча́шка",
+  "uz": "piyola, finjon",
+  "partOfSpeech": "noun",
+  "topic": "food",
+  "level": 2,
+  "emoji": "☕",
+  "exampleRu": "Нале́й мне ча́шку ча́я.",
+  "exampleUz": "Menga bir piyola choy quy.",
+  "gender": "f",
+  "cases": [
+   "ча́шки",
+   "ча́шке",
+   "ча́шку",
+   "ча́шкой",
+   "ча́шке"
+  ]
+ },
+ {
+  "id": "tarelka",
+  "ru": "таре́лка",
+  "uz": "likopcha, tarelka",
+  "partOfSpeech": "noun",
+  "topic": "food",
+  "level": 2,
+  "emoji": "🍽️",
+  "exampleRu": "Поста́вь таре́лки на стол.",
+  "exampleUz": "Tarelkalarni stolga qo'y.",
+  "gender": "f",
+  "cases": [
+   "таре́лки",
+   "таре́лке",
+   "таре́лку",
+   "таре́лкой",
+   "таре́лке"
+  ]
+ },
+ {
+  "id": "lozhka",
+  "ru": "ло́жка",
+  "uz": "qoshiq",
+  "partOfSpeech": "noun",
+  "topic": "food",
+  "level": 2,
+  "emoji": "🥄",
+  "exampleRu": "Одна́ ло́жка са́хара, не бо́льше.",
+  "exampleUz": "Bir qoshiq shakar, undan ko'p emas.",
+  "gender": "f",
+  "cases": [
+   "ло́жки",
+   "ло́жке",
+   "ло́жку",
+   "ло́жкой",
+   "ло́жке"
+  ]
+ },
+ {
+  "id": "nozh",
+  "ru": "нож",
+  "uz": "pichoq",
+  "partOfSpeech": "noun",
+  "topic": "food",
+  "level": 2,
+  "emoji": "🔪",
+  "exampleRu": "Осторо́жно, нож о́чень о́стрый.",
+  "exampleUz": "Ehtiyot bo'l, pichoq juda o'tkir.",
+  "gender": "m",
+  "cases": [
+   "ножа́",
+   "ножу́",
+   "нож",
+   "ножо́м",
+   "ноже́"
+  ]
+ },
+ {
+  "id": "vilka",
+  "ru": "ви́лка",
+  "uz": "vilka, sanchqi",
+  "partOfSpeech": "noun",
+  "topic": "food",
+  "level": 2,
+  "emoji": "🍴",
+  "exampleRu": "Принеси́те, пожа́луйста, ещё ви́лку.",
+  "exampleUz": "Yana bitta vilka keltiring, iltimos.",
+  "gender": "f",
+  "cases": [
+   "ви́лки",
+   "ви́лке",
+   "ви́лку",
+   "ви́лкой",
+   "ви́лке"
+  ]
+ },
+ {
+  "id": "sladkiy",
+  "ru": "сла́дкий",
+  "uz": "shirin",
+  "partOfSpeech": "adjective",
+  "topic": "food",
+  "level": 2,
+  "emoji": "🍯",
+  "exampleRu": "Э́тот чай сли́шком сла́дкий.",
+  "exampleUz": "Bu choy juda shirin.",
+  "adj": [
+   "сла́дкая",
+   "сла́дкое",
+   "сла́дкие"
+  ]
+ },
+ {
+  "id": "solyonyy",
+  "ru": "солёный",
+  "uz": "sho'r",
+  "partOfSpeech": "adjective",
+  "topic": "food",
+  "level": 2,
+  "emoji": "🧂",
+  "exampleRu": "Суп немно́го солёный.",
+  "exampleUz": "Sho'rva biroz sho'r.",
+  "adj": [
+   "солёная",
+   "солёное",
+   "солёные"
+  ]
+ },
+ {
+  "id": "ostryy",
+  "ru": "о́стрый",
+  "uz": "achchiq; o'tkir",
+  "partOfSpeech": "adjective",
+  "topic": "food",
+  "level": 2,
+  "emoji": "🌶️",
+  "exampleRu": "Э́тот со́ус о́чень о́стрый.",
+  "exampleUz": "Bu sous juda achchiq.",
+  "adj": [
+   "о́страя",
+   "о́строе",
+   "о́стрые"
+  ]
+ },
+ {
+  "id": "kislyy",
+  "ru": "ки́слый",
+  "uz": "nordon",
+  "partOfSpeech": "adjective",
+  "topic": "food",
+  "level": 2,
+  "emoji": "🍋",
+  "exampleRu": "Лимо́н ки́слый, а апельси́н сла́дкий.",
+  "exampleUz": "Limon nordon, apelsin esa shirin.",
+  "adj": [
+   "ки́слая",
+   "ки́слое",
+   "ки́слые"
+  ]
+ },
+ {
+  "id": "svezhiy",
+  "ru": "све́жий",
+  "uz": "yangi, sarxil",
+  "partOfSpeech": "adjective",
+  "topic": "food",
+  "level": 2,
+  "emoji": "🥬",
+  "exampleRu": "Ры́ба то́чно све́жая?",
+  "exampleUz": "Baliq rostdan yangimi?",
+  "adj": [
+   "све́жая",
+   "све́жее",
+   "све́жие"
+  ]
+ },
+ {
+  "id": "zharitj",
+  "ru": "жа́рить",
+  "uz": "qovurmoq",
+  "partOfSpeech": "verb",
+  "topic": "food",
+  "level": 2,
+  "emoji": "🍳",
+  "exampleRu": "Мя́со на́до жа́рить на огне́.",
+  "exampleUz": "Go'shtni olovda qovurish kerak.",
+  "aspect": "ipf",
+  "pair": "пожа́рить",
+  "forms": [
+   "жа́рю",
+   "жа́ришь",
+   "жа́рят"
+  ]
+ },
+ {
+  "id": "varitj",
+  "ru": "вари́ть",
+  "uz": "qaynatmoq, pishirmoq",
+  "partOfSpeech": "verb",
+  "topic": "food",
+  "level": 2,
+  "emoji": "🍲",
+  "exampleRu": "Ма́ма ва́рит суп ка́ждый день.",
+  "exampleUz": "Oyim har kuni sho'rva pishiradi.",
+  "aspect": "ipf",
+  "pair": "свари́ть",
+  "forms": [
+   "варю́",
+   "ва́ришь",
+   "ва́рят"
+  ]
+ },
+ {
+  "id": "rezatj",
+  "ru": "ре́зать",
+  "uz": "kesmoq, to'g'ramoq",
+  "partOfSpeech": "verb",
+  "topic": "food",
+  "level": 2,
+  "emoji": "🔪",
+  "exampleRu": "Режь лук поме́льче.",
+  "exampleUz": "Piyozni maydaroq to'g'ra.",
+  "aspect": "ipf",
+  "pair": "поре́зать",
+  "forms": [
+   "ре́жу",
+   "ре́жешь",
+   "ре́жут"
+  ],
+  "also": [
+   "режь",
+   "режьте"
+  ]
+ },
+ {
+  "id": "naestjsya",
+  "ru": "нае́сться",
+  "uz": "to'yib ovqatlanmoq",
+  "partOfSpeech": "verb",
+  "topic": "food",
+  "level": 3,
+  "emoji": "😌",
+  "exampleRu": "Спаси́бо, я уже́ {нае́лся|нае́лась}.",
+  "exampleUz": "Rahmat, to'ydim.",
+  "aspect": "pf",
+  "pair": "наеда́ться",
+  "forms": [
+   "нае́мся",
+   "нае́шься",
+   "наедя́тся"
+  ],
+  "also": [
+   "наелся",
+   "наелась"
+  ]
+ },
+ {
+  "id": "retsept",
+  "ru": "реце́пт",
+  "uz": "retsept",
+  "partOfSpeech": "noun",
+  "topic": "food",
+  "level": 3,
+  "emoji": "📖",
+  "exampleRu": "Да́йте мне реце́пт э́того сала́та.",
+  "exampleUz": "Menga bu salatning retseptini bering.",
+  "gender": "m",
+  "cases": [
+   "реце́пта",
+   "реце́пту",
+   "реце́пт",
+   "реце́птом",
+   "реце́пте"
+  ]
+ },
+ {
+  "id": "perekusitj",
+  "ru": "перекуси́ть",
+  "uz": "yengil tamaddi qilmoq",
+  "partOfSpeech": "verb",
+  "topic": "food",
+  "level": 3,
+  "emoji": "🥪",
+  "exampleRu": "Дава́й переку́сим по доро́ге.",
+  "exampleUz": "Kel, yo'lda tamaddi qilib olamiz.",
+  "aspect": "pf",
+  "pair": "переку́сывать",
+  "forms": [
+   "перекушу́",
+   "переку́сишь",
+   "переку́сят"
+  ]
+ }
+]

@@ -1,0 +1,811 @@
+[
+ {
+  "id": "nravitjsya",
+  "ru": "нра́виться",
+  "uz": "yoqmoq",
+  "partOfSpeech": "verb",
+  "topic": "feelings",
+  "level": 1,
+  "emoji": "😍",
+  "exampleRu": "Мне нра́вится э́тот го́род.",
+  "exampleUz": "Menga bu shahar yoqadi.",
+  "aspect": "ipf",
+  "pair": "понра́виться",
+  "forms": [
+   "нра́влюсь",
+   "нра́вишься",
+   "нра́вятся"
+  ],
+  "note": "Kimga? — Dativ: мне, тебе, маме нравится."
+ },
+ {
+  "id": "dumatj",
+  "ru": "ду́мать",
+  "uz": "o'ylamoq",
+  "partOfSpeech": "verb",
+  "topic": "feelings",
+  "level": 1,
+  "emoji": "🤔",
+  "exampleRu": "Я ду́маю, э́то пра́вильно.",
+  "exampleUz": "Menimcha, bu to'g'ri.",
+  "aspect": "ipf",
+  "pair": "поду́мать",
+  "forms": [
+   "ду́маю",
+   "ду́маешь",
+   "ду́мают"
+  ]
+ },
+ {
+  "id": "rad",
+  "ru": "{рад|ра́да}",
+  "uz": "xursand",
+  "partOfSpeech": "adjective",
+  "topic": "feelings",
+  "level": 1,
+  "emoji": "😊",
+  "exampleRu": "Я о́чень {рад|ра́да} вас ви́деть.",
+  "exampleUz": "Sizni ko'rganimdan juda xursandman.",
+  "also": [
+   "рада"
+  ]
+ },
+ {
+  "id": "grustnyy",
+  "ru": "гру́стный",
+  "uz": "xafa, g'amgin",
+  "partOfSpeech": "adjective",
+  "topic": "feelings",
+  "level": 1,
+  "emoji": "😢",
+  "exampleRu": "Почему́ ты тако́й гру́стный?",
+  "exampleUz": "Nega bunchalik xafasan?",
+  "adj": [
+   "гру́стная",
+   "гру́стное",
+   "гру́стные"
+  ]
+ },
+ {
+  "id": "ustatj",
+  "ru": "уста́ть",
+  "uz": "charchamoq",
+  "partOfSpeech": "verb",
+  "topic": "feelings",
+  "level": 1,
+  "emoji": "😩",
+  "exampleRu": "Я о́чень {уста́л|уста́ла} сего́дня.",
+  "exampleUz": "Bugun juda charchadim.",
+  "aspect": "pf",
+  "pair": "устава́ть",
+  "forms": [
+   "уста́ну",
+   "уста́нешь",
+   "уста́нут"
+  ],
+  "also": [
+   "устал",
+   "устала"
+  ]
+ },
+ {
+  "id": "boyatjsya",
+  "ru": "боя́ться",
+  "uz": "qo'rqmoq",
+  "partOfSpeech": "verb",
+  "topic": "feelings",
+  "level": 1,
+  "emoji": "😨",
+  "exampleRu": "Не бо́йся, соба́ка не куса́ется.",
+  "exampleUz": "Qo'rqma, it qopmaydi.",
+  "aspect": "ipf",
+  "forms": [
+   "бою́сь",
+   "бои́шься",
+   "боя́тся"
+  ],
+  "also": [
+   "бойся"
+  ],
+  "note": "бояться + кого? чего? (Genitiv): боюсь темноты."
+ },
+ {
+  "id": "nadeyatjsya",
+  "ru": "наде́яться",
+  "uz": "umid qilmoq",
+  "partOfSpeech": "verb",
+  "topic": "feelings",
+  "level": 1,
+  "emoji": "🤞",
+  "exampleRu": "Я наде́юсь, всё полу́чится.",
+  "exampleUz": "Umid qilamanki, hammasi o'xshaydi.",
+  "aspect": "ipf",
+  "forms": [
+   "наде́юсь",
+   "наде́ешься",
+   "наде́ются"
+  ]
+ },
+ {
+  "id": "veritj",
+  "ru": "ве́рить",
+  "uz": "ishonmoq",
+  "partOfSpeech": "verb",
+  "topic": "feelings",
+  "level": 1,
+  "emoji": "🙏",
+  "exampleRu": "Я тебе́ не ве́рю.",
+  "exampleUz": "Senga ishonmayman.",
+  "aspect": "ipf",
+  "pair": "пове́рить",
+  "forms": [
+   "ве́рю",
+   "ве́ришь",
+   "ве́рят"
+  ]
+ },
+ {
+  "id": "veselo",
+  "ru": "ве́село",
+  "uz": "quvnoq, maroqli",
+  "partOfSpeech": "adverb",
+  "topic": "feelings",
+  "level": 1,
+  "emoji": "🥳",
+  "exampleRu": "На пра́зднике бы́ло о́чень ве́село.",
+  "exampleUz": "Bayramda juda maroqli bo'ldi."
+ },
+ {
+  "id": "skuchno",
+  "ru": "ску́чно",
+  "uz": "zerikarli",
+  "partOfSpeech": "adverb",
+  "topic": "feelings",
+  "level": 1,
+  "emoji": "🥱",
+  "exampleRu": "Мне ску́чно одному́ дома́.",
+  "exampleUz": "Uyda yolg'iz zerikyapman."
+ },
+ {
+  "id": "interesno",
+  "ru": "интере́сно",
+  "uz": "qiziq",
+  "partOfSpeech": "adverb",
+  "topic": "feelings",
+  "level": 1,
+  "emoji": "🧐",
+  "exampleRu": "Интере́сно, где он сейча́с?",
+  "exampleUz": "Qiziq, u hozir qayerda ekan?"
+ },
+ {
+  "id": "smeyatjsya",
+  "ru": "смея́ться",
+  "uz": "kulmoq",
+  "partOfSpeech": "verb",
+  "topic": "feelings",
+  "level": 1,
+  "emoji": "😂",
+  "exampleRu": "Почему́ вы все смеётесь?",
+  "exampleUz": "Nega hammangiz kulyapsiz?",
+  "aspect": "ipf",
+  "pair": "засмея́ться",
+  "forms": [
+   "смею́сь",
+   "смеёшься",
+   "смею́тся"
+  ]
+ },
+ {
+  "id": "plakatj",
+  "ru": "пла́кать",
+  "uz": "yig'lamoq",
+  "partOfSpeech": "verb",
+  "topic": "feelings",
+  "level": 1,
+  "emoji": "😭",
+  "exampleRu": "Ребёнок пла́чет уже́ час.",
+  "exampleUz": "Bola bir soatdan beri yig'layapti.",
+  "aspect": "ipf",
+  "pair": "запла́кать",
+  "forms": [
+   "пла́чу",
+   "пла́чешь",
+   "пла́чут"
+  ]
+ },
+ {
+  "id": "volnovatjsya",
+  "ru": "волнова́ться",
+  "uz": "hayajonlanmoq, xavotir olmoq",
+  "partOfSpeech": "verb",
+  "topic": "feelings",
+  "level": 1,
+  "emoji": "😬",
+  "exampleRu": "Не волну́йтесь, я всё решу́.",
+  "exampleUz": "Xavotir olmang, hammasini hal qilaman.",
+  "aspect": "ipf",
+  "forms": [
+   "волну́юсь",
+   "волну́ешься",
+   "волну́ются"
+  ]
+ },
+ {
+  "id": "serditjsya",
+  "ru": "серди́ться",
+  "uz": "jahli chiqmoq",
+  "partOfSpeech": "verb",
+  "topic": "feelings",
+  "level": 2,
+  "emoji": "😠",
+  "exampleRu": "Ма́ма на меня́ се́рдится.",
+  "exampleUz": "Oyimning mendan jahli chiqqan.",
+  "aspect": "ipf",
+  "pair": "рассерди́ться",
+  "forms": [
+   "сержу́сь",
+   "се́рдишься",
+   "се́рдятся"
+  ]
+ },
+ {
+  "id": "obidetjsya",
+  "ru": "оби́деться",
+  "uz": "xafa bo'lmoq, ranjimoq",
+  "partOfSpeech": "verb",
+  "topic": "feelings",
+  "level": 2,
+  "emoji": "😔",
+  "exampleRu": "Он оби́делся на мо́ю шу́тку.",
+  "exampleUz": "U hazilimdan xafa bo'ldi.",
+  "aspect": "pf",
+  "pair": "обижа́ться",
+  "forms": [
+   "оби́жусь",
+   "оби́дишься",
+   "оби́дятся"
+  ]
+ },
+ {
+  "id": "schastlivyy",
+  "ru": "счастли́вый",
+  "uz": "baxtli",
+  "partOfSpeech": "adjective",
+  "topic": "feelings",
+  "level": 1,
+  "emoji": "😄",
+  "exampleRu": "Они́ о́чень счастли́вая семья́.",
+  "exampleUz": "Ular juda baxtli oila.",
+  "adj": [
+   "счастли́вая",
+   "счастли́вое",
+   "счастли́вые"
+  ]
+ },
+ {
+  "id": "spokoynyy",
+  "ru": "споко́йный",
+  "uz": "xotirjam",
+  "partOfSpeech": "adjective",
+  "topic": "feelings",
+  "level": 2,
+  "emoji": "😌",
+  "exampleRu": "Говори́ споко́йным го́лосом.",
+  "exampleUz": "Xotirjam ovozda gapir.",
+  "adj": [
+   "споко́йная",
+   "споко́йное",
+   "споко́йные"
+  ]
+ },
+ {
+  "id": "nastroenie",
+  "ru": "настрое́ние",
+  "uz": "kayfiyat",
+  "partOfSpeech": "noun",
+  "topic": "feelings",
+  "level": 1,
+  "emoji": "🌈",
+  "exampleRu": "У меня́ сего́дня отли́чное настрое́ние.",
+  "exampleUz": "Bugun kayfiyatim a'lo.",
+  "gender": "n",
+  "cases": [
+   "настрое́ния",
+   "настрое́нию",
+   "настрое́ние",
+   "настрое́нием",
+   "настрое́нии"
+  ]
+ },
+ {
+  "id": "mnenie",
+  "ru": "мне́ние",
+  "uz": "fikr",
+  "partOfSpeech": "noun",
+  "topic": "feelings",
+  "level": 2,
+  "emoji": "💭",
+  "exampleRu": "Како́е ва́ше мне́ние?",
+  "exampleUz": "Sizning fikringiz qanday?",
+  "gender": "n",
+  "cases": [
+   "мне́ния",
+   "мне́нию",
+   "мне́ние",
+   "мне́нием",
+   "мне́нии"
+  ]
+ },
+ {
+  "id": "soglasen",
+  "ru": "{согла́сен|согла́сна}",
+  "uz": "rozi",
+  "partOfSpeech": "adjective",
+  "topic": "feelings",
+  "level": 1,
+  "emoji": "🤝",
+  "exampleRu": "Я по́лностью {согла́сен|согла́сна} с ва́ми.",
+  "exampleUz": "Fikringizga to'liq qo'shilaman.",
+  "also": [
+   "согласна"
+  ]
+ },
+ {
+  "id": "prav",
+  "ru": "прав",
+  "uz": "haq",
+  "partOfSpeech": "adjective",
+  "topic": "feelings",
+  "level": 2,
+  "emoji": "✔️",
+  "exampleRu": "Ты прав, я оши́бся.",
+  "exampleUz": "Sen haqsan, men adashdim.",
+  "also": [
+   "права́"
+  ]
+ },
+ {
+  "id": "kazhetsya",
+  "ru": "ка́жется",
+  "uz": "chamasi, nazarimda",
+  "partOfSpeech": "verb",
+  "topic": "feelings",
+  "level": 1,
+  "emoji": "🤷",
+  "exampleRu": "Ка́жется, я {забы́л|забы́ла} телефо́н.",
+  "exampleUz": "Chamasi, telefonimni unutibman.",
+  "aspect": "ipf"
+ },
+ {
+  "id": "navernoe",
+  "ru": "наве́рное",
+  "uz": "balki, chamasi",
+  "partOfSpeech": "adverb",
+  "topic": "feelings",
+  "level": 1,
+  "emoji": "🎲",
+  "exampleRu": "Он, наве́рное, уже́ спит.",
+  "exampleUz": "U uxlab qolgan bo'lsa kerak.",
+  "accept": [
+   "наверно"
+  ]
+ },
+ {
+  "id": "konechno",
+  "ru": "коне́чно",
+  "uz": "albatta",
+  "partOfSpeech": "adverb",
+  "topic": "feelings",
+  "level": 1,
+  "emoji": "👍",
+  "exampleRu": "Коне́чно, заходи́те в любо́е вре́мя.",
+  "exampleUz": "Albatta, istalgan paytda kiring.",
+  "note": "«Конечно» — «kaneshna» deb o'qiladi."
+ },
+ {
+  "id": "mozhet-bytj",
+  "ru": "мо́жет быть",
+  "uz": "balki",
+  "partOfSpeech": "phrase",
+  "topic": "feelings",
+  "level": 1,
+  "emoji": "🤔",
+  "exampleRu": "Мо́жет быть, встре́тимся за́втра?",
+  "exampleUz": "Balki, ertaga uchrasharmiz?"
+ },
+ {
+  "id": "zhalj",
+  "ru": "жаль",
+  "uz": "afsus, achinarli",
+  "partOfSpeech": "adverb",
+  "topic": "feelings",
+  "level": 1,
+  "emoji": "😞",
+  "exampleRu": "Жаль, что ты не пришёл.",
+  "exampleUz": "Afsus, kelmading."
+ },
+ {
+  "id": "uzhasnyy",
+  "ru": "ужа́сный",
+  "uz": "dahshatli, juda yomon",
+  "partOfSpeech": "adjective",
+  "topic": "feelings",
+  "level": 2,
+  "emoji": "😱",
+  "exampleRu": "Кака́я ужа́сная пого́да!",
+  "exampleUz": "Qanday yomon ob-havo!",
+  "adj": [
+   "ужа́сная",
+   "ужа́сное",
+   "ужа́сные"
+  ]
+ },
+ {
+  "id": "prekrasnyy",
+  "ru": "прекра́сный",
+  "uz": "ajoyib, go'zal",
+  "partOfSpeech": "adjective",
+  "topic": "feelings",
+  "level": 2,
+  "emoji": "🤩",
+  "exampleRu": "Э́то прекра́сная иде́я!",
+  "exampleUz": "Bu ajoyib fikr!",
+  "adj": [
+   "прекра́сная",
+   "прекра́сное",
+   "прекра́сные"
+  ]
+ },
+ {
+  "id": "udivitjsya",
+  "ru": "удиви́ться",
+  "uz": "hayron qolmoq",
+  "partOfSpeech": "verb",
+  "topic": "feelings",
+  "level": 2,
+  "emoji": "😮",
+  "exampleRu": "Я о́чень удиви́лся его́ слова́м.",
+  "exampleUz": "Uning gaplaridan juda hayron qoldim.",
+  "aspect": "pf",
+  "pair": "удивля́ться",
+  "forms": [
+   "удивлю́сь",
+   "удиви́шься",
+   "удивя́тся"
+  ]
+ },
+ {
+  "id": "gorditjsya",
+  "ru": "горди́ться",
+  "uz": "faxrlanmoq",
+  "partOfSpeech": "verb",
+  "topic": "feelings",
+  "level": 2,
+  "emoji": "🦁",
+  "exampleRu": "Мы горди́мся на́шим сы́ном.",
+  "exampleUz": "O'g'limiz bilan faxrlanamiz.",
+  "aspect": "ipf",
+  "forms": [
+   "горжу́сь",
+   "горди́шься",
+   "гордя́тся"
+  ]
+ },
+ {
+  "id": "skuchatj",
+  "ru": "скуча́ть",
+  "uz": "sog'inmoq; zerikmoq",
+  "partOfSpeech": "verb",
+  "topic": "feelings",
+  "level": 2,
+  "emoji": "💌",
+  "exampleRu": "Я скуча́ю по до́му.",
+  "exampleUz": "Uyni sog'inyapman.",
+  "aspect": "ipf",
+  "pair": "соску́читься",
+  "forms": [
+   "скуча́ю",
+   "скуча́ешь",
+   "скуча́ют"
+  ],
+  "note": "скучать по + Dativ: по маме, по тебе."
+ },
+ {
+  "id": "nenavidetj",
+  "ru": "ненави́деть",
+  "uz": "yomon ko'rmoq",
+  "partOfSpeech": "verb",
+  "topic": "feelings",
+  "level": 3,
+  "emoji": "💢",
+  "exampleRu": "Я ненави́жу ждать.",
+  "exampleUz": "Kutishni yomon ko'raman.",
+  "aspect": "ipf",
+  "forms": [
+   "ненави́жу",
+   "ненави́дишь",
+   "ненави́дят"
+  ]
+ },
+ {
+  "id": "mechtatj",
+  "ru": "мечта́ть",
+  "uz": "orzu qilmoq",
+  "partOfSpeech": "verb",
+  "topic": "feelings",
+  "level": 2,
+  "emoji": "🌠",
+  "exampleRu": "Я мечта́ю уви́деть мо́ре.",
+  "exampleUz": "Dengizni ko'rishni orzu qilaman.",
+  "aspect": "ipf",
+  "forms": [
+   "мечта́ю",
+   "мечта́ешь",
+   "мечта́ют"
+  ]
+ },
+ {
+  "id": "perezhivatj",
+  "ru": "пережива́ть",
+  "uz": "kuyinmoq, xavotir olmoq",
+  "partOfSpeech": "verb",
+  "topic": "feelings",
+  "level": 2,
+  "emoji": "💔",
+  "exampleRu": "Она́ пережива́ет из-за экза́мена.",
+  "exampleUz": "U imtihon tufayli xavotirda.",
+  "aspect": "ipf",
+  "forms": [
+   "пережива́ю",
+   "пережива́ешь",
+   "пережива́ют"
+  ]
+ },
+ {
+  "id": "razdrazhatj",
+  "ru": "раздража́ть",
+  "uz": "g'ashga tegmoq",
+  "partOfSpeech": "verb",
+  "topic": "feelings",
+  "level": 3,
+  "emoji": "😤",
+  "exampleRu": "Меня́ раздража́ет э́тот шум.",
+  "exampleUz": "Bu shovqin g'ashimga tegyapti.",
+  "aspect": "ipf",
+  "forms": [
+   "раздража́ю",
+   "раздража́ешь",
+   "раздража́ют"
+  ]
+ },
+ {
+  "id": "stydno",
+  "ru": "сты́дно",
+  "uz": "uyat",
+  "partOfSpeech": "adverb",
+  "topic": "feelings",
+  "level": 3,
+  "emoji": "🫣",
+  "exampleRu": "Мне сты́дно за вчера́шнее.",
+  "exampleUz": "Kechagi ish uchun uyalyapman."
+ },
+ {
+  "id": "uveren",
+  "ru": "{уве́рен|уве́рена}",
+  "uz": "ishonchi komil",
+  "partOfSpeech": "adjective",
+  "topic": "feelings",
+  "level": 2,
+  "emoji": "💪",
+  "exampleRu": "Я {уве́рен|уве́рена} в э́том.",
+  "exampleUz": "Bunga ishonchim komil.",
+  "also": [
+   "уверена"
+  ]
+ },
+ {
+  "id": "strannyy",
+  "ru": "стра́нный",
+  "uz": "g'alati",
+  "partOfSpeech": "adjective",
+  "topic": "feelings",
+  "level": 2,
+  "emoji": "👽",
+  "exampleRu": "Э́то о́чень стра́нный вопро́с.",
+  "exampleUz": "Bu juda g'alati savol.",
+  "adj": [
+   "стра́нная",
+   "стра́нное",
+   "стра́нные"
+  ]
+ },
+ {
+  "id": "vyglyadetj",
+  "ru": "вы́глядеть",
+  "uz": "ko'rinmoq (tashqi)",
+  "partOfSpeech": "verb",
+  "topic": "feelings",
+  "level": 2,
+  "emoji": "💅",
+  "exampleRu": "Ты сего́дня отли́чно вы́глядишь.",
+  "exampleUz": "Bugun juda yaxshi ko'rinyapsan.",
+  "aspect": "ipf",
+  "forms": [
+   "вы́гляжу",
+   "вы́глядишь",
+   "вы́глядят"
+  ]
+ },
+ {
+  "id": "shutitj",
+  "ru": "шути́ть",
+  "uz": "hazillashmoq",
+  "partOfSpeech": "verb",
+  "topic": "feelings",
+  "level": 2,
+  "emoji": "😜",
+  "exampleRu": "Я про́сто шучу́.",
+  "exampleUz": "Shunchaki hazillashyapman.",
+  "aspect": "ipf",
+  "pair": "пошути́ть",
+  "forms": [
+   "шучу́",
+   "шу́тишь",
+   "шу́тят"
+  ]
+ },
+ {
+  "id": "predpochitatj",
+  "ru": "предпочита́ть",
+  "uz": "afzal ko'rmoq",
+  "partOfSpeech": "verb",
+  "topic": "feelings",
+  "level": 3,
+  "emoji": "⚖️",
+  "exampleRu": "Я предпочита́ю зелёный чай.",
+  "exampleUz": "Ko'k choyni afzal ko'raman.",
+  "aspect": "ipf",
+  "forms": [
+   "предпочита́ю",
+   "предпочита́ешь",
+   "предпочита́ют"
+  ]
+ },
+ {
+  "id": "chuvstvovatj",
+  "ru": "чу́вствовать",
+  "uz": "his qilmoq",
+  "partOfSpeech": "verb",
+  "topic": "feelings",
+  "level": 2,
+  "emoji": "🫀",
+  "exampleRu": "Я чу́вствую за́пах ко́фе.",
+  "exampleUz": "Qahva hidini sezyapman.",
+  "aspect": "ipf",
+  "pair": "почу́вствовать",
+  "forms": [
+   "чу́вствую",
+   "чу́вствуешь",
+   "чу́вствуют"
+  ]
+ },
+ {
+  "id": "sporitj",
+  "ru": "спо́рить",
+  "uz": "bahslashmoq",
+  "partOfSpeech": "verb",
+  "topic": "feelings",
+  "level": 3,
+  "emoji": "🗯️",
+  "exampleRu": "Дава́й не бу́дем спо́рить.",
+  "exampleUz": "Kel, bahslashmaylik.",
+  "aspect": "ipf",
+  "pair": "поспо́рить",
+  "forms": [
+   "спо́рю",
+   "спо́ришь",
+   "спо́рят"
+  ]
+ },
+ {
+  "id": "blagodaren",
+  "ru": "{благода́рен|благода́рна}",
+  "uz": "minnatdor",
+  "partOfSpeech": "adjective",
+  "topic": "feelings",
+  "level": 3,
+  "emoji": "🙇",
+  "exampleRu": "Я вам о́чень {благода́рен|благода́рна}.",
+  "exampleUz": "Sizdan juda minnatdorman.",
+  "also": [
+   "благодарна"
+  ]
+ },
+ {
+  "id": "nadoestj",
+  "ru": "надое́сть",
+  "uz": "jonga tegmoq",
+  "partOfSpeech": "verb",
+  "topic": "feelings",
+  "level": 3,
+  "emoji": "🙄",
+  "exampleRu": "Мне надое́ло ждать авто́бус.",
+  "exampleUz": "Avtobus kutish jonimga tegdi.",
+  "aspect": "pf",
+  "pair": "надоеда́ть",
+  "forms": [
+   "надое́м",
+   "надое́шь",
+   "надоедя́т"
+  ],
+  "also": [
+   "надоело"
+  ]
+ },
+ {
+  "id": "zavidovatj",
+  "ru": "зави́довать",
+  "uz": "havas qilmoq, hasad qilmoq",
+  "partOfSpeech": "verb",
+  "topic": "feelings",
+  "level": 3,
+  "emoji": "💚",
+  "exampleRu": "Я тебе́ по-хоро́шему зави́дую.",
+  "exampleUz": "Senga havas qilaman.",
+  "aspect": "ipf",
+  "pair": "позави́довать",
+  "forms": [
+   "зави́дую",
+   "зави́дуешь",
+   "зави́дуют"
+  ]
+ },
+ {
+  "id": "ssora",
+  "ru": "ссо́ра",
+  "uz": "janjal",
+  "partOfSpeech": "noun",
+  "topic": "feelings",
+  "level": 3,
+  "emoji": "⚡",
+  "exampleRu": "Э́та ссо́ра была́ из-за ерунды́.",
+  "exampleUz": "Bu janjal arzimagan narsadan chiqdi.",
+  "gender": "f",
+  "cases": [
+   "ссо́ры",
+   "ссо́ре",
+   "ссо́ру",
+   "ссо́рой",
+   "ссо́ре"
+  ]
+ },
+ {
+  "id": "terpetj",
+  "ru": "терпе́ть",
+  "uz": "chidamoq",
+  "partOfSpeech": "verb",
+  "topic": "feelings",
+  "level": 4,
+  "emoji": "🧘",
+  "exampleRu": "Я терпе́ть не могу́ опозда́ния.",
+  "exampleUz": "Kechikishlarga toqat qilolmayman.",
+  "aspect": "ipf",
+  "pair": "потерпе́ть",
+  "forms": [
+   "терплю́",
+   "те́рпишь",
+   "те́рпят"
+  ]
+ },
+ {
+  "id": "v-shoke",
+  "ru": "в шо́ке",
+  "uz": "hayratda, shokda",
+  "partOfSpeech": "phrase",
+  "topic": "feelings",
+  "level": 4,
+  "emoji": "🤯",
+  "exampleRu": "Я про́сто в шо́ке от цен.",
+  "exampleUz": "Narxlardan shunchaki shokdaman."
+ }
+]

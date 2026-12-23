@@ -15,7 +15,7 @@ const PAGES: Array<{ name: string; path: string; ready: (p: Page) => Promise<voi
   { name: 'organish', path: '/learn', ready: (p) => expect(p.getByTestId('lesson-1')).toBeVisible() },
   { name: 'mavzu', path: '/learn/topic/food', ready: (p) => expect(p.getByText('Boss quiz')).toBeVisible() },
   { name: 'gaplar', path: '/patterns', ready: (p) => expect(p.getByRole('heading', { name: 'Gaplar', exact: true })).toBeVisible() },
-  { name: 'studiya', path: '/studio?p=i-want', ready: (p) => expect(p.getByTestId('studio-sentence')).toBeVisible() },
+  { name: 'studiya', path: '/studio?p=ya-khochu', ready: (p) => expect(p.getByTestId('studio-sentence')).toBeVisible() },
   { name: 'kino', path: '/kino', ready: (p) => expect(p.getByTestId('scene-cafe-order')).toBeVisible() },
   { name: 'sahna', path: '/kino/cafe-order', ready: (p) => expect(p.getByRole('list', { name: 'Sahna matni' })).toBeVisible() },
   { name: 'men', path: '/me', ready: (p) => expect(p.getByRole('heading', { name: 'Nishonlar' })).toBeVisible() },
@@ -29,7 +29,7 @@ for (const vp of VIEWPORTS) {
     test.use({ viewport: { width: vp.w, height: vp.h }, hasTouch: vp.touch, isMobile: vp.touch && vp.w < 700, deviceScaleFactor: 1 })
 
     test('sahifalar', async ({ page }) => {
-      await page.addInitScript(() => localStorage.setItem('ki-settings', JSON.stringify({ state: { onboarded: true, theme: 'light' }, version: 1 })))
+      await page.addInitScript(() => localStorage.setItem('kr-settings', JSON.stringify({ state: { onboarded: true, theme: 'light' }, version: 1 })))
       for (const pg of PAGES) {
         await page.goto(pg.path)
         await pg.ready(page)
@@ -46,6 +46,8 @@ for (const vp of VIEWPORTS) {
                 const st = getComputedStyle(el)
                 if (!r.width || !r.height || st.visibility === 'hidden' || el.closest('[aria-hidden="true"]') || el.classList.contains('sr-only')) return false
                 if (el.tagName === 'INPUT' && (el as HTMLInputElement).type === 'checkbox') return false
+                // Kirill klaviaturasi: 12 ta harf bir qatorda, telefonda eni torroq bo'ladi — balandligi tekshiriladi
+                if (el.closest('[data-testid="cyr-keyboard"]')) return r.height < 44
                 return Math.min(r.width, r.height) < 40
               })
               .map((el) => `${el.tagName} "${(el.getAttribute('aria-label') ?? el.textContent ?? '').trim().slice(0, 30)}" ${Math.round(el.getBoundingClientRect().width)}x${Math.round(el.getBoundingClientRect().height)}`),
@@ -71,7 +73,7 @@ test.describe('tungi rejim', () => {
   for (const vp of [VIEWPORTS[1]!, VIEWPORTS[4]!]) {
     test(`${vp.w}x${vp.h}`, async ({ page }) => {
       await page.setViewportSize({ width: vp.w, height: vp.h })
-      await page.addInitScript(() => localStorage.setItem('ki-settings', JSON.stringify({ state: { onboarded: true, theme: 'dark' }, version: 1 })))
+      await page.addInitScript(() => localStorage.setItem('kr-settings', JSON.stringify({ state: { onboarded: true, theme: 'dark' }, version: 1 })))
       for (const pg of [PAGES[0]!, PAGES[3]!, PAGES[6]!]) {
         await page.goto(pg.path)
         await pg.ready(page)

@@ -95,7 +95,7 @@ export function SpeakPanel({ target, onDone, onRecorded, compact = false }: { ta
         <>
           <MicButton active={state === 'listening'} onClick={() => (state === 'listening' ? handle.current?.stop() : startListening())} label={state === 'listening' ? 'To‘xtatish' : 'Gapirish'} />
           <p className="min-h-6 text-center font-semibold text-ink-2" aria-live="polite">
-            {state === 'listening' ? (heard ? <span lang="en">“{heard}”</span> : 'Tinglayapman… gapiring') : state === 'result' ? <span lang="en">Eshitildi: “{heard}”</span> : 'Mikrofonni bosing va gapni ayting'}
+            {state === 'listening' ? (heard ? <span lang="ru">“{heard}”</span> : 'Tinglayapman… gapiring') : state === 'result' ? <span lang="ru">Eshitildi: “{heard}”</span> : 'Mikrofonni bosing va gapni ayting'}
           </p>
           {verdict && (
             <div className={cn('w-full animate-rise rounded-[16px] p-4 text-center font-bold', verdict === 'great' ? 'bg-leaf-soft text-leaf-ink' : verdict === 'close' ? 'bg-sun-soft text-sun-ink' : 'bg-berry-soft text-berry-ink')}>

@@ -31,13 +31,13 @@ describe('kontent validatorlari — haqiqiy kontent', () => {
 describe('kontent validatorlari — xatolarni ushlaydi', () => {
   const w = raw.words.basics![0]!
   it('so‘z misolida so‘zning o‘zi bo‘lmasa yoki uzunligi noto‘g‘ri bo‘lsa', () => {
-    const bad: Word[] = [{ ...w, exampleEn: 'This sentence is about something else entirely.' }]
+    const bad: Word[] = [{ ...w, exampleRu: 'This sentence is about something else entirely.' }]
     expect(validateWords({ basics: bad }, false).errors.join('\n')).toMatch(/hello|misol/i)
-    const long: Word[] = [{ ...w, exampleEn: 'Hello my dear friend, how are you doing on this fine day?' }]
+    const long: Word[] = [{ ...w, exampleRu: 'Hello my dear friend, how are you doing on this fine day?' }]
     expect(validateWords({ basics: long }, false).errors.length).toBeGreaterThan(0)
   })
   it('takror id va noto‘g‘ri daraja', () => {
-    const r = validateWords({ basics: [w, { ...w }, { ...w, id: 'x', en: 'x', level: 7 as 1 }] }, false)
+    const r = validateWords({ basics: [w, { ...w }, { ...w, id: 'x', ru: 'x', level: 7 as 1 }] }, false)
     expect(r.errors.length).toBeGreaterThanOrEqual(2)
   })
   it('andozada 6 misol va 3 xato bo‘lishi shart', () => {
@@ -47,7 +47,7 @@ describe('kontent validatorlari — xatolarni ushlaydi', () => {
   })
   it('sahna iborasi matnda bo‘lishi kerak', () => {
     const s = raw.scenes[0] as Scene
-    const r = validateScenes([{ ...s, phrases: [{ en: 'completely missing phrase', uz: 'x' }] }], false)
+    const r = validateScenes([{ ...s, phrases: [{ ru: 'completely missing phrase', uz: 'x' }] }], false)
     expect(r.errors.join('\n')).toMatch(/completely missing phrase/)
   })
 })

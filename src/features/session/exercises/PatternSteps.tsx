@@ -1,4 +1,4 @@
-import { useState } from 'react'
+import { useRef, useState } from 'react'
 import { BookmarkPlus, Check } from 'lucide-react'
 import type { PatternStep, ProduceStep, SceneStep } from '../../../core/session/types'
 import { usesPattern, wordCount } from '../../../core/studio'
@@ -11,6 +11,10 @@ import { PatternView } from '../../patterns/PatternView'
 import { ScenePlayer } from '../../kino/ScenePlayer'
 import { ActionBar, Instruction } from './parts'
 import type { ExerciseProps } from './types'
+import { Ru } from '../../../ui/Ru'
+import { useCyrInputMode } from '../../../hooks/useCyrInputMode'
+import { CyrillicKeyboard } from '../../../ui/CyrillicKeyboard'
+import { useRu } from '../../../hooks/useRu'
 
 export function PatternIntro({ step, submit, locked }: ExerciseProps<PatternStep>) {
   const p = useContent((s) => s.patterns?.find((x) => x.id === step.patternId))
@@ -36,6 +40,9 @@ export function Produce({ step, submit, locked }: ExerciseProps<ProduceStep>) {
   const [save, setSave] = useState(true)
   const [warn, setWarn] = useState<string | null>(null)
   const [prompt, setPrompt] = useState(0)
+  const area = useRef<HTMLTextAreaElement>(null)
+  const inputMode = useCyrInputMode()
+  const ru = useRu()
   if (!p) return null
 
   const check = (force = false) => {
@@ -47,7 +54,7 @@ export function Produce({ step, submit, locked }: ExerciseProps<ProduceStep>) {
     }
     const ok = usesPattern(t, p)
     if (!ok && !force) {
-      setWarn(`Gapda “${p.formula}” andozasi ko‘rinmayapti. Yana bir qarang yoki shundayligicha saqlang.`)
+      setWarn(`Gapda “${ru(p.formula)}” andozasi ko‘rinmayapti. Yana bir qarang yoki shundayligicha saqlang.`)
       return
     }
     cue('correct')
@@ -75,7 +82,7 @@ export function Produce({ step, submit, locked }: ExerciseProps<ProduceStep>) {
       <Instruction icon="✍️">O‘z gapingizni tuzing</Instruction>
       <div className="mb-4 flex flex-wrap items-center gap-2">
         <Pill tone="brand" className="font-display text-[0.9375rem]">
-          <span lang="en">{p.formula}</span>
+          <span lang="ru"><Ru>{p.formula}</Ru></span>
         </Pill>
       </div>
       <button
@@ -87,10 +94,12 @@ export function Produce({ step, submit, locked }: ExerciseProps<ProduceStep>) {
         <span className="block text-xs font-extrabold uppercase tracking-[0.08em] opacity-80">Savol · bosib almashtiring</span>
         <span className="mt-1 block text-lg font-bold">{step.prompts[prompt]}</span>
       </button>
-      <label htmlFor="produce" className="sr-only">Inglizcha gapingiz</label>
+      <label htmlFor="produce" className="sr-only">Ruscha gapingiz</label>
       <textarea
         id="produce"
-        lang="en"
+        ref={area}
+        inputMode={inputMode}
+        lang="ru"
         rows={3}
         value={text}
         disabled={locked}
@@ -104,10 +113,23 @@ export function Produce({ step, submit, locked }: ExerciseProps<ProduceStep>) {
             check()
           }
         }}
-        placeholder={p.examples[0]?.en}
+        placeholder={p.examples[0] ? ru(p.examples[0].ru) : undefined}
         autoCapitalize="sentences"
         className="w-full resize-none rounded-[18px] border-2 border-line-strong bg-surface p-4 text-xl font-bold outline-none placeholder:font-semibold placeholder:text-ink-3 focus:border-sky"
       />
+      {!locked && (
+        <div className="mt-3">
+          <CyrillicKeyboard
+            fieldRef={area}
+            value={text}
+            onChange={(v) => {
+              setText(v)
+              setWarn(null)
+            }}
+            sentence
+          />
+        </div>
+      )}
       {warn && (
         <div className="mt-3 rounded-[14px] bg-sun-soft p-3 text-sm font-semibold text-sun-ink" role="alert">
           {warn}

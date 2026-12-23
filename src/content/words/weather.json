@@ -1,0 +1,861 @@
+[
+ {
+  "id": "pogoda",
+  "ru": "пого́да",
+  "uz": "ob-havo",
+  "partOfSpeech": "noun",
+  "topic": "weather",
+  "level": 1,
+  "emoji": "🌤️",
+  "exampleRu": "Кака́я сего́дня пого́да?",
+  "exampleUz": "Bugun ob-havo qanday?",
+  "gender": "f",
+  "cases": [
+   "пого́ды",
+   "пого́де",
+   "пого́ду",
+   "пого́дой",
+   "пого́де"
+  ]
+ },
+ {
+  "id": "kholodno",
+  "ru": "хо́лодно",
+  "uz": "sovuq",
+  "partOfSpeech": "adverb",
+  "topic": "weather",
+  "level": 1,
+  "emoji": "🥶",
+  "exampleRu": "Мне хо́лодно, закро́й окно́.",
+  "exampleUz": "Sovqotyapman, derazani yop."
+ },
+ {
+  "id": "zharko",
+  "ru": "жа́рко",
+  "uz": "issiq (havo)",
+  "partOfSpeech": "adverb",
+  "topic": "weather",
+  "level": 1,
+  "emoji": "🥵",
+  "exampleRu": "Ле́том у нас о́чень жа́рко.",
+  "exampleUz": "Yozda bizda juda issiq."
+ },
+ {
+  "id": "teplo",
+  "ru": "тепло́",
+  "uz": "iliq",
+  "partOfSpeech": "adverb",
+  "topic": "weather",
+  "level": 1,
+  "emoji": "🌤️",
+  "exampleRu": "Сего́дня тепло́, мо́жно без ку́ртки.",
+  "exampleUz": "Bugun iliq, kurtkasiz bo'ladi."
+ },
+ {
+  "id": "dozhdj",
+  "ru": "дождь",
+  "uz": "yomg'ir",
+  "partOfSpeech": "noun",
+  "topic": "weather",
+  "level": 1,
+  "emoji": "🌧️",
+  "exampleRu": "На у́лице идёт дождь.",
+  "exampleUz": "Ko'chada yomg'ir yog'yapti.",
+  "gender": "m",
+  "cases": [
+   "дождя́",
+   "дождю́",
+   "дождь",
+   "дождём",
+   "дожде́"
+  ],
+  "note": "Yomg'ir va qor «ketadi»: идёт дождь, идёт снег."
+ },
+ {
+  "id": "sneg",
+  "ru": "снег",
+  "uz": "qor",
+  "partOfSpeech": "noun",
+  "topic": "weather",
+  "level": 1,
+  "emoji": "🌨️",
+  "exampleRu": "Но́чью вы́пал снег.",
+  "exampleUz": "Kechasi qor yog'di.",
+  "gender": "m",
+  "cases": [
+   "сне́га",
+   "сне́гу",
+   "снег",
+   "сне́гом",
+   "сне́ге"
+  ],
+  "plural": "снега́"
+ },
+ {
+  "id": "solntse",
+  "ru": "со́лнце",
+  "uz": "quyosh",
+  "partOfSpeech": "noun",
+  "topic": "weather",
+  "level": 1,
+  "emoji": "☀️",
+  "exampleRu": "Со́лнце све́тит, а хо́лодно.",
+  "exampleUz": "Quyosh charaqlayapti-yu, sovuq.",
+  "gender": "n",
+  "cases": [
+   "со́лнца",
+   "со́лнцу",
+   "со́лнце",
+   "со́лнцем",
+   "со́лнце"
+  ],
+  "note": "«Л» o'qilmaydi: «sontse»."
+ },
+ {
+  "id": "veter",
+  "ru": "ве́тер",
+  "uz": "shamol",
+  "partOfSpeech": "noun",
+  "topic": "weather",
+  "level": 1,
+  "emoji": "💨",
+  "exampleRu": "Сего́дня си́льный ве́тер.",
+  "exampleUz": "Bugun shamol kuchli.",
+  "gender": "m",
+  "cases": [
+   "ве́тра",
+   "ве́тру",
+   "ве́тер",
+   "ве́тром",
+   "ве́тре"
+  ],
+  "genitive": "ве́тра"
+ },
+ {
+  "id": "nebo",
+  "ru": "не́бо",
+  "uz": "osmon",
+  "partOfSpeech": "noun",
+  "topic": "weather",
+  "level": 1,
+  "emoji": "🌌",
+  "exampleRu": "Не́бо совсе́м чи́стое.",
+  "exampleUz": "Osmon butunlay tiniq.",
+  "gender": "n",
+  "cases": [
+   "не́ба",
+   "не́бу",
+   "не́бо",
+   "не́бом",
+   "не́бе"
+  ],
+  "plural": "небеса́"
+ },
+ {
+  "id": "gradus",
+  "ru": "гра́дус",
+  "uz": "daraja, gradus",
+  "partOfSpeech": "noun",
+  "topic": "weather",
+  "level": 1,
+  "emoji": "🌡️",
+  "exampleRu": "На у́лице ми́нус пять гра́дусов.",
+  "exampleUz": "Tashqarida minus besh daraja.",
+  "gender": "m",
+  "cases": [
+   "гра́дуса",
+   "гра́дусу",
+   "гра́дус",
+   "гра́дусом",
+   "гра́дусе"
+  ]
+ },
+ {
+  "id": "zont",
+  "ru": "зонт",
+  "uz": "soyabon",
+  "partOfSpeech": "noun",
+  "topic": "weather",
+  "level": 1,
+  "emoji": "☂️",
+  "exampleRu": "Возьми́ зонт, бу́дет дождь.",
+  "exampleUz": "Soyabon ol, yomg'ir yog'adi.",
+  "gender": "m",
+  "cases": [
+   "зонта́",
+   "зонту́",
+   "зонт",
+   "зонто́м",
+   "зонте́"
+  ]
+ },
+ {
+  "id": "zimoy",
+  "ru": "зимо́й",
+  "uz": "qishda",
+  "partOfSpeech": "adverb",
+  "topic": "weather",
+  "level": 1,
+  "emoji": "☃️",
+  "exampleRu": "Зимо́й здесь ра́но темне́ет.",
+  "exampleUz": "Qishda bu yerda erta qorong'i tushadi."
+ },
+ {
+  "id": "letom",
+  "ru": "ле́том",
+  "uz": "yozda",
+  "partOfSpeech": "adverb",
+  "topic": "weather",
+  "level": 1,
+  "emoji": "🏖️",
+  "exampleRu": "Ле́том мы е́здим на о́зеро.",
+  "exampleUz": "Yozda ko'lga boramiz."
+ },
+ {
+  "id": "vesnoy",
+  "ru": "весно́й",
+  "uz": "bahorda",
+  "partOfSpeech": "adverb",
+  "topic": "weather",
+  "level": 1,
+  "emoji": "🌸",
+  "exampleRu": "Весно́й всё цветёт.",
+  "exampleUz": "Bahorda hamma narsa gullaydi."
+ },
+ {
+  "id": "osenjyu",
+  "ru": "о́сенью",
+  "uz": "kuzda",
+  "partOfSpeech": "adverb",
+  "topic": "weather",
+  "level": 1,
+  "emoji": "🍁",
+  "exampleRu": "О́сенью ча́сто иду́т дожди́.",
+  "exampleUz": "Kuzda tez-tez yomg'ir yog'adi."
+ },
+ {
+  "id": "oblako",
+  "ru": "о́блако",
+  "uz": "bulut",
+  "partOfSpeech": "noun",
+  "topic": "weather",
+  "level": 2,
+  "emoji": "☁️",
+  "exampleRu": "На не́бе ни одного́ о́блака.",
+  "exampleUz": "Osmonda bitta ham bulut yo'q.",
+  "gender": "n",
+  "cases": [
+   "о́блака",
+   "о́блаку",
+   "о́блако",
+   "о́блаком",
+   "о́блаке"
+  ]
+ },
+ {
+  "id": "tuman",
+  "ru": "тума́н",
+  "uz": "tuman",
+  "partOfSpeech": "noun",
+  "topic": "weather",
+  "level": 2,
+  "emoji": "🌫️",
+  "exampleRu": "Из-за тума́на рейс задержа́ли.",
+  "exampleUz": "Tuman tufayli reysni kechiktirishdi.",
+  "gender": "m",
+  "cases": [
+   "тума́на",
+   "тума́ну",
+   "тума́н",
+   "тума́ном",
+   "тума́не"
+  ]
+ },
+ {
+  "id": "moroz",
+  "ru": "моро́з",
+  "uz": "ayoz, qattiq sovuq",
+  "partOfSpeech": "noun",
+  "topic": "weather",
+  "level": 2,
+  "emoji": "🧊",
+  "exampleRu": "В Сиби́ри сейча́с си́льный моро́з.",
+  "exampleUz": "Sibirda hozir qattiq sovuq.",
+  "gender": "m",
+  "cases": [
+   "моро́за",
+   "моро́зу",
+   "моро́з",
+   "моро́зом",
+   "моро́зе"
+  ]
+ },
+ {
+  "id": "lyod",
+  "ru": "лёд",
+  "uz": "muz",
+  "partOfSpeech": "noun",
+  "topic": "weather",
+  "level": 2,
+  "emoji": "🧊",
+  "exampleRu": "Осторо́жно, под сне́гом лёд.",
+  "exampleUz": "Ehtiyot bo'ling, qor tagida muz.",
+  "gender": "m",
+  "cases": [
+   "льда",
+   "льду",
+   "лёд",
+   "льдом",
+   "льде"
+  ],
+  "genitive": "льда"
+ },
+ {
+  "id": "groza",
+  "ru": "гроза́",
+  "uz": "momaqaldiroq",
+  "partOfSpeech": "noun",
+  "topic": "weather",
+  "level": 2,
+  "emoji": "⛈️",
+  "exampleRu": "Но́чью была́ си́льная гроза́.",
+  "exampleUz": "Kechasi kuchli momaqaldiroq bo'ldi.",
+  "gender": "f",
+  "cases": [
+   "грозы́",
+   "грозе́",
+   "грозу́",
+   "грозо́й",
+   "грозе́"
+  ]
+ },
+ {
+  "id": "prognoz",
+  "ru": "прогно́з",
+  "uz": "ob-havo bashorati",
+  "partOfSpeech": "noun",
+  "topic": "weather",
+  "level": 2,
+  "emoji": "📺",
+  "exampleRu": "По прогно́зу за́втра бу́дет со́лнечно.",
+  "exampleUz": "Bashoratga ko'ra ertaga quyoshli bo'ladi.",
+  "gender": "m",
+  "cases": [
+   "прогно́за",
+   "прогно́зу",
+   "прогно́з",
+   "прогно́зом",
+   "прогно́зе"
+  ]
+ },
+ {
+  "id": "solnechnyy",
+  "ru": "со́лнечный",
+  "uz": "quyoshli",
+  "partOfSpeech": "adjective",
+  "topic": "weather",
+  "level": 2,
+  "emoji": "🌞",
+  "exampleRu": "Сего́дня тако́й со́лнечный день!",
+  "exampleUz": "Bugun qanday quyoshli kun!",
+  "adj": [
+   "со́лнечная",
+   "со́лнечное",
+   "со́лнечные"
+  ]
+ },
+ {
+  "id": "tyoplyy",
+  "ru": "тёплый",
+  "uz": "iliq, issiq (kiyim)",
+  "partOfSpeech": "adjective",
+  "topic": "weather",
+  "level": 1,
+  "emoji": "🧣",
+  "exampleRu": "Наде́нь тёплый сви́тер.",
+  "exampleUz": "Issiq sviter kiy.",
+  "adj": [
+   "тёплая",
+   "тёплое",
+   "тёплые"
+  ]
+ },
+ {
+  "id": "kholodnyy",
+  "ru": "холо́дный",
+  "uz": "sovuq",
+  "partOfSpeech": "adjective",
+  "topic": "weather",
+  "level": 1,
+  "emoji": "❄️",
+  "exampleRu": "Не пей холо́дную во́ду.",
+  "exampleUz": "Sovuq suv ichma.",
+  "adj": [
+   "холо́дная",
+   "холо́дное",
+   "холо́дные"
+  ]
+ },
+ {
+  "id": "goryachiy",
+  "ru": "горя́чий",
+  "uz": "issiq (narsa)",
+  "partOfSpeech": "adjective",
+  "topic": "weather",
+  "level": 1,
+  "emoji": "🔥",
+  "exampleRu": "Осторо́жно, ча́йник горя́чий.",
+  "exampleUz": "Ehtiyot bo'l, choynak issiq.",
+  "adj": [
+   "горя́чая",
+   "горя́чее",
+   "горя́чие"
+  ]
+ },
+ {
+  "id": "promoknutj",
+  "ru": "промо́кнуть",
+  "uz": "ho'l bo'lib ketmoq",
+  "partOfSpeech": "verb",
+  "topic": "weather",
+  "level": 3,
+  "emoji": "💦",
+  "exampleRu": "Мы промо́кли до ни́тки.",
+  "exampleUz": "Shalabbo bo'lib ketdik.",
+  "aspect": "pf",
+  "pair": "промока́ть",
+  "forms": [
+   "промо́кну",
+   "промо́кешь",
+   "промо́кнут"
+  ],
+  "also": [
+   "промокли"
+  ]
+ },
+ {
+  "id": "zamyorznutj",
+  "ru": "замёрзнуть",
+  "uz": "muzlab qolmoq, sovqotmoq",
+  "partOfSpeech": "verb",
+  "topic": "weather",
+  "level": 2,
+  "emoji": "🥶",
+  "exampleRu": "Я {замёрз|замёрзла}, пойдём внутрь.",
+  "exampleUz": "Sovqotdim, ichkariga kiraylik.",
+  "aspect": "pf",
+  "pair": "замерза́ть",
+  "forms": [
+   "замёрзну",
+   "замёрзнешь",
+   "замёрзнут"
+  ],
+  "also": [
+   "замёрз",
+   "замёрзла"
+  ]
+ },
+ {
+  "id": "vlazhno",
+  "ru": "вла́жно",
+  "uz": "nam, dim",
+  "partOfSpeech": "adverb",
+  "topic": "weather",
+  "level": 3,
+  "emoji": "💧",
+  "exampleRu": "У мо́ря всегда́ вла́жно.",
+  "exampleUz": "Dengiz bo'yida doim nam."
+ },
+ {
+  "id": "dushno",
+  "ru": "ду́шно",
+  "uz": "dim, havosiz",
+  "partOfSpeech": "adverb",
+  "topic": "weather",
+  "level": 2,
+  "emoji": "😮‍💨",
+  "exampleRu": "Здесь ду́шно, откро́ем окно́?",
+  "exampleUz": "Bu yer dim, deraza ochaylikmi?"
+ },
+ {
+  "id": "temno",
+  "ru": "темно́",
+  "uz": "qorong'i",
+  "partOfSpeech": "adverb",
+  "topic": "weather",
+  "level": 1,
+  "emoji": "🌑",
+  "exampleRu": "Уже́ темно́, включи́ фона́рик.",
+  "exampleUz": "Qorong'i bo'ldi, fonarni yoq."
+ },
+ {
+  "id": "svetlo",
+  "ru": "светло́",
+  "uz": "yorug'",
+  "partOfSpeech": "adverb",
+  "topic": "weather",
+  "level": 2,
+  "emoji": "🔆",
+  "exampleRu": "Ле́том светло́ до девяти́.",
+  "exampleUz": "Yozda to'qqizgacha yorug' bo'ladi."
+ },
+ {
+  "id": "gora",
+  "ru": "гора́",
+  "uz": "tog'",
+  "partOfSpeech": "noun",
+  "topic": "weather",
+  "level": 1,
+  "emoji": "⛰️",
+  "exampleRu": "Мы е́здим в го́ры ка́ждое ле́то.",
+  "exampleUz": "Har yozda tog'ga boramiz.",
+  "gender": "f",
+  "cases": [
+   "горы́",
+   "горе́",
+   "го́ру",
+   "горо́й",
+   "горе́"
+  ]
+ },
+ {
+  "id": "reka",
+  "ru": "река́",
+  "uz": "daryo",
+  "partOfSpeech": "noun",
+  "topic": "weather",
+  "level": 1,
+  "emoji": "🏞️",
+  "exampleRu": "Э́та река́ о́чень бы́страя.",
+  "exampleUz": "Bu daryo juda tez oqadi.",
+  "gender": "f",
+  "cases": [
+   "реки́",
+   "реке́",
+   "ре́ку",
+   "реко́й",
+   "реке́"
+  ]
+ },
+ {
+  "id": "more",
+  "ru": "мо́ре",
+  "uz": "dengiz",
+  "partOfSpeech": "noun",
+  "topic": "weather",
+  "level": 1,
+  "emoji": "🌊",
+  "exampleRu": "Де́ти впервы́е уви́дели мо́ре.",
+  "exampleUz": "Bolalar dengizni birinchi marta ko'rishdi.",
+  "gender": "n",
+  "cases": [
+   "мо́ря",
+   "мо́рю",
+   "мо́ре",
+   "мо́рем",
+   "мо́ре"
+  ],
+  "place": "на"
+ },
+ {
+  "id": "les",
+  "ru": "лес",
+  "uz": "o'rmon",
+  "partOfSpeech": "noun",
+  "topic": "weather",
+  "level": 1,
+  "emoji": "🌲",
+  "exampleRu": "В лесу́ бы́ло ти́хо и прохла́дно.",
+  "exampleUz": "O'rmonda jimjit va salqin edi.",
+  "gender": "m",
+  "cases": [
+   "ле́са",
+   "ле́су",
+   "лес",
+   "ле́сом",
+   "лесу́"
+  ],
+  "plural": "леса́",
+  "also": [
+   "лесу"
+  ]
+ },
+ {
+  "id": "derevo",
+  "ru": "де́рево",
+  "uz": "daraxt",
+  "partOfSpeech": "noun",
+  "topic": "weather",
+  "level": 1,
+  "emoji": "🌳",
+  "exampleRu": "Под э́тим де́ревом хоро́шая тень.",
+  "exampleUz": "Bu daraxt tagida yaxshi soya bor.",
+  "gender": "n",
+  "cases": [
+   "де́рева",
+   "де́реву",
+   "де́рево",
+   "де́ревом",
+   "де́реве"
+  ],
+  "plural": "дере́вья"
+ },
+ {
+  "id": "tsvetok",
+  "ru": "цвето́к",
+  "uz": "gul",
+  "partOfSpeech": "noun",
+  "topic": "weather",
+  "level": 1,
+  "emoji": "🌷",
+  "exampleRu": "Како́й краси́вый цвето́к!",
+  "exampleUz": "Qanday chiroyli gul!",
+  "gender": "m",
+  "cases": [
+   "цветка́",
+   "цветку́",
+   "цвето́к",
+   "цветко́м",
+   "цветке́"
+  ],
+  "plural": "цветы́",
+  "genitive": "цветка́"
+ },
+ {
+  "id": "vozdukh",
+  "ru": "во́здух",
+  "uz": "havo",
+  "partOfSpeech": "noun",
+  "topic": "weather",
+  "level": 2,
+  "emoji": "🍃",
+  "exampleRu": "В гора́х све́жий во́здух.",
+  "exampleUz": "Tog'da havo toza.",
+  "gender": "m",
+  "cases": [
+   "во́здуха",
+   "во́здуху",
+   "во́здух",
+   "во́здухом",
+   "во́здухе"
+  ]
+ },
+ {
+  "id": "zemlya",
+  "ru": "земля́",
+  "uz": "yer, tuproq",
+  "partOfSpeech": "noun",
+  "topic": "weather",
+  "level": 2,
+  "emoji": "🌍",
+  "exampleRu": "Земля́ ещё мо́края по́сле дождя́.",
+  "exampleUz": "Yomg'irdan keyin yer hali nam.",
+  "gender": "f",
+  "cases": [
+   "земли́",
+   "земле́",
+   "зе́млю",
+   "землёй",
+   "земле́"
+  ]
+ },
+ {
+  "id": "zvezda",
+  "ru": "звезда́",
+  "uz": "yulduz",
+  "partOfSpeech": "noun",
+  "topic": "weather",
+  "level": 2,
+  "emoji": "⭐",
+  "exampleRu": "В гора́х ви́дно все звёзды.",
+  "exampleUz": "Tog'da hamma yulduzlar ko'rinadi.",
+  "gender": "f",
+  "cases": [
+   "звезды́",
+   "звезде́",
+   "звезду́",
+   "звездо́й",
+   "звезде́"
+  ],
+  "plural": "звёзды"
+ },
+ {
+  "id": "luna",
+  "ru": "луна́",
+  "uz": "oy (osmondagi)",
+  "partOfSpeech": "noun",
+  "topic": "weather",
+  "level": 2,
+  "emoji": "🌙",
+  "exampleRu": "Сего́дня по́лная луна́.",
+  "exampleUz": "Bugun to'lin oy.",
+  "gender": "f",
+  "cases": [
+   "луны́",
+   "луне́",
+   "луну́",
+   "луно́й",
+   "луне́"
+  ]
+ },
+ {
+  "id": "sobaka",
+  "ru": "соба́ка",
+  "uz": "it",
+  "partOfSpeech": "noun",
+  "topic": "weather",
+  "level": 1,
+  "emoji": "🐕",
+  "exampleRu": "Соба́ка сосе́да гро́мко ла́ет.",
+  "exampleUz": "Qo'shnining iti qattiq huradi.",
+  "gender": "f",
+  "animate": true,
+  "cases": [
+   "соба́ки",
+   "соба́ке",
+   "соба́ку",
+   "соба́кой",
+   "соба́ке"
+  ]
+ },
+ {
+  "id": "koshka",
+  "ru": "ко́шка",
+  "uz": "mushuk",
+  "partOfSpeech": "noun",
+  "topic": "weather",
+  "level": 1,
+  "emoji": "🐈",
+  "exampleRu": "Ко́шка спит на окне́.",
+  "exampleUz": "Mushuk deraza oldida uxlayapti.",
+  "gender": "f",
+  "animate": true,
+  "cases": [
+   "ко́шки",
+   "ко́шке",
+   "ко́шку",
+   "ко́шкой",
+   "ко́шке"
+  ]
+ },
+ {
+  "id": "ptitsa",
+  "ru": "пти́ца",
+  "uz": "qush",
+  "partOfSpeech": "noun",
+  "topic": "weather",
+  "level": 2,
+  "emoji": "🐦",
+  "exampleRu": "Пти́цы пою́т с са́мого утра́.",
+  "exampleUz": "Qushlar ertalabdan sayrayapti.",
+  "gender": "f",
+  "animate": true,
+  "cases": [
+   "пти́цы",
+   "пти́це",
+   "пти́цу",
+   "пти́цей",
+   "пти́це"
+  ]
+ },
+ {
+  "id": "zhara",
+  "ru": "жара́",
+  "uz": "jazirama",
+  "partOfSpeech": "noun",
+  "topic": "weather",
+  "level": 2,
+  "emoji": "🌡️",
+  "exampleRu": "В таку́ю жару́ лу́чше сиде́ть дома́.",
+  "exampleUz": "Bunday jaziramada uyda o'tirgan yaxshi.",
+  "gender": "f",
+  "cases": [
+   "жары́",
+   "жаре́",
+   "жару́",
+   "жаро́й",
+   "жаре́"
+  ]
+ },
+ {
+  "id": "sugrob",
+  "ru": "сугро́б",
+  "uz": "qor uyumi",
+  "partOfSpeech": "noun",
+  "topic": "weather",
+  "level": 4,
+  "emoji": "🏔️",
+  "exampleRu": "Маши́на застря́ла в сугро́бе.",
+  "exampleUz": "Mashina qor uyumiga tiqilib qoldi.",
+  "gender": "m",
+  "cases": [
+   "сугро́ба",
+   "сугро́бу",
+   "сугро́б",
+   "сугро́бом",
+   "сугро́бе"
+  ]
+ },
+ {
+  "id": "skoljzko",
+  "ru": "ско́льзко",
+  "uz": "sirpanchiq",
+  "partOfSpeech": "adverb",
+  "topic": "weather",
+  "level": 3,
+  "emoji": "⛸️",
+  "exampleRu": "Иди́те осторо́жно, ско́льзко.",
+  "exampleUz": "Ehtiyot bo'lib yuring, sirpanchiq."
+ },
+ {
+  "id": "prokhladno",
+  "ru": "прохла́дно",
+  "uz": "salqin",
+  "partOfSpeech": "adverb",
+  "topic": "weather",
+  "level": 2,
+  "emoji": "🍃",
+  "exampleRu": "Ве́чером уже́ прохла́дно.",
+  "exampleUz": "Kechqurun endi salqin."
+ },
+ {
+  "id": "livenj",
+  "ru": "ли́вень",
+  "uz": "jala",
+  "partOfSpeech": "noun",
+  "topic": "weather",
+  "level": 4,
+  "emoji": "🌧️",
+  "exampleRu": "Мы попа́ли под ли́вень.",
+  "exampleUz": "Jala tagida qoldik.",
+  "gender": "m",
+  "cases": [
+   "ли́вня",
+   "ли́вню",
+   "ли́вень",
+   "ли́внем",
+   "ли́вне"
+  ],
+  "plural": "ли́вни",
+  "genitive": "ли́вня"
+ },
+ {
+  "id": "zemletryasenie",
+  "ru": "землетрясе́ние",
+  "uz": "zilzila",
+  "partOfSpeech": "noun",
+  "topic": "weather",
+  "level": 4,
+  "emoji": "🌋",
+  "exampleRu": "Но́чью бы́ло небольшо́е землетрясе́ние.",
+  "exampleUz": "Kechasi kuchsiz zilzila bo'ldi.",
+  "gender": "n",
+  "cases": [
+   "землетрясе́ния",
+   "землетрясе́нию",
+   "землетрясе́ние",
+   "землетрясе́нием",
+   "землетрясе́нии"
+  ]
+ }
+]

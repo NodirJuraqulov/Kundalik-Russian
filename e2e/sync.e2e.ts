@@ -27,9 +27,9 @@ const SECRET = env.E2E_SUPABASE_SECRET
 test.skip(!URL_ || !ANON || !SECRET, 'Supabase sinxronlash testi uchun kalitlar berilmagan')
 
 const stamp = Date.now().toString(36)
-const userA = { email: `ki-e2e-a-${stamp}@example.com`, password: `Aa-${stamp}-pass` }
-const userB = { email: `ki-e2e-b-${stamp}@example.com`, password: `Bb-${stamp}-pass` }
-const signupEmail = `ki-e2e-new-${stamp}@example.com`
+const userA = { email: `kr-e2e-a-${stamp}@example.com`, password: `Aa-${stamp}-pass` }
+const userB = { email: `kr-e2e-b-${stamp}@example.com`, password: `Bb-${stamp}-pass` }
+const signupEmail = `kr-e2e-new-${stamp}@example.com`
 const created: string[] = []
 
 async function admin(path: string, init: RequestInit = {}) {
@@ -69,8 +69,8 @@ async function device(browser: Browser): Promise<Page> {
   const ctx = await browser.newContext()
   const page = await ctx.newPage()
   await page.addInitScript(() => {
-    if (!localStorage.getItem('ki-settings')) {
-      localStorage.setItem('ki-settings', JSON.stringify({ state: { onboarded: true, theme: 'light' }, version: 1 }))
+    if (!localStorage.getItem('kr-settings')) {
+      localStorage.setItem('kr-settings', JSON.stringify({ state: { onboarded: true, theme: 'light' }, version: 1 }))
     }
   })
   return page
@@ -92,7 +92,7 @@ test.beforeAll(async () => {
 
 test.afterAll(async () => {
   const list = (await admin('/users?per_page=200')) as { users: { id: string; email: string }[] }
-  for (const u of list.users) if (u.email.startsWith(`ki-e2e-`) && u.email.includes(stamp) && !created.includes(u.id)) created.push(u.id)
+  for (const u of list.users) if (u.email.startsWith(`kr-e2e-`) && u.email.includes(stamp) && !created.includes(u.id)) created.push(u.id)
   for (const id of created) await admin(`/users/${id}`, { method: 'DELETE' }).catch(() => undefined)
 })
 

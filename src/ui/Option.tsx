@@ -4,6 +4,7 @@ import { useIsDesktop } from '../hooks/useMediaQuery'
 import { useSettings } from '../stores/settings'
 import { Kbd } from './Card'
 import { cn } from './cn'
+import { Ru } from './Ru'
 import type { OptionState } from './optionState'
 
 /** Javob varianti tugmasi (ko'p tanlovli savollar). Desktopda raqamli yorliq ko'rsatiladi. */
@@ -46,7 +47,7 @@ export function OptionButton({
           <Kbd>{index + 1}</Kbd>
         </span>
       )}
-      <span className="min-w-0 flex-1">{children}</span>
+      <span className="min-w-0 flex-1">{lang === 'ru' && typeof children === 'string' ? <Ru>{children}</Ru> : children}</span>
       {state === 'correct' && <Check className="size-5 shrink-0" aria-label="To‘g‘ri" />}
       {state === 'wrong' && <X className="size-5 shrink-0" aria-label="Noto‘g‘ri" />}
     </button>

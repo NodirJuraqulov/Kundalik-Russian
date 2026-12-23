@@ -10,22 +10,22 @@ interface Base {
 }
 
 export interface FlashcardStep extends Base { kind: 'flashcard'; wordId: string; fresh: boolean }
-export interface ChoiceStep extends Base { kind: 'mc'; wordId: string; dir: 'en-uz' | 'uz-en'; options: string[] }
+export interface ChoiceStep extends Base { kind: 'mc'; wordId: string; dir: 'ru-uz' | 'uz-ru'; options: string[] }
 export interface ListeningStep extends Base { kind: 'listening'; wordId: string; options: string[] }
 export interface TypeStep extends Base { kind: 'type'; wordId: string }
 export interface MatchStep extends Base { kind: 'match'; wordIds: string[] }
-export interface OrderStep extends Base { kind: 'order'; en: string; uz: string; extra: string[]; wordId?: string; patternId?: string }
+export interface OrderStep extends Base { kind: 'order'; ru: string; uz: string; extra: string[]; wordId?: string; patternId?: string }
 export interface GapStep extends Base { kind: 'gap'; text: string; full: string; uz: string; answer: string; options: string[]; wordId?: string }
-export interface UzEnStep extends Base { kind: 'uz-en'; en: string; uz: string; extra: string[]; patternId?: string; wordId?: string }
-export interface EnUzStep extends Base { kind: 'en-uz'; en: string; options: string[]; answer: number; patternId?: string }
+export interface UzRuStep extends Base { kind: 'uz-ru'; ru: string; uz: string; extra: string[]; patternId?: string; wordId?: string }
+export interface RuUzStep extends Base { kind: 'ru-uz'; ru: string; options: string[]; answer: number; patternId?: string }
 export interface DialogueStep extends Base {
   kind: 'dialogue'
   sceneId: string
-  context: Array<{ speaker: string; en: string; uz: string }>
+  context: Array<{ speaker: string; ru: string; uz: string }>
   options: string[]
   answer: number
 }
-export interface SpeakStep extends Base { kind: 'speak'; en: string; uz: string; patternId?: string }
+export interface SpeakStep extends Base { kind: 'speak'; ru: string; uz: string; patternId?: string }
 export interface PatternStep extends Base { kind: 'pattern'; patternId: string; review: boolean }
 export interface ProduceStep extends Base { kind: 'produce'; patternId: string; prompts: string[] }
 export interface SceneStep extends Base { kind: 'scene'; sceneId: string }
@@ -38,8 +38,8 @@ export type Step =
   | MatchStep
   | OrderStep
   | GapStep
-  | UzEnStep
-  | EnUzStep
+  | UzRuStep
+  | RuUzStep
   | DialogueStep
   | SpeakStep
   | PatternStep

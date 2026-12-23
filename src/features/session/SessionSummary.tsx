@@ -13,6 +13,7 @@ import { Card } from '../../ui/Card'
 import { ProgressBar } from '../../ui/Progress'
 import type { FinishInfo } from './effects'
 import { launchSession } from './launch'
+import { Ru } from '../../ui/Ru'
 
 function minutes(ms: number): string {
   const m = Math.max(1, Math.round(ms / 60000))
@@ -90,14 +91,12 @@ export function SessionSummary({ summary, finish }: { summary: SessionState; fin
 
         {summary.canSay.length > 0 && (
           <section className="mt-6">
-            <h2 className="mb-3 text-xl font-extrabold">Endi siz ayta olasiz</h2>
+            <h2 className="mb-3 text-xl font-extrabold">Endi siz shularni ayta olasiz</h2>
             <ul className="space-y-2">
               {summary.canSay.slice(-6).map((t) => (
                 <li key={t} className="flex items-center gap-3 rounded-[16px] border border-line bg-surface px-4 py-3">
                   <span aria-hidden>💬</span>
-                  <p className="min-w-0 flex-1 font-bold" lang="en">
-                    {t}
-                  </p>
+                  <p className="min-w-0 flex-1 font-bold" lang="ru"><Ru>{t}</Ru></p>
                   <AudioButton text={t} size="sm" />
                 </li>
               ))}

@@ -1,44 +1,64 @@
-/** Matnni solishtirish uchun normallashtirish: katta-kichik harf, apostroflar, tinish belgilari. */
+/**
+ * Ruscha matn bilan ishlash. Kontentda ikki xil belgi bor:
+ *  - urg'u: unlidan keyingi U+0301 (молоко́);
+ *  - so'zlovchi jinsi: "Я {был|была} дома" — chapda erkak, o'ngda ayol shakli.
+ * Ekranga chiqarishdan oldin formatRu(), ovozga berishdan oldin plainRu() qo'llanadi.
+ */
+export const STRESS = '\u0301'
+export type SpeakerGender = 'm' | 'f'
+
+const GENDER_RE = /\{([^{}|:]*)\|([^{}|]*)\}/g
+const COLLOQUIAL: Record<string, string> = {
+  'щас': 'сейчас', 'ща': 'сейчас', 'чё': 'что', 'че': 'что', 'чо': 'что', 'шо': 'что', 'ниче': 'ничего', 'ничё': 'ничего', 'здрасьте': 'здравствуйте', 'здрасте': 'здравствуйте',
+  'тыща': 'тысяча', 'тыщу': 'тысячу', 'тыщи': 'тысячи', 'тыщ': 'тысяч', 'спасиб': 'спасибо', 'пасиб': 'спасибо', 'пасибо': 'спасибо', 'пожалста': 'пожалуйста', 'пожалста́': 'пожалуйста',
+  'ваще': 'вообще', 'када': 'когда', 'грит': 'говорит', 'грю': 'говорю', 'тока': 'только', 'скока': 'сколько', 'наверн': 'наверное', 'наверно': 'наверное', 'чтоб': 'чтобы', 'вобщем': 'в общем',
+}
+
+export function stripStress(s: string): string {
+  return s.replaceAll(STRESS, '')
+}
+
+export function applyGender(s: string, gender: SpeakerGender): string {
+  return s.replace(GENDER_RE, (_, m: string, f: string) => (gender === 'm' ? m : f))
+}
+
+/** Ikkala jins shakli (belgi bo'lmasa — bitta variant). */
+export function genderVariants(s: string): string[] {
+  const m = applyGender(s, 'm')
+  const f = applyGender(s, 'f')
+  return m === f ? [m] : [m, f]
+}
+
+/** Ekranga chiqadigan ko'rinish. */
+export function formatRu(s: string, opts: { gender: SpeakerGender; stress: boolean }): string {
+  const g = applyGender(s, opts.gender)
+  return opts.stress ? g : stripStress(g)
+}
+
+/** Ovoz uchun: belgilar ham, urg'u ham yo'q. */
+export function plainRu(s: string, gender: SpeakerGender): string {
+  return stripStress(applyGender(s, gender))
+}
+
+/** Solishtirish uchun: urg'u, katta-kichik harf va tinish belgilari hisobga olinmaydi, ё = е. */
 export function normalize(s: string): string {
-  return s
+  return stripStress(s.normalize('NFC'))
     .toLowerCase()
+    .replace(/ё/g, 'е')
     .replace(/[‘’ʼʻ`´]/g, "'")
-    .replace(/[“”]/g, '"')
-    .replace(/[.,!?;:"()…–—-]+/g, ' ')
+    .replace(/[.,!?;:"“”„«»()…–—-]+/g, ' ')
     .replace(/\s+/g, ' ')
     .trim()
 }
 
-/** Qisqartmalarni yoyish — "I'm" va "I am" ikkalasi ham to'g'ri qabul qilinadi. */
-const CONTRACTIONS: Array<[RegExp, string]> = [
-  [/\bi'm\b/g, 'i am'],
-  [/\bcan't\b/g, 'can not'],
-  [/\bcannot\b/g, 'can not'],
-  [/\bwon't\b/g, 'will not'],
-  [/\bdon't\b/g, 'do not'],
-  [/\bdoesn't\b/g, 'does not'],
-  [/\bdidn't\b/g, 'did not'],
-  [/\bisn't\b/g, 'is not'],
-  [/\baren't\b/g, 'are not'],
-  [/\bwasn't\b/g, 'was not'],
-  [/\bweren't\b/g, 'were not'],
-  [/\bhaven't\b/g, 'have not'],
-  [/\bhasn't\b/g, 'has not'],
-  [/\bshouldn't\b/g, 'should not'],
-  [/\bcouldn't\b/g, 'could not'],
-  [/\bwouldn't\b/g, 'would not'],
-  [/\blet's\b/g, 'let us'],
-  [/\b(\w+)'re\b/g, '$1 are'],
-  [/\b(\w+)'ve\b/g, '$1 have'],
-  [/\b(\w+)'ll\b/g, '$1 will'],
-  [/\b(\w+)'d\b/g, '$1 would'],
-  [/\b(it|that|what|where|who|there|here|he|she|how)'s\b/g, '$1 is'],
-]
+const COLLOQUIAL_NORM = new Map(Object.entries(COLLOQUIAL).map(([k, v]) => [normalize(k), normalize(v)]))
 
+/** Normallashtirish + og'zaki shakllarni to'liq shaklga keltirish (щас = сейчас). */
 export function expand(s: string): string {
-  let out = normalize(s)
-  for (const [re, rep] of CONTRACTIONS) out = out.replace(re, rep)
-  return out.replace(/\s+/g, ' ').trim()
+  return normalize(s)
+    .split(' ')
+    .map((w) => COLLOQUIAL_NORM.get(w) ?? w)
+    .join(' ')
 }
 
 export function levenshtein(a: string, b: string): number {
@@ -60,40 +80,39 @@ export function levenshtein(a: string, b: string): number {
 export type AnswerVerdict = 'correct' | 'almost' | 'wrong'
 
 /**
- * Yozilgan javobni tekshirish. Kichik imlo xatosi "almost" (deyarli) —
- * to'g'ri hisoblanadi, lekin to'g'ri yozilishi ko'rsatiladi.
+ * Yozilgan javobni tekshirish. Erkak va ayol shakllari ikkalasi ham qabul qilinadi.
+ * Kichik imlo xatosi "almost" (deyarli) — to'g'ri hisoblanadi, lekin to'g'ri yozilishi ko'rsatiladi.
  */
 export function checkTyped(input: string, targets: string | readonly string[]): AnswerVerdict {
-  const list = typeof targets === 'string' ? [targets] : targets
+  const list = (typeof targets === 'string' ? [targets] : targets).flatMap(genderVariants)
   const got = expand(input)
   if (!got) return 'wrong'
   let best: AnswerVerdict = 'wrong'
   for (const t of list) {
     const want = expand(t)
     if (got === want) return 'correct'
-    const dist = levenshtein(got, want)
     const allowed = want.length >= 12 ? 2 : want.length >= 5 ? 1 : 0
-    if (dist <= allowed) best = 'almost'
+    if (levenshtein(got, want) <= allowed) best = 'almost'
   }
   return best
 }
 
-/** Gapni chiplar (so'zlar)ga bo'lish; tinish belgisi oxirgi so'zga yopishib qoladi. */
+/** Gapni chiplar (so'zlar)ga bo'lish; tinish belgisi oxirgi so'zga yopishib qoladi, yakka tire tashlanadi. */
 export function tokenize(sentence: string): string[] {
-  return sentence.trim().split(/\s+/).filter(Boolean)
+  return sentence.trim().split(/\s+/).filter((t) => /[\p{L}\d_]/u.test(t))
 }
 
 export function joinTokens(tokens: readonly string[]): string {
   return tokens.join(' ')
 }
 
-/** Chip-javobni solishtirish: tinish belgilari va katta harf hisobga olinmaydi. */
+/** Chip-javobni solishtirish: tinish belgisi, katta harf, urg'u va so'zlovchi jinsi hisobga olinmaydi. */
 export function sameSentence(a: string, b: string): boolean {
-  return expand(a) === expand(b)
+  const right = new Set(genderVariants(b).map(expand))
+  return genderVariants(a).some((x) => right.has(expand(x)))
 }
 
-/** Nutqni tanish natijasini maqsad gap bilan solishtirish (0..1). */
-export function speechSimilarity(heard: string, target: string): number {
+function similarityTo(heard: string, target: string): number {
   const want = expand(target).split(' ').filter(Boolean)
   const got = expand(heard).split(' ').filter(Boolean)
   if (!want.length) return 0
@@ -111,95 +130,120 @@ export function speechSimilarity(heard: string, target: string): number {
   return Math.max(0, (hit - extra * 0.25) / want.length)
 }
 
-/** Noto'g'ri fe'llar: misollarda o'tgan zamon shakllari ham "so'zning o'zi" hisoblanadi. */
-const IRREGULAR: Record<string, string[]> = {
-  be: ['am', 'is', 'are', 'was', 'were', 'been', "i'm", "it's", "you're", "we're", "they're", "he's", "she's"],
-  have: ['has', 'had', "i've", "we've", "you've"], do: ['does', 'did', 'done'], go: ['went', 'gone', 'goes'],
-  get: ['got', 'gotten'], make: ['made'], take: ['took', 'taken'], give: ['gave', 'given'], come: ['came'],
-  see: ['saw', 'seen'], say: ['said', 'says'], tell: ['told'], find: ['found'], think: ['thought'], know: ['knew', 'known'],
-  understand: ['understood'], forget: ['forgot', 'forgotten'], mean: ['meant'], grow: ['grew', 'grown'], meet: ['met'],
-  buy: ['bought'], sell: ['sold'], pay: ['paid'], cost: ['cost'], spend: ['spent'], lend: ['lent'], leave: ['left'],
-  sleep: ['slept'], fall: ['fell', 'fallen'], wake: ['woke', 'woken'], eat: ['ate', 'eaten'], drink: ['drank', 'drunk'],
-  drive: ['drove', 'driven'], ride: ['rode', 'ridden'], write: ['wrote', 'written'], read: ['read'], run: ['ran'],
-  sit: ['sat'], stand: ['stood'], bring: ['brought'], catch: ['caught'], teach: ['taught'], feel: ['felt'], keep: ['kept'],
-  lose: ['lost'], win: ['won'], send: ['sent'], break: ['broke', 'broken'], choose: ['chose', 'chosen'], hold: ['held'],
-  hang: ['hung'], hurt: ['hurt'], put: ['put'], set: ['set'], let: ['let'], cut: ['cut'], shut: ['shut'], quit: ['quit'],
-  fly: ['flew', 'flown'], swim: ['swam', 'swum'], begin: ['began', 'begun'], wear: ['wore', 'worn'], throw: ['threw', 'thrown'],
-  draw: ['drew', 'drawn'], speak: ['spoke', 'spoken'], steal: ['stole', 'stolen'], hear: ['heard'], build: ['built'],
-  stay: ['stayed'], lie: ['lay', 'lying'], sing: ['sang', 'sung'], show: ['showed', 'shown'], become: ['became'],
-  oversleep: ['overslept'], light: ['lit'], deal: ['dealt'], shake: ['shook'], forgive: ['forgave', 'forgiven'], ring: ['rang', 'rung'],
+/** Nutqni tanish natijasini maqsad gap bilan solishtirish (0..1); ikkala jins shakli ham sinab ko'riladi. */
+export function speechSimilarity(heard: string, target: string): number {
+  return Math.max(...genderVariants(target).map((t) => similarityTo(heard, t)))
 }
 
-/** Maqsad so'z gapda bormi (so'z shakllari: -s, -ed, -ing, -es; phrasal fe'llar uchun bo'linishi). */
-export function containsTarget(sentence: string, target: string): boolean {
-  const s = ` ${normalize(sentence)} `
-  const t = normalize(target)
-  if (!t) return false
-  if (s.includes(` ${t} `) || s.includes(` ${t}`)) return true
-  const parts = t.split(' ')
-  const stems = (w: string) => {
-    const out = new Set([w, `${w}s`, `${w}es`, `${w}ed`, `${w}d`, `${w}ing`, `${w}'s`])
-    if (w.endsWith('e')) out.add(`${w.slice(0, -1)}ing`)
-    if (w.endsWith('y')) {
-      out.add(`${w.slice(0, -1)}ies`)
-      out.add(`${w.slice(0, -1)}ied`)
-    }
-    if (/[^aeiou][aeiou][bdgmnprt]$/.test(w)) {
-      out.add(`${w}${w.slice(-1)}ing`)
-      out.add(`${w}${w.slice(-1)}ed`)
-    }
-    for (const f of IRREGULAR[w] ?? []) out.add(f)
-    if (w === 'my' || w === 'your') ['my', 'your', 'his', 'her', 'our', 'their'].forEach((x) => out.add(x))
-    if (w === 'someone' || w === 'somebody') ['me', 'you', 'him', 'her', 'us', 'them', 'someone'].forEach((x) => out.add(x))
-    return out
-  }
-  const words = s.trim().split(' ')
-  if (parts.length === 1) {
-    const forms = stems(parts[0] as string)
-    return words.some((w) => forms.has(w))
-  }
-  // Ko'p so'zli birikma: birinchi so'z shakli + qolgan so'zlar tartib bilan (orasida 3 tagacha so'z bo'lishi mumkin)
-  const first = stems(parts[0] as string)
-  for (let i = 0; i < words.length; i++) {
-    if (!first.has(words[i] as string)) continue
-    let pos = i
-    let ok = true
-    for (const p of parts.slice(1)) {
-      const forms = stems(p)
-      let found = -1
-      for (let j = pos + 1; j <= Math.min(words.length - 1, pos + 4); j++) {
-        if (forms.has(words[j] as string)) {
-          found = j
-          break
-        }
-      }
-      if (found < 0) {
-        ok = false
-        break
-      }
-      pos = found
-    }
-    if (ok) return true
-  }
-  return false
+// ---------- so'z shakllari ----------
+
+/** So'zning gapda uchrashi mumkin bo'lgan shakllarini topish uchun kerakli maydonlar. */
+export interface Inflected {
+  ru: string
+  forms?: readonly string[]
+  cases?: readonly string[]
+  plural?: string
+  genitive?: string
+  adj?: readonly string[]
+  also?: readonly string[]
 }
 
-/** Gapdagi maqsad so'zni bo'sh joy bilan almashtirish (fill-the-gap). */
-export function blankTarget(sentence: string, target: string): { text: string; answer: string } | null {
-  const words = tokenize(sentence)
-  const t = normalize(target).split(' ')
-  const clean = (w: string) => normalize(w)
-  for (let i = 0; i < words.length; i++) {
-    const seg = words.slice(i, i + t.length).map(clean).join(' ')
-    if (seg === t.join(' ')) {
-      const original = words.slice(i, i + t.length).join(' ')
-      const trailing = original.match(/[.,!?;:]+$/)?.[0] ?? ''
-      const answer = original.replace(/[.,!?;:]+$/, '')
-      const text = [...words.slice(0, i), `____${trailing}`, ...words.slice(i + t.length)].join(' ')
-      return { text, answer }
+/** O'zak: tipik qo'shimchalar olib tashlanadi (работать → работ, новый → нов, кухня → кухн). */
+export function stemOf(word: string): string {
+  let w = normalize(word)
+  const full = w
+  w = w.replace(/(ться|тись|чься)$/, 'ть')
+  if (/(ть|ти|чь)$/.test(w) && w.length > 4) w = w.replace(/[аеиоуыяю]?(ть|ти|чь)$/, '')
+  else if (/(ый|ий|ой|ая|яя|ое|ее|ые|ие)$/.test(w) && w.length > 4) w = w.slice(0, -2)
+  else w = w.replace(/[аеиоуыэюяьй]$/, '')
+  return w.length >= 2 ? w : full
+}
+
+function tokenMatches(token: string, part: string, extra: ReadonlySet<string>): boolean {
+  if (token === part || extra.has(token)) return true
+  if (part.length < 3) return false
+  const stem = stemOf(part)
+  return stem.length >= 2 && token.startsWith(stem) && token.length <= part.length + 4
+}
+
+/** я/ты/они shakllaridan qolganlarini hosil qilish: живёшь → живёт, живём, живёте; ищут → ищи, ищите. */
+function conjugate(forms: readonly string[] | undefined): string[] {
+  if (forms?.length !== 3) return []
+  const [, second, third] = forms.map((f) => normalize(f).split(' ')[0] as string) as [string, string, string]
+  const refl = /ся$/.test(second)
+  const base = second.replace(/шь(ся)?$/, '')
+  const stem = third.replace(/(ут|ют|ат|ят)(ся)?$/, '')
+  return [
+    ...[`${base}т`, `${base}м`].map((f) => (refl ? `${f}ся` : f)),
+    ...[`${base}те`, `${stem}и`, `${stem}ите`, `${stem}йте`].map((f) => (refl ? `${f}сь` : f)),
+    refl ? `${stem}йся` : `${stem}й`,
+  ]
+}
+
+/** Notekis ko'plikning kelishiklari: иностранцы → иностранцев, иностранцам … */
+function pluralCases(plural: string | undefined): string[] {
+  if (!plural) return []
+  const stem = normalize(plural).replace(/[ыиая]$/, '')
+  return ['ов', 'ев', 'ей', 'ам', 'ям', 'ами', 'ями', 'ах', 'ях'].map((e) => stem + e)
+}
+
+function extraForms(w: Inflected): Set<string> {
+  const list = [
+    ...(w.forms ?? []), ...conjugate(w.forms), ...(w.cases ?? []), ...(w.adj ?? []), ...(w.also ?? []), w.plural ?? '', w.genitive ?? '', ...pluralCases(w.plural),
+  ]
+  return new Set(list.flatMap((x) => genderVariants(x)).flatMap((x) => normalize(x).split(' ')).filter(Boolean))
+}
+
+/** Gapdagi so'zlar orasidan maqsad so'z (yoki birikma) joyini topish: [boshi, oxiri). */
+export function findTarget(sentence: string, target: string | Inflected): [number, number] | null {
+  const w: Inflected = typeof target === 'string' ? { ru: target } : target
+  const words = tokenize(sentence).map((t) => normalize(applyGender(t, 'm')))
+  const extra = extraForms(w)
+  // Avval aynan o'zi, keyin shakllari — "стоит" bilan "сто" adashmasin
+  for (const exact of [true, false]) {
+    for (const variant of genderVariants(w.ru)) {
+      const parts = tokenize(variant).map(normalize)
+      if (!parts.length) continue
+      for (let i = 0; i + parts.length <= words.length; i++) {
+        const ok = parts.every((p, k) => {
+          const tok = words[i + k] as string
+          return exact ? tok === p : tokenMatches(tok, p, extra)
+        })
+        if (ok) return [i, i + parts.length]
+      }
     }
   }
   return null
+}
+
+/** Maqsad so'z gapda bormi (urg'u va so'z o'zgarishi hisobga olinmaydi; birikma orasiga so'z kirishi mumkin). */
+export function containsTarget(sentence: string, target: string | Inflected): boolean {
+  if (findTarget(sentence, target)) return true
+  const w: Inflected = typeof target === 'string' ? { ru: target } : target
+  const parts = tokenize(applyGender(w.ru, 'm')).map(normalize)
+  if (parts.length < 2) return false
+  const extra = extraForms(w)
+  const words = tokenize(sentence).map((t) => normalize(applyGender(t, 'm')))
+  let pos = -1
+  for (const p of parts) {
+    const from = pos + 1
+    const next = words.findIndex((x, i) => i >= from && (pos < 0 || i <= pos + 4) && tokenMatches(x, p, extra))
+    if (next < 0) return false
+    pos = next
+  }
+  return true
+}
+
+/** Gapdagi maqsad so'zni bo'sh joy bilan almashtirish (fill-the-gap). Javob — gapdagi haqiqiy shakl. */
+export function blankTarget(sentence: string, target: string | Inflected): { text: string; answer: string } | null {
+  const at = findTarget(sentence, target)
+  if (!at) return null
+  const words = tokenize(sentence)
+  const original = words.slice(at[0], at[1]).join(' ')
+  const trailing = original.match(/[.,!?;:»]+$/)?.[0] ?? ''
+  const answer = original.replace(/[.,!?;:»]+$/, '').replace(/^[«"]/, '')
+  const text = [...words.slice(0, at[0]), `____${trailing}`, ...words.slice(at[1])].join(' ')
+  return { text, answer }
 }
 
 /** O'zbekcha apostroflarni chiroyli shaklga: o' -> o‘, g' -> g‘. */

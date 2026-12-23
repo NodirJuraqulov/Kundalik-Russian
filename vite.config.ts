@@ -26,9 +26,9 @@ export default defineConfig({
         maximumFileSizeToCacheInBytes: 4 * 1024 * 1024,
       },
       manifest: {
-        name: 'Kundalik Ingliz',
-        short_name: 'Ingliz',
-        description: "Kundalik inglizchani qayta jonlantirish: so'zlar, gaplar, nutq va kino.",
+        name: 'Kundalik Rus',
+        short_name: 'Rus',
+        description: "Kundalik ruscha: so'zlar, gaplar, nutq va kino.",
         lang: 'uz',
         start_url: '/',
         scope: '/',

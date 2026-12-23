@@ -1,7 +1,7 @@
 import { DAY, MINUTE } from './dates'
 
 /**
- * SM-2 uslubidagi takrorlash. Foydalanuvchi avval ingliz tilini o'rgangan,
+ * SM-2 uslubidagi takrorlash. Foydalanuvchi rus tilini qisman tushunadi,
  * shuning uchun birinchi uchrashuvda "Oson" bosilsa so'z darhol uzoq intervalga
  * o'tadi ("Bilaman" tezkor ko'tarilish) — takrorlash zerikarli bo'lmasin.
  */

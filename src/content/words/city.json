@@ -1,0 +1,871 @@
+[
+ {
+  "id": "gorod",
+  "ru": "го́род",
+  "uz": "shahar",
+  "partOfSpeech": "noun",
+  "topic": "city",
+  "level": 1,
+  "emoji": "🏙️",
+  "exampleRu": "Наш го́род бы́стро растёт.",
+  "exampleUz": "Shahrimiz tez o'syapti.",
+  "gender": "m",
+  "cases": [
+   "го́рода",
+   "го́роду",
+   "го́род",
+   "го́родом",
+   "го́роде"
+  ],
+  "plural": "города́",
+  "place": "в"
+ },
+ {
+  "id": "tsentr",
+  "ru": "центр",
+  "uz": "markaz",
+  "partOfSpeech": "noun",
+  "topic": "city",
+  "level": 1,
+  "emoji": "🎯",
+  "exampleRu": "Мы живём недалеко́ от це́нтра.",
+  "exampleUz": "Markazdan uncha uzoq yashamaymiz.",
+  "gender": "m",
+  "cases": [
+   "це́нтра",
+   "це́нтру",
+   "центр",
+   "це́нтром",
+   "це́нтре"
+  ],
+  "place": "в"
+ },
+ {
+  "id": "shkola",
+  "ru": "шко́ла",
+  "uz": "maktab",
+  "partOfSpeech": "noun",
+  "topic": "city",
+  "level": 1,
+  "emoji": "🏫",
+  "exampleRu": "Шко́ла начина́ется в во́семь.",
+  "exampleUz": "Maktab sakkizda boshlanadi.",
+  "gender": "f",
+  "cases": [
+   "шко́лы",
+   "шко́ле",
+   "шко́лу",
+   "шко́лой",
+   "шко́ле"
+  ],
+  "place": "в"
+ },
+ {
+  "id": "park",
+  "ru": "парк",
+  "uz": "bog', park",
+  "partOfSpeech": "noun",
+  "topic": "city",
+  "level": 1,
+  "emoji": "🌳",
+  "exampleRu": "По вечера́м в па́рке мно́го люде́й.",
+  "exampleUz": "Kechqurunlari bog'da odam ko'p.",
+  "gender": "m",
+  "cases": [
+   "па́рка",
+   "па́рку",
+   "парк",
+   "па́рком",
+   "па́рке"
+  ],
+  "place": "в"
+ },
+ {
+  "id": "bank",
+  "ru": "банк",
+  "uz": "bank",
+  "partOfSpeech": "noun",
+  "topic": "city",
+  "level": 1,
+  "emoji": "🏦",
+  "exampleRu": "Банк закрыва́ется в пять.",
+  "exampleUz": "Bank beshda yopiladi.",
+  "gender": "m",
+  "cases": [
+   "ба́нка",
+   "ба́нку",
+   "банк",
+   "ба́нком",
+   "ба́нке"
+  ],
+  "place": "в"
+ },
+ {
+  "id": "kafe",
+  "ru": "кафе́",
+  "uz": "kafe",
+  "partOfSpeech": "noun",
+  "topic": "city",
+  "level": 1,
+  "emoji": "☕",
+  "exampleRu": "Дава́й посиди́м в кафе́.",
+  "exampleUz": "Kel, kafeda o'tiramiz.",
+  "gender": "n",
+  "indeclinable": true,
+  "place": "в"
+ },
+ {
+  "id": "restoran",
+  "ru": "рестора́н",
+  "uz": "restoran",
+  "partOfSpeech": "noun",
+  "topic": "city",
+  "level": 1,
+  "emoji": "🍽️",
+  "exampleRu": "Э́тот рестора́н сли́шком дорого́й.",
+  "exampleUz": "Bu restoran juda qimmat.",
+  "gender": "m",
+  "cases": [
+   "рестора́на",
+   "рестора́ну",
+   "рестора́н",
+   "рестора́ном",
+   "рестора́не"
+  ],
+  "place": "в"
+ },
+ {
+  "id": "gostinitsa",
+  "ru": "гости́ница",
+  "uz": "mehmonxona",
+  "partOfSpeech": "noun",
+  "topic": "city",
+  "level": 1,
+  "emoji": "🏨",
+  "exampleRu": "Гости́ница пря́мо у вокза́ла.",
+  "exampleUz": "Mehmonxona shundoq vokzal yonida.",
+  "gender": "f",
+  "cases": [
+   "гости́ницы",
+   "гости́нице",
+   "гости́ницу",
+   "гости́ницей",
+   "гости́нице"
+  ],
+  "place": "в"
+ },
+ {
+  "id": "ploschadj",
+  "ru": "пло́щадь",
+  "uz": "maydon",
+  "partOfSpeech": "noun",
+  "topic": "city",
+  "level": 2,
+  "emoji": "⛲",
+  "exampleRu": "Конце́рт бу́дет на пло́щади.",
+  "exampleUz": "Konsert maydonda bo'ladi.",
+  "gender": "f",
+  "cases": [
+   "пло́щади",
+   "пло́щади",
+   "пло́щадь",
+   "пло́щадью",
+   "пло́щади"
+  ],
+  "place": "на"
+ },
+ {
+  "id": "pochta",
+  "ru": "по́чта",
+  "uz": "pochta",
+  "partOfSpeech": "noun",
+  "topic": "city",
+  "level": 1,
+  "emoji": "🏤",
+  "exampleRu": "Посы́лка уже́ на по́чте.",
+  "exampleUz": "Jo'natma allaqachon pochtada.",
+  "gender": "f",
+  "cases": [
+   "по́чты",
+   "по́чте",
+   "по́чту",
+   "по́чтой",
+   "по́чте"
+  ],
+  "place": "на"
+ },
+ {
+  "id": "mechetj",
+  "ru": "мече́ть",
+  "uz": "masjid",
+  "partOfSpeech": "noun",
+  "topic": "city",
+  "level": 1,
+  "emoji": "🕌",
+  "exampleRu": "Ря́дом с база́ром ста́рая мече́ть.",
+  "exampleUz": "Bozor yonida eski masjid bor.",
+  "gender": "f",
+  "cases": [
+   "мече́ти",
+   "мече́ти",
+   "мече́ть",
+   "мече́тью",
+   "мече́ти"
+  ],
+  "place": "в"
+ },
+ {
+  "id": "tserkovj",
+  "ru": "це́рковь",
+  "uz": "cherkov",
+  "partOfSpeech": "noun",
+  "topic": "city",
+  "level": 2,
+  "emoji": "⛪",
+  "exampleRu": "Э́та це́рковь о́чень дре́вняя.",
+  "exampleUz": "Bu cherkov juda qadimiy.",
+  "gender": "f",
+  "cases": [
+   "це́ркви",
+   "це́ркви",
+   "це́рковь",
+   "це́рковью",
+   "це́ркви"
+  ],
+  "plural": "це́ркви",
+  "genitive": "це́ркви",
+  "place": "в"
+ },
+ {
+  "id": "muzey",
+  "ru": "музе́й",
+  "uz": "muzey",
+  "partOfSpeech": "noun",
+  "topic": "city",
+  "level": 1,
+  "emoji": "🏛️",
+  "exampleRu": "По понеде́льникам музе́й закры́т.",
+  "exampleUz": "Dushanba kunlari muzey yopiq.",
+  "gender": "m",
+  "cases": [
+   "музе́я",
+   "музе́ю",
+   "музе́й",
+   "музе́ем",
+   "музе́е"
+  ],
+  "place": "в"
+ },
+ {
+  "id": "teatr",
+  "ru": "теа́тр",
+  "uz": "teatr",
+  "partOfSpeech": "noun",
+  "topic": "city",
+  "level": 2,
+  "emoji": "🎭",
+  "exampleRu": "У меня́ два биле́та в теа́тр.",
+  "exampleUz": "Menda teatrga ikkita chipta bor.",
+  "gender": "m",
+  "cases": [
+   "теа́тра",
+   "теа́тру",
+   "теа́тр",
+   "теа́тром",
+   "теа́тре"
+  ],
+  "place": "в"
+ },
+ {
+  "id": "kinoteatr",
+  "ru": "кинотеа́тр",
+  "uz": "kinoteatr",
+  "partOfSpeech": "noun",
+  "topic": "city",
+  "level": 1,
+  "emoji": "🎦",
+  "exampleRu": "Но́вый кинотеа́тр откры́лся в це́нтре.",
+  "exampleUz": "Markazda yangi kinoteatr ochildi.",
+  "gender": "m",
+  "cases": [
+   "кинотеа́тра",
+   "кинотеа́тру",
+   "кинотеа́тр",
+   "кинотеа́тром",
+   "кинотеа́тре"
+  ],
+  "place": "в"
+ },
+ {
+  "id": "biblioteka",
+  "ru": "библиоте́ка",
+  "uz": "kutubxona",
+  "partOfSpeech": "noun",
+  "topic": "city",
+  "level": 2,
+  "emoji": "📚",
+  "exampleRu": "В библиоте́ке на́до говори́ть ти́хо.",
+  "exampleUz": "Kutubxonada sekin gapirish kerak.",
+  "gender": "f",
+  "cases": [
+   "библиоте́ки",
+   "библиоте́ке",
+   "библиоте́ку",
+   "библиоте́кой",
+   "библиоте́ке"
+  ],
+  "place": "в"
+ },
+ {
+  "id": "universitet",
+  "ru": "университе́т",
+  "uz": "universitet",
+  "partOfSpeech": "noun",
+  "topic": "city",
+  "level": 1,
+  "emoji": "🎓",
+  "exampleRu": "Университе́т нахо́дится на э́той у́лице.",
+  "exampleUz": "Universitet shu ko'chada joylashgan.",
+  "gender": "m",
+  "cases": [
+   "университе́та",
+   "университе́ту",
+   "университе́т",
+   "университе́том",
+   "университе́те"
+  ],
+  "place": "в"
+ },
+ {
+  "id": "detskiy-sad",
+  "ru": "де́тский сад",
+  "uz": "bolalar bog'chasi",
+  "partOfSpeech": "phrase",
+  "topic": "city",
+  "level": 1,
+  "emoji": "🧸",
+  "exampleRu": "Де́тский сад рабо́тает до шести́.",
+  "exampleUz": "Bog'cha oltigacha ishlaydi."
+ },
+ {
+  "id": "politsiya",
+  "ru": "поли́ция",
+  "uz": "politsiya",
+  "partOfSpeech": "noun",
+  "topic": "city",
+  "level": 1,
+  "emoji": "👮",
+  "exampleRu": "На́до позвони́ть в поли́цию.",
+  "exampleUz": "Politsiyaga qo'ng'iroq qilish kerak.",
+  "gender": "f",
+  "cases": [
+   "поли́ции",
+   "поли́ции",
+   "поли́цию",
+   "поли́цией",
+   "поли́ции"
+  ],
+  "place": "в"
+ },
+ {
+  "id": "zdanie",
+  "ru": "зда́ние",
+  "uz": "bino",
+  "partOfSpeech": "noun",
+  "topic": "city",
+  "level": 2,
+  "emoji": "🏢",
+  "exampleRu": "Ви́дите то высо́кое зда́ние?",
+  "exampleUz": "Anavi baland binoni ko'ryapsizmi?",
+  "gender": "n",
+  "cases": [
+   "зда́ния",
+   "зда́нию",
+   "зда́ние",
+   "зда́нием",
+   "зда́нии"
+  ],
+  "place": "в"
+ },
+ {
+  "id": "mesto",
+  "ru": "ме́сто",
+  "uz": "joy",
+  "partOfSpeech": "noun",
+  "topic": "city",
+  "level": 1,
+  "emoji": "📍",
+  "exampleRu": "Здесь есть свобо́дное ме́сто?",
+  "exampleUz": "Bu yerda bo'sh joy bormi?",
+  "gender": "n",
+  "cases": [
+   "ме́ста",
+   "ме́сту",
+   "ме́сто",
+   "ме́стом",
+   "ме́сте"
+  ]
+ },
+ {
+  "id": "nakhoditjsya",
+  "ru": "находи́ться",
+  "uz": "joylashgan bo'lmoq",
+  "partOfSpeech": "verb",
+  "topic": "city",
+  "level": 1,
+  "emoji": "🧭",
+  "exampleRu": "Где нахо́дится ваш о́фис?",
+  "exampleUz": "Ofisingiz qayerda joylashgan?",
+  "aspect": "ipf",
+  "forms": [
+   "нахожу́сь",
+   "нахо́дишься",
+   "нахо́дятся"
+  ]
+ },
+ {
+  "id": "otkryt",
+  "ru": "откры́т",
+  "uz": "ochiq",
+  "partOfSpeech": "adjective",
+  "topic": "city",
+  "level": 1,
+  "emoji": "🔓",
+  "exampleRu": "Музе́й сего́дня откры́т?",
+  "exampleUz": "Muzey bugun ochiqmi?"
+ },
+ {
+  "id": "zakryt",
+  "ru": "закры́т",
+  "uz": "yopiq",
+  "partOfSpeech": "adjective",
+  "topic": "city",
+  "level": 1,
+  "emoji": "🔐",
+  "exampleRu": "Магази́н уже́ закры́т.",
+  "exampleUz": "Do'kon allaqachon yopiq."
+ },
+ {
+  "id": "naprotiv",
+  "ru": "напро́тив",
+  "uz": "ro'parada, qarshisida",
+  "partOfSpeech": "adverb",
+  "topic": "city",
+  "level": 2,
+  "emoji": "↔️",
+  "exampleRu": "Апте́ка пря́мо напро́тив шко́лы.",
+  "exampleUz": "Dorixona maktabning shundoq ro'parasida."
+ },
+ {
+  "id": "mezhdu",
+  "ru": "ме́жду",
+  "uz": "orasida",
+  "partOfSpeech": "preposition",
+  "topic": "city",
+  "level": 2,
+  "emoji": "🔀",
+  "exampleRu": "Кафе́ ме́жду ба́нком и по́чтой.",
+  "exampleUz": "Kafe bank bilan pochta orasida.",
+  "note": "Instrumental bilan: между банком и почтой."
+ },
+ {
+  "id": "okolo",
+  "ru": "о́коло",
+  "uz": "yonida; taxminan",
+  "partOfSpeech": "preposition",
+  "topic": "city",
+  "level": 2,
+  "emoji": "📍",
+  "exampleRu": "Я жду тебя́ о́коло метро́.",
+  "exampleUz": "Seni metro yonida kutyapman."
+ },
+ {
+  "id": "za",
+  "ru": "за",
+  "uz": "orqasida; ...ga (uchun)",
+  "partOfSpeech": "preposition",
+  "topic": "city",
+  "level": 2,
+  "emoji": "🔙",
+  "exampleRu": "Стоя́нка нахо́дится за зда́нием.",
+  "exampleUz": "Turargoh bino orqasida."
+ },
+ {
+  "id": "v-tsentre",
+  "ru": "в це́нтре",
+  "uz": "markazda",
+  "partOfSpeech": "phrase",
+  "topic": "city",
+  "level": 1,
+  "emoji": "🏙️",
+  "exampleRu": "Они́ купи́ли кварти́ру в це́нтре.",
+  "exampleUz": "Ular markazdan uy olishdi."
+ },
+ {
+  "id": "okraina",
+  "ru": "окра́ина",
+  "uz": "shahar cheti",
+  "partOfSpeech": "noun",
+  "topic": "city",
+  "level": 3,
+  "emoji": "🌆",
+  "exampleRu": "Мы живём на окра́ине го́рода.",
+  "exampleUz": "Shahar chetida yashaymiz.",
+  "gender": "f",
+  "cases": [
+   "окра́ины",
+   "окра́ине",
+   "окра́ину",
+   "окра́иной",
+   "окра́ине"
+  ],
+  "place": "на"
+ },
+ {
+  "id": "derevnya",
+  "ru": "дере́вня",
+  "uz": "qishloq",
+  "partOfSpeech": "noun",
+  "topic": "city",
+  "level": 2,
+  "emoji": "🏡",
+  "exampleRu": "Ба́бушка живёт в дере́вне.",
+  "exampleUz": "Buvim qishloqda yashaydi.",
+  "gender": "f",
+  "cases": [
+   "дере́вни",
+   "дере́вне",
+   "дере́вню",
+   "дере́вней",
+   "дере́вне"
+  ],
+  "place": "в"
+ },
+ {
+  "id": "stolitsa",
+  "ru": "столи́ца",
+  "uz": "poytaxt",
+  "partOfSpeech": "noun",
+  "topic": "city",
+  "level": 2,
+  "emoji": "⭐",
+  "exampleRu": "Ташке́нт — столи́ца Узбекиста́на.",
+  "exampleUz": "Toshkent — O'zbekiston poytaxti.",
+  "gender": "f",
+  "cases": [
+   "столи́цы",
+   "столи́це",
+   "столи́цу",
+   "столи́цей",
+   "столи́це"
+  ]
+ },
+ {
+  "id": "strana",
+  "ru": "страна́",
+  "uz": "mamlakat",
+  "partOfSpeech": "noun",
+  "topic": "city",
+  "level": 1,
+  "emoji": "🗺️",
+  "exampleRu": "Из како́й вы страны́?",
+  "exampleUz": "Qaysi mamlakatdansiz?",
+  "gender": "f",
+  "cases": [
+   "страны́",
+   "стране́",
+   "страну́",
+   "страно́й",
+   "стране́"
+  ],
+  "place": "в"
+ },
+ {
+  "id": "dvorets",
+  "ru": "дворе́ц",
+  "uz": "saroy",
+  "partOfSpeech": "noun",
+  "topic": "city",
+  "level": 3,
+  "emoji": "🏰",
+  "exampleRu": "Сва́дьбу сыгра́ли в большо́м дворце́.",
+  "exampleUz": "To'yni katta saroyda qilishdi.",
+  "gender": "m",
+  "cases": [
+   "дворца́",
+   "дворцу́",
+   "дворе́ц",
+   "дворцо́м",
+   "дворце́"
+  ],
+  "plural": "дворцы́",
+  "genitive": "дворца́"
+ },
+ {
+  "id": "pamyatnik",
+  "ru": "па́мятник",
+  "uz": "haykal, yodgorlik",
+  "partOfSpeech": "noun",
+  "topic": "city",
+  "level": 3,
+  "emoji": "🗿",
+  "exampleRu": "Встре́тимся у па́мятника.",
+  "exampleUz": "Haykal oldida uchrashamiz.",
+  "gender": "m",
+  "cases": [
+   "па́мятника",
+   "па́мятнику",
+   "па́мятник",
+   "па́мятником",
+   "па́мятнике"
+  ]
+ },
+ {
+  "id": "stroyka",
+  "ru": "стро́йка",
+  "uz": "qurilish",
+  "partOfSpeech": "noun",
+  "topic": "city",
+  "level": 3,
+  "emoji": "🏗️",
+  "exampleRu": "Ря́дом шу́мная стро́йка.",
+  "exampleUz": "Yonimizda shovqinli qurilish bor.",
+  "gender": "f",
+  "cases": [
+   "стро́йки",
+   "стро́йке",
+   "стро́йку",
+   "стро́йкой",
+   "стро́йке"
+  ],
+  "place": "на"
+ },
+ {
+  "id": "parikmakherskaya",
+  "ru": "парикма́херская",
+  "uz": "sartaroshxona",
+  "partOfSpeech": "noun",
+  "topic": "city",
+  "level": 2,
+  "emoji": "💈",
+  "exampleRu": "Парикма́херская рабо́тает до восьми́.",
+  "exampleUz": "Sartaroshxona sakkizgacha ishlaydi.",
+  "gender": "f",
+  "cases": [
+   "парикма́херской",
+   "парикма́херской",
+   "парикма́херскую",
+   "парикма́херской",
+   "парикма́херской"
+  ],
+  "place": "в"
+ },
+ {
+  "id": "podstrichjsya",
+  "ru": "подстри́чься",
+  "uz": "soch oldirmoq",
+  "partOfSpeech": "verb",
+  "topic": "city",
+  "level": 3,
+  "emoji": "💇",
+  "exampleRu": "Мне пора́ подстри́чься.",
+  "exampleUz": "Soch oldirish vaqti keldi.",
+  "aspect": "pf",
+  "pair": "подстрига́ться",
+  "forms": [
+   "подстригу́сь",
+   "подстрижёшься",
+   "подстригу́тся"
+  ]
+ },
+ {
+  "id": "bankomat",
+  "ru": "банкома́т",
+  "uz": "bankomat",
+  "partOfSpeech": "noun",
+  "topic": "city",
+  "level": 2,
+  "emoji": "🏧",
+  "exampleRu": "Где здесь ближа́йший банкома́т?",
+  "exampleUz": "Eng yaqin bankomat qayerda?",
+  "gender": "m",
+  "cases": [
+   "банкома́та",
+   "банкома́ту",
+   "банкома́т",
+   "банкома́том",
+   "банкома́те"
+  ]
+ },
+ {
+  "id": "sportzal",
+  "ru": "спортза́л",
+  "uz": "sport zali",
+  "partOfSpeech": "noun",
+  "topic": "city",
+  "level": 2,
+  "emoji": "🏋️",
+  "exampleRu": "Я хожу́ в спортза́л по утра́м.",
+  "exampleUz": "Ertalablari sport zaliga boraman.",
+  "gender": "m",
+  "cases": [
+   "спортза́ла",
+   "спортза́лу",
+   "спортза́л",
+   "спортза́лом",
+   "спортза́ле"
+  ],
+  "place": "в"
+ },
+ {
+  "id": "khimchistka",
+  "ru": "химчи́стка",
+  "uz": "kimyoviy tozalash",
+  "partOfSpeech": "noun",
+  "topic": "city",
+  "level": 3,
+  "emoji": "🧥",
+  "exampleRu": "Отнеси́ пальто́ в химчи́стку.",
+  "exampleUz": "Paltoni kimyoviy tozalashga eltib ber.",
+  "gender": "f",
+  "cases": [
+   "химчи́стки",
+   "химчи́стке",
+   "химчи́стку",
+   "химчи́сткой",
+   "химчи́стке"
+  ],
+  "place": "в"
+ },
+ {
+  "id": "tuda",
+  "ru": "туда́",
+  "uz": "u yerga",
+  "partOfSpeech": "adverb",
+  "topic": "city",
+  "level": 1,
+  "emoji": "➡️",
+  "exampleRu": "Туда́ лу́чше е́хать на метро́.",
+  "exampleUz": "U yerga metroda borgan yaxshi."
+ },
+ {
+  "id": "syuda",
+  "ru": "сюда́",
+  "uz": "bu yerga",
+  "partOfSpeech": "adverb",
+  "topic": "city",
+  "level": 1,
+  "emoji": "⬇️",
+  "exampleRu": "Иди́ сюда́, покажу́ ко́е-что.",
+  "exampleUz": "Bu yoqqa kel, bir narsa ko'rsataman."
+ },
+ {
+  "id": "otsyuda",
+  "ru": "отсю́да",
+  "uz": "bu yerdan",
+  "partOfSpeech": "adverb",
+  "topic": "city",
+  "level": 2,
+  "emoji": "↗️",
+  "exampleRu": "Отсю́да ви́дно весь го́род.",
+  "exampleUz": "Bu yerdan butun shahar ko'rinadi."
+ },
+ {
+  "id": "vezde",
+  "ru": "везде́",
+  "uz": "hamma yerda",
+  "partOfSpeech": "adverb",
+  "topic": "city",
+  "level": 2,
+  "emoji": "🌐",
+  "exampleRu": "Я {иска́л|иска́ла} тебя́ везде́.",
+  "exampleUz": "Seni hamma yerdan qidirdim."
+ },
+ {
+  "id": "zhitelj",
+  "ru": "жи́тель",
+  "uz": "aholi, yashovchi",
+  "partOfSpeech": "noun",
+  "topic": "city",
+  "level": 3,
+  "emoji": "🧍",
+  "exampleRu": "Ме́стные жи́тели о́чень дружелю́бные.",
+  "exampleUz": "Mahalliy aholi juda samimiy.",
+  "gender": "m",
+  "animate": true,
+  "cases": [
+   "жи́теля",
+   "жи́телю",
+   "жи́теля",
+   "жи́телем",
+   "жи́теле"
+  ]
+ },
+ {
+  "id": "shumnyy",
+  "ru": "шу́мный",
+  "uz": "shovqinli",
+  "partOfSpeech": "adjective",
+  "topic": "city",
+  "level": 2,
+  "emoji": "📢",
+  "exampleRu": "Э́то сли́шком шу́мная у́лица.",
+  "exampleUz": "Bu juda shovqinli ko'cha.",
+  "adj": [
+   "шу́мная",
+   "шу́мное",
+   "шу́мные"
+  ]
+ },
+ {
+  "id": "tikhiy",
+  "ru": "ти́хий",
+  "uz": "jimjit, tinch",
+  "partOfSpeech": "adjective",
+  "topic": "city",
+  "level": 2,
+  "emoji": "🤫",
+  "exampleRu": "Мы и́щем ти́хий райо́н.",
+  "exampleUz": "Biz tinch tuman qidiryapmiz.",
+  "adj": [
+   "ти́хая",
+   "ти́хое",
+   "ти́хие"
+  ]
+ },
+ {
+  "id": "mestnyy",
+  "ru": "ме́стный",
+  "uz": "mahalliy",
+  "partOfSpeech": "adjective",
+  "topic": "city",
+  "level": 3,
+  "emoji": "🏘️",
+  "exampleRu": "Вы ме́стный и́ли прие́зжий?",
+  "exampleUz": "Shu yerlikmisiz yoki kelgan?",
+  "adj": [
+   "ме́стная",
+   "ме́стное",
+   "ме́стные"
+  ]
+ },
+ {
+  "id": "dostoprimechateljnostj",
+  "ru": "достопримеча́тельность",
+  "uz": "diqqatga sazovor joy",
+  "partOfSpeech": "noun",
+  "topic": "city",
+  "level": 4,
+  "emoji": "📸",
+  "exampleRu": "Каки́е здесь гла́вные достопримеча́тельности?",
+  "exampleUz": "Bu yerda qanday asosiy diqqatga sazovor joylar bor?",
+  "gender": "f",
+  "cases": [
+   "достопримеча́тельности",
+   "достопримеча́тельности",
+   "достопримеча́тельность",
+   "достопримеча́тельностью",
+   "достопримеча́тельности"
+  ]
+ }
+]

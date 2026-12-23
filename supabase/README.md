@@ -5,7 +5,7 @@
 | `migrations/20261223000000_progress_items.sql` | `progress_items` jadvali, LWW himoya trigger'i, RLS (har kim faqat o‘z yozuvlarini ko‘radi) |
 | `config.jsonc` | Auth sozlamalari: email + parol, tasdiqlash xatisiz, sayt va qaytish manzillari |
 
-Loyiha: `kundalik-english` (Frankfurt, bepul reja). O‘zgartirish kiritish:
+Loyiha: `kundalik-russian` (Frankfurt, bepul reja). O‘zgartirish kiritish:
 
 ```bash
 npx supabase login                         # bir marta

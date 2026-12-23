@@ -1,0 +1,928 @@
+[
+ {
+  "id": "rabota",
+  "ru": "рабо́та",
+  "uz": "ish",
+  "partOfSpeech": "noun",
+  "topic": "work",
+  "level": 1,
+  "emoji": "💼",
+  "exampleRu": "Моя́ рабо́та мне нра́вится.",
+  "exampleUz": "Ishim menga yoqadi.",
+  "gender": "f",
+  "cases": [
+   "рабо́ты",
+   "рабо́те",
+   "рабо́ту",
+   "рабо́той",
+   "рабо́те"
+  ],
+  "place": "на"
+ },
+ {
+  "id": "ofis",
+  "ru": "о́фис",
+  "uz": "ofis",
+  "partOfSpeech": "noun",
+  "topic": "work",
+  "level": 1,
+  "emoji": "🏢",
+  "exampleRu": "Наш о́фис в це́нтре го́рода.",
+  "exampleUz": "Ofisimiz shahar markazida.",
+  "gender": "m",
+  "cases": [
+   "о́фиса",
+   "о́фису",
+   "о́фис",
+   "о́фисом",
+   "о́фисе"
+  ],
+  "place": "в"
+ },
+ {
+  "id": "nachaljnik",
+  "ru": "нача́льник",
+  "uz": "boshliq",
+  "partOfSpeech": "noun",
+  "topic": "work",
+  "level": 1,
+  "emoji": "🧑‍💼",
+  "exampleRu": "Нача́льник сего́дня в хоро́шем настрое́нии.",
+  "exampleUz": "Boshliqning bugun kayfiyati yaxshi.",
+  "gender": "m",
+  "animate": true,
+  "cases": [
+   "нача́льника",
+   "нача́льнику",
+   "нача́льника",
+   "нача́льником",
+   "нача́льнике"
+  ]
+ },
+ {
+  "id": "kollega",
+  "ru": "колле́га",
+  "uz": "hamkasb",
+  "partOfSpeech": "noun",
+  "topic": "work",
+  "level": 1,
+  "emoji": "🧑‍🤝‍🧑",
+  "exampleRu": "Э́то моя́ колле́га Дильно́за.",
+  "exampleUz": "Bu hamkasbim Dilnoza.",
+  "gender": "m",
+  "animate": true,
+  "cases": [
+   "колле́ги",
+   "колле́ге",
+   "колле́гу",
+   "колле́гой",
+   "колле́ге"
+  ]
+ },
+ {
+  "id": "vstrecha",
+  "ru": "встре́ча",
+  "uz": "uchrashuv",
+  "partOfSpeech": "noun",
+  "topic": "work",
+  "level": 1,
+  "emoji": "🤝",
+  "exampleRu": "Встре́ча начнётся в де́сять.",
+  "exampleUz": "Uchrashuv o'nda boshlanadi.",
+  "gender": "f",
+  "cases": [
+   "встре́чи",
+   "встре́че",
+   "встре́чу",
+   "встре́чей",
+   "встре́че"
+  ],
+  "place": "на"
+ },
+ {
+  "id": "delo",
+  "ru": "де́ло",
+  "uz": "ish, yumush",
+  "partOfSpeech": "noun",
+  "topic": "work",
+  "level": 1,
+  "emoji": "📌",
+  "exampleRu": "У меня́ к вам де́ло.",
+  "exampleUz": "Sizda bir ishim bor.",
+  "gender": "n",
+  "cases": [
+   "де́ла",
+   "де́лу",
+   "де́ло",
+   "де́лом",
+   "де́ле"
+  ]
+ },
+ {
+  "id": "dokument",
+  "ru": "докуме́нт",
+  "uz": "hujjat",
+  "partOfSpeech": "noun",
+  "topic": "work",
+  "level": 1,
+  "emoji": "📄",
+  "exampleRu": "Подпиши́те э́тот докуме́нт, пожа́луйста.",
+  "exampleUz": "Bu hujjatni imzolang, iltimos.",
+  "gender": "m",
+  "cases": [
+   "докуме́нта",
+   "докуме́нту",
+   "докуме́нт",
+   "докуме́нтом",
+   "докуме́нте"
+  ]
+ },
+ {
+  "id": "podpisatj",
+  "ru": "подписа́ть",
+  "uz": "imzolamoq",
+  "partOfSpeech": "verb",
+  "topic": "work",
+  "level": 2,
+  "emoji": "✍️",
+  "exampleRu": "Где ну́жно подписа́ть?",
+  "exampleUz": "Qayerga imzo qo'yish kerak?",
+  "aspect": "pf",
+  "pair": "подпи́сывать",
+  "forms": [
+   "подпишу́",
+   "подпи́шешь",
+   "подпи́шут"
+  ]
+ },
+ {
+  "id": "pisjmo",
+  "ru": "письмо́",
+  "uz": "xat",
+  "partOfSpeech": "noun",
+  "topic": "work",
+  "level": 1,
+  "emoji": "✉️",
+  "exampleRu": "Я {отпра́вил|отпра́вила} вам письмо́.",
+  "exampleUz": "Sizga xat yubordim.",
+  "gender": "n",
+  "cases": [
+   "письма́",
+   "письму́",
+   "письмо́",
+   "письмо́м",
+   "письме́"
+  ]
+ },
+ {
+  "id": "otpravitj",
+  "ru": "отпра́вить",
+  "uz": "yubormoq",
+  "partOfSpeech": "verb",
+  "topic": "work",
+  "level": 1,
+  "emoji": "📤",
+  "exampleRu": "Мо́жете отпра́вить мне файл?",
+  "exampleUz": "Menga faylni yubora olasizmi?",
+  "aspect": "pf",
+  "pair": "отправля́ть",
+  "forms": [
+   "отпра́влю",
+   "отпра́вишь",
+   "отпра́вят"
+  ]
+ },
+ {
+  "id": "poluchitj",
+  "ru": "получи́ть",
+  "uz": "olmoq, qabul qilmoq",
+  "partOfSpeech": "verb",
+  "topic": "work",
+  "level": 1,
+  "emoji": "📥",
+  "exampleRu": "Вы получи́ли моё письмо́?",
+  "exampleUz": "Xatimni oldingizmi?",
+  "aspect": "pf",
+  "pair": "получа́ть",
+  "forms": [
+   "получу́",
+   "полу́чишь",
+   "полу́чат"
+  ]
+ },
+ {
+  "id": "zarplata",
+  "ru": "зарпла́та",
+  "uz": "oylik, maosh",
+  "partOfSpeech": "noun",
+  "topic": "work",
+  "level": 1,
+  "emoji": "💰",
+  "exampleRu": "Зарпла́та прихо́дит пя́того числа́.",
+  "exampleUz": "Oylik beshinchi sanada tushadi.",
+  "gender": "f",
+  "cases": [
+   "зарпла́ты",
+   "зарпла́те",
+   "зарпла́ту",
+   "зарпла́той",
+   "зарпла́те"
+  ]
+ },
+ {
+  "id": "otpusk",
+  "ru": "о́тпуск",
+  "uz": "ta'til",
+  "partOfSpeech": "noun",
+  "topic": "work",
+  "level": 1,
+  "emoji": "🏖️",
+  "exampleRu": "Я сейча́с в о́тпуске.",
+  "exampleUz": "Hozir ta'tildaman.",
+  "gender": "m",
+  "cases": [
+   "о́тпуска",
+   "о́тпуску",
+   "о́тпуск",
+   "о́тпуском",
+   "о́тпуске"
+  ],
+  "plural": "отпуска́",
+  "also": [
+   "отпуске",
+   "отпуску"
+  ]
+ },
+ {
+  "id": "pereryv",
+  "ru": "переры́в",
+  "uz": "tanaffus",
+  "partOfSpeech": "noun",
+  "topic": "work",
+  "level": 1,
+  "emoji": "☕",
+  "exampleRu": "Дава́йте сде́лаем переры́в.",
+  "exampleUz": "Kelinglar, tanaffus qilamiz.",
+  "gender": "m",
+  "cases": [
+   "переры́ва",
+   "переры́ву",
+   "переры́в",
+   "переры́вом",
+   "переры́ве"
+  ]
+ },
+ {
+  "id": "problema",
+  "ru": "пробле́ма",
+  "uz": "muammo",
+  "partOfSpeech": "noun",
+  "topic": "work",
+  "level": 1,
+  "emoji": "⚠️",
+  "exampleRu": "У нас небольша́я пробле́ма.",
+  "exampleUz": "Bizda kichik muammo bor.",
+  "gender": "f",
+  "cases": [
+   "пробле́мы",
+   "пробле́ме",
+   "пробле́му",
+   "пробле́мой",
+   "пробле́ме"
+  ]
+ },
+ {
+  "id": "reshitj",
+  "ru": "реши́ть",
+  "uz": "hal qilmoq, qaror qilmoq",
+  "partOfSpeech": "verb",
+  "topic": "work",
+  "level": 1,
+  "emoji": "🧩",
+  "exampleRu": "Мы бы́стро реши́м э́тот вопро́с.",
+  "exampleUz": "Bu masalani tez hal qilamiz.",
+  "aspect": "pf",
+  "pair": "реша́ть",
+  "forms": [
+   "решу́",
+   "реши́шь",
+   "реша́т"
+  ]
+ },
+ {
+  "id": "vopros",
+  "ru": "вопро́с",
+  "uz": "savol; masala",
+  "partOfSpeech": "noun",
+  "topic": "work",
+  "level": 1,
+  "emoji": "❓",
+  "exampleRu": "У меня́ к вам вопро́с.",
+  "exampleUz": "Sizga savolim bor.",
+  "gender": "m",
+  "cases": [
+   "вопро́са",
+   "вопро́су",
+   "вопро́с",
+   "вопро́сом",
+   "вопро́се"
+  ]
+ },
+ {
+  "id": "otvet",
+  "ru": "отве́т",
+  "uz": "javob",
+  "partOfSpeech": "noun",
+  "topic": "work",
+  "level": 1,
+  "emoji": "💡",
+  "exampleRu": "Мы ждём ваш отве́т.",
+  "exampleUz": "Javobingizni kutyapmiz.",
+  "gender": "m",
+  "cases": [
+   "отве́та",
+   "отве́ту",
+   "отве́т",
+   "отве́том",
+   "отве́те"
+  ]
+ },
+ {
+  "id": "klient",
+  "ru": "клие́нт",
+  "uz": "mijoz",
+  "partOfSpeech": "noun",
+  "topic": "work",
+  "level": 1,
+  "emoji": "🧑‍💻",
+  "exampleRu": "Клие́нт уже́ ждёт внизу́.",
+  "exampleUz": "Mijoz pastda kutyapti.",
+  "gender": "m",
+  "animate": true,
+  "cases": [
+   "клие́нта",
+   "клие́нту",
+   "клие́нта",
+   "клие́нтом",
+   "клие́нте"
+  ]
+ },
+ {
+  "id": "proveritj",
+  "ru": "прове́рить",
+  "uz": "tekshirmoq",
+  "partOfSpeech": "verb",
+  "topic": "work",
+  "level": 1,
+  "emoji": "🔍",
+  "exampleRu": "Прове́рьте, пожа́луйста, ци́фры.",
+  "exampleUz": "Raqamlarni tekshiring, iltimos.",
+  "aspect": "pf",
+  "pair": "проверя́ть",
+  "forms": [
+   "прове́рю",
+   "прове́ришь",
+   "прове́рят"
+  ],
+  "also": [
+   "проверьте"
+  ]
+ },
+ {
+  "id": "sobranie",
+  "ru": "собра́ние",
+  "uz": "majlis",
+  "partOfSpeech": "noun",
+  "topic": "work",
+  "level": 2,
+  "emoji": "👥",
+  "exampleRu": "Собра́ние перенесли́ на пя́тницу.",
+  "exampleUz": "Majlisni jumaga ko'chirishdi.",
+  "gender": "n",
+  "cases": [
+   "собра́ния",
+   "собра́нию",
+   "собра́ние",
+   "собра́нием",
+   "собра́нии"
+  ],
+  "place": "на"
+ },
+ {
+  "id": "dogovor",
+  "ru": "догово́р",
+  "uz": "shartnoma",
+  "partOfSpeech": "noun",
+  "topic": "work",
+  "level": 2,
+  "emoji": "📑",
+  "exampleRu": "Догово́р гото́в, мо́жно подпи́сывать.",
+  "exampleUz": "Shartnoma tayyor, imzolasa bo'ladi.",
+  "gender": "m",
+  "cases": [
+   "догово́ра",
+   "догово́ру",
+   "догово́р",
+   "догово́ром",
+   "догово́ре"
+  ]
+ },
+ {
+  "id": "otchyot",
+  "ru": "отчёт",
+  "uz": "hisobot",
+  "partOfSpeech": "noun",
+  "topic": "work",
+  "level": 2,
+  "emoji": "📊",
+  "exampleRu": "Отчёт ну́жен до обе́да.",
+  "exampleUz": "Hisobot tushlikkacha kerak.",
+  "gender": "m",
+  "cases": [
+   "отчёта",
+   "отчёту",
+   "отчёт",
+   "отчётом",
+   "отчёте"
+  ]
+ },
+ {
+  "id": "zadacha",
+  "ru": "зада́ча",
+  "uz": "vazifa, topshiriq",
+  "partOfSpeech": "noun",
+  "topic": "work",
+  "level": 2,
+  "emoji": "✅",
+  "exampleRu": "Кака́я у нас гла́вная зада́ча?",
+  "exampleUz": "Asosiy vazifamiz nima?",
+  "gender": "f",
+  "cases": [
+   "зада́чи",
+   "зада́че",
+   "зада́чу",
+   "зада́чей",
+   "зада́че"
+  ]
+ },
+ {
+  "id": "proekt",
+  "ru": "прое́кт",
+  "uz": "loyiha",
+  "partOfSpeech": "noun",
+  "topic": "work",
+  "level": 2,
+  "emoji": "🏗️",
+  "exampleRu": "Но́вый прое́кт начина́ется в ма́е.",
+  "exampleUz": "Yangi loyiha mayda boshlanadi.",
+  "gender": "m",
+  "cases": [
+   "прое́кта",
+   "прое́кту",
+   "прое́кт",
+   "прое́ктом",
+   "прое́кте"
+  ]
+ },
+ {
+  "id": "opyt",
+  "ru": "о́пыт",
+  "uz": "tajriba",
+  "partOfSpeech": "noun",
+  "topic": "work",
+  "level": 2,
+  "emoji": "🎖️",
+  "exampleRu": "У вас есть о́пыт рабо́ты?",
+  "exampleUz": "Ish tajribangiz bormi?",
+  "gender": "m",
+  "cases": [
+   "о́пыта",
+   "о́пыту",
+   "о́пыт",
+   "о́пытом",
+   "о́пыте"
+  ]
+ },
+ {
+  "id": "sobesedovanie",
+  "ru": "собесе́дование",
+  "uz": "ish suhbati",
+  "partOfSpeech": "noun",
+  "topic": "work",
+  "level": 2,
+  "emoji": "🗣️",
+  "exampleRu": "За́втра у меня́ собесе́дование.",
+  "exampleUz": "Ertaga ish suhbatim bor.",
+  "gender": "n",
+  "cases": [
+   "собесе́дования",
+   "собесе́дованию",
+   "собесе́дование",
+   "собесе́дованием",
+   "собесе́довании"
+  ],
+  "place": "на"
+ },
+ {
+  "id": "obsuditj",
+  "ru": "обсуди́ть",
+  "uz": "muhokama qilmoq",
+  "partOfSpeech": "verb",
+  "topic": "work",
+  "level": 2,
+  "emoji": "💬",
+  "exampleRu": "Дава́йте обсу́дим э́то за́втра.",
+  "exampleUz": "Kelinglar, buni ertaga muhokama qilamiz.",
+  "aspect": "pf",
+  "pair": "обсужда́ть",
+  "forms": [
+   "обсужу́",
+   "обсу́дишь",
+   "обсу́дят"
+  ]
+ },
+ {
+  "id": "obyasnitj",
+  "ru": "объясни́ть",
+  "uz": "tushuntirmoq",
+  "partOfSpeech": "verb",
+  "topic": "work",
+  "level": 2,
+  "emoji": "🧑‍🏫",
+  "exampleRu": "Объясни́те мне, пожа́луйста, ещё раз.",
+  "exampleUz": "Menga yana bir marta tushuntiring, iltimos.",
+  "aspect": "pf",
+  "pair": "объясня́ть",
+  "forms": [
+   "объясню́",
+   "объясни́шь",
+   "объясня́т"
+  ]
+ },
+ {
+  "id": "zanyat",
+  "ru": "{за́нят|занята́}",
+  "uz": "band",
+  "partOfSpeech": "adjective",
+  "topic": "work",
+  "level": 1,
+  "emoji": "⛔",
+  "exampleRu": "Извини́те, я сейча́с {за́нят|занята́}.",
+  "exampleUz": "Kechirasiz, hozir bandman."
+ },
+ {
+  "id": "gotovyy",
+  "ru": "гото́вый",
+  "uz": "tayyor",
+  "partOfSpeech": "adjective",
+  "topic": "work",
+  "level": 1,
+  "emoji": "🆗",
+  "exampleRu": "Ваш зака́з гото́в.",
+  "exampleUz": "Buyurtmangiz tayyor.",
+  "adj": [
+   "гото́вая",
+   "гото́вое",
+   "гото́вые"
+  ]
+ },
+ {
+  "id": "srochno",
+  "ru": "сро́чно",
+  "uz": "shoshilinch, zudlik bilan",
+  "partOfSpeech": "adverb",
+  "topic": "work",
+  "level": 2,
+  "emoji": "🚨",
+  "exampleRu": "Мне сро́чно нужна́ ва́ша по́дпись.",
+  "exampleUz": "Menga zudlik bilan imzoyingiz kerak."
+ },
+ {
+  "id": "oshibka",
+  "ru": "оши́бка",
+  "uz": "xato",
+  "partOfSpeech": "noun",
+  "topic": "work",
+  "level": 2,
+  "emoji": "❗",
+  "exampleRu": "В счёте есть оши́бка.",
+  "exampleUz": "Hisobda xato bor.",
+  "gender": "f",
+  "cases": [
+   "оши́бки",
+   "оши́бке",
+   "оши́бку",
+   "оши́бкой",
+   "оши́бке"
+  ]
+ },
+ {
+  "id": "ispravitj",
+  "ru": "испра́вить",
+  "uz": "tuzatmoq (xatoni)",
+  "partOfSpeech": "verb",
+  "topic": "work",
+  "level": 2,
+  "emoji": "🩹",
+  "exampleRu": "Я испра́влю э́то сего́дня.",
+  "exampleUz": "Buni bugun tuzataman.",
+  "aspect": "pf",
+  "pair": "исправля́ть",
+  "forms": [
+   "испра́влю",
+   "испра́вишь",
+   "испра́вят"
+  ]
+ },
+ {
+  "id": "zaderzhivatjsya",
+  "ru": "заде́рживаться",
+  "uz": "ushlanib qolmoq",
+  "partOfSpeech": "verb",
+  "topic": "work",
+  "level": 2,
+  "emoji": "⌚",
+  "exampleRu": "Сего́дня я заде́рживаюсь на рабо́те.",
+  "exampleUz": "Bugun ishda ushlanib qolyapman.",
+  "aspect": "ipf",
+  "pair": "задержа́ться",
+  "forms": [
+   "заде́рживаюсь",
+   "заде́рживаешься",
+   "заде́рживаются"
+  ]
+ },
+ {
+  "id": "uvolitjsya",
+  "ru": "уво́литься",
+  "uz": "ishdan bo'shamoq",
+  "partOfSpeech": "verb",
+  "topic": "work",
+  "level": 3,
+  "emoji": "🚪",
+  "exampleRu": "Он уво́лился в про́шлом ме́сяце.",
+  "exampleUz": "U o'tgan oy ishdan bo'shadi.",
+  "aspect": "pf",
+  "pair": "увольня́ться",
+  "forms": [
+   "уво́люсь",
+   "уво́лишься",
+   "уво́лятся"
+  ]
+ },
+ {
+  "id": "nanyatj",
+  "ru": "наня́ть",
+  "uz": "ishga yollamoq",
+  "partOfSpeech": "verb",
+  "topic": "work",
+  "level": 3,
+  "emoji": "🤝",
+  "exampleRu": "Нам ну́жно наня́ть двух води́телей.",
+  "exampleUz": "Ikkita haydovchi yollashimiz kerak.",
+  "aspect": "pf",
+  "pair": "нанима́ть",
+  "forms": [
+   "найму́",
+   "наймёшь",
+   "найму́т"
+  ]
+ },
+ {
+  "id": "zayavlenie",
+  "ru": "заявле́ние",
+  "uz": "ariza",
+  "partOfSpeech": "noun",
+  "topic": "work",
+  "level": 3,
+  "emoji": "📝",
+  "exampleRu": "Напиши́те заявле́ние на о́тпуск.",
+  "exampleUz": "Ta'tilga ariza yozing.",
+  "gender": "n",
+  "cases": [
+   "заявле́ния",
+   "заявле́нию",
+   "заявле́ние",
+   "заявле́нием",
+   "заявле́нии"
+  ]
+ },
+ {
+  "id": "podpisj",
+  "ru": "по́дпись",
+  "uz": "imzo",
+  "partOfSpeech": "noun",
+  "topic": "work",
+  "level": 2,
+  "emoji": "🖊️",
+  "exampleRu": "Здесь нужна́ ва́ша по́дпись.",
+  "exampleUz": "Bu yerga imzoyingiz kerak.",
+  "gender": "f",
+  "cases": [
+   "по́дписи",
+   "по́дписи",
+   "по́дпись",
+   "по́дписью",
+   "по́дписи"
+  ]
+ },
+ {
+  "id": "pechatj",
+  "ru": "печа́ть",
+  "uz": "muhr",
+  "partOfSpeech": "noun",
+  "topic": "work",
+  "level": 3,
+  "emoji": "🔏",
+  "exampleRu": "Без печа́ти докуме́нт недействи́телен.",
+  "exampleUz": "Muhrsiz hujjat haqiqiy emas.",
+  "gender": "f",
+  "cases": [
+   "печа́ти",
+   "печа́ти",
+   "печа́ть",
+   "печа́тью",
+   "печа́ти"
+  ]
+ },
+ {
+  "id": "spravka",
+  "ru": "спра́вка",
+  "uz": "ma'lumotnoma",
+  "partOfSpeech": "noun",
+  "topic": "work",
+  "level": 3,
+  "emoji": "📃",
+  "exampleRu": "Мне нужна́ спра́вка с рабо́ты.",
+  "exampleUz": "Menga ish joyidan ma'lumotnoma kerak.",
+  "gender": "f",
+  "cases": [
+   "спра́вки",
+   "спра́вке",
+   "спра́вку",
+   "спра́вкой",
+   "спра́вке"
+  ]
+ },
+ {
+  "id": "bukhgalter",
+  "ru": "бухга́лтер",
+  "uz": "buxgalter",
+  "partOfSpeech": "noun",
+  "topic": "work",
+  "level": 3,
+  "emoji": "🧮",
+  "exampleRu": "Бухга́лтер бу́дет по́сле обе́да.",
+  "exampleUz": "Buxgalter tushdan keyin bo'ladi.",
+  "gender": "m",
+  "animate": true,
+  "cases": [
+   "бухга́лтера",
+   "бухга́лтеру",
+   "бухга́лтера",
+   "бухга́лтером",
+   "бухга́лтере"
+  ]
+ },
+ {
+  "id": "sotrudnik",
+  "ru": "сотру́дник",
+  "uz": "xodim",
+  "partOfSpeech": "noun",
+  "topic": "work",
+  "level": 3,
+  "emoji": "🪪",
+  "exampleRu": "У нас два́дцать сотру́дников.",
+  "exampleUz": "Bizda yigirmata xodim bor.",
+  "gender": "m",
+  "animate": true,
+  "cases": [
+   "сотру́дника",
+   "сотру́днику",
+   "сотру́дника",
+   "сотру́дником",
+   "сотру́днике"
+  ]
+ },
+ {
+  "id": "dogovoritjsya",
+  "ru": "договори́ться",
+  "uz": "kelishmoq",
+  "partOfSpeech": "verb",
+  "topic": "work",
+  "level": 2,
+  "emoji": "🤝",
+  "exampleRu": "Мы договори́лись о цене́.",
+  "exampleUz": "Narxni kelishib oldik.",
+  "aspect": "pf",
+  "pair": "догова́риваться",
+  "forms": [
+   "договорю́сь",
+   "договори́шься",
+   "договоря́тся"
+  ]
+ },
+ {
+  "id": "predlozhitj",
+  "ru": "предложи́ть",
+  "uz": "taklif qilmoq",
+  "partOfSpeech": "verb",
+  "topic": "work",
+  "level": 2,
+  "emoji": "💡",
+  "exampleRu": "Мо́жно предложи́ть друго́й вариа́нт?",
+  "exampleUz": "Boshqa variant taklif qilsam bo'ladimi?",
+  "aspect": "pf",
+  "pair": "предлага́ть",
+  "forms": [
+   "предложу́",
+   "предло́жишь",
+   "предло́жат"
+  ]
+ },
+ {
+  "id": "otvechatj-za",
+  "ru": "отвеча́ть за",
+  "uz": "javobgar bo'lmoq",
+  "partOfSpeech": "verb",
+  "topic": "work",
+  "level": 3,
+  "emoji": "🎯",
+  "exampleRu": "Кто отвеча́ет за э́тот прое́кт?",
+  "exampleUz": "Bu loyihaga kim javobgar?",
+  "aspect": "ipf",
+  "forms": [
+   "отвеча́ю",
+   "отвеча́ешь",
+   "отвеча́ют"
+  ]
+ },
+ {
+  "id": "premiya",
+  "ru": "пре́мия",
+  "uz": "mukofot puli",
+  "partOfSpeech": "noun",
+  "topic": "work",
+  "level": 3,
+  "emoji": "🎁",
+  "exampleRu": "К пра́зднику нам да́ли пре́мию.",
+  "exampleUz": "Bayramga mukofot berishdi.",
+  "gender": "f",
+  "cases": [
+   "пре́мии",
+   "пре́мии",
+   "пре́мию",
+   "пре́мией",
+   "пре́мии"
+  ]
+ },
+ {
+  "id": "podrabotka",
+  "ru": "подрабо́тка",
+  "uz": "qo'shimcha ish",
+  "partOfSpeech": "noun",
+  "topic": "work",
+  "level": 3,
+  "emoji": "🔧",
+  "exampleRu": "Я нашёл подрабо́тку на ве́чер.",
+  "exampleUz": "Kechqurunga qo'shimcha ish topdim.",
+  "gender": "f",
+  "cases": [
+   "подрабо́тки",
+   "подрабо́тке",
+   "подрабо́тку",
+   "подрабо́ткой",
+   "подрабо́тке"
+  ]
+ },
+ {
+  "id": "polnyy-rabochiy-denj",
+  "ru": "по́лный рабо́чий день",
+  "uz": "to'liq ish kuni",
+  "partOfSpeech": "phrase",
+  "topic": "work",
+  "level": 4,
+  "emoji": "⏲️",
+  "exampleRu": "Э́то рабо́та на по́лный рабо́чий день.",
+  "exampleUz": "Bu to'liq ish kunli ish."
+ },
+ {
+  "id": "vygoranie",
+  "ru": "выгора́ние",
+  "uz": "ishdan charchab qolish",
+  "partOfSpeech": "noun",
+  "topic": "work",
+  "level": 4,
+  "emoji": "🔥",
+  "exampleRu": "По́сле прое́кта у неё выгора́ние.",
+  "exampleUz": "Loyihadan keyin u ishdan charchab qoldi.",
+  "gender": "n",
+  "cases": [
+   "выгора́ния",
+   "выгора́нию",
+   "выгора́ние",
+   "выгора́нием",
+   "выгора́нии"
+  ]
+ }
+]

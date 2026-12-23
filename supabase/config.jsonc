@@ -4,7 +4,7 @@
   // https://supabase.com/docs/guides/local-development/cli/config
   // A string used to distinguish different Supabase projects on the same host. Defaults to the
   // working directory name when running `supabase init`.
-  "project_id": "English",
+  "project_id": "Russian",
 
   "api": {
     "enabled": true,
@@ -186,11 +186,11 @@
     "enabled": true,
     // The base URL of your website. Used as an allow-list for redirects and for constructing URLs used
     // in emails.
-    "site_url": "https://kundalik-ingliz.vercel.app",
+    "site_url": "https://kundalik-russian.vercel.app",
     // The public URL that Auth serves on. Defaults to the API external URL with `/auth/v1` appended.
     // "external_url": "",
     // A list of *exact* URLs that auth providers are permitted to redirect to post authentication.
-    "additional_redirect_urls": ["https://kundalik-ingliz.vercel.app/**", "https://kundalik-ingliz-*-nodirjuraqulovs-projects.vercel.app/**", "http://localhost:5173/**", "http://localhost:4173/**"],
+    "additional_redirect_urls": ["https://kundalik-russian.vercel.app/**", "https://kundalik-russian-*-nodirjuraqulovs-projects.vercel.app/**", "http://localhost:5173/**", "http://localhost:4173/**"],
     // How long tokens are valid for, in seconds. Defaults to 3600 (1 hour), maximum 604,800 (1 week).
     "jwt_expiry": 3600,
     // JWT issuer URL. If not set, defaults to auth.external_url.

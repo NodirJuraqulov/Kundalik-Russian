@@ -1,0 +1,941 @@
+[
+ {
+  "id": "idti",
+  "ru": "идти́",
+  "uz": "bormoq, ketmoq (piyoda, hozir)",
+  "partOfSpeech": "verb",
+  "topic": "motion",
+  "level": 1,
+  "emoji": "🚶",
+  "exampleRu": "Я иду́ домо́й.",
+  "exampleUz": "Uyga ketyapman.",
+  "aspect": "ipf",
+  "pair": "пойти́",
+  "forms": [
+   "иду́",
+   "идёшь",
+   "иду́т"
+  ],
+  "also": [
+   "шёл",
+   "шла"
+  ],
+  "note": "Hozir, bir tomonga: Я иду. Doim, u yoq-bu yoqqa: Я хожу."
+ },
+ {
+  "id": "khoditj",
+  "ru": "ходи́ть",
+  "uz": "qatnamoq, yurmoq (piyoda)",
+  "partOfSpeech": "verb",
+  "topic": "motion",
+  "level": 1,
+  "emoji": "🚶‍♂️",
+  "exampleRu": "Я хожу́ на рабо́ту пешко́м.",
+  "exampleUz": "Ishga piyoda qatnayman.",
+  "aspect": "ipf",
+  "pair": "сходи́ть",
+  "forms": [
+   "хожу́",
+   "хо́дишь",
+   "хо́дят"
+  ]
+ },
+ {
+  "id": "ekhatj",
+  "ru": "е́хать",
+  "uz": "bormoq (transportda, hozir)",
+  "partOfSpeech": "verb",
+  "topic": "motion",
+  "level": 1,
+  "emoji": "🚗",
+  "exampleRu": "Мы е́дем к ба́бушке.",
+  "exampleUz": "Buvimnikiga ketyapmiz.",
+  "aspect": "ipf",
+  "pair": "пое́хать",
+  "forms": [
+   "е́ду",
+   "е́дешь",
+   "е́дут"
+  ]
+ },
+ {
+  "id": "ezditj",
+  "ru": "е́здить",
+  "uz": "qatnamoq (transportda)",
+  "partOfSpeech": "verb",
+  "topic": "motion",
+  "level": 1,
+  "emoji": "🚌",
+  "exampleRu": "Я е́зжу на рабо́ту на метро́.",
+  "exampleUz": "Ishga metroda qatnayman.",
+  "aspect": "ipf",
+  "pair": "съе́здить",
+  "forms": [
+   "е́зжу",
+   "е́здишь",
+   "е́здят"
+  ]
+ },
+ {
+  "id": "poyti",
+  "ru": "пойти́",
+  "uz": "yo'lga tushmoq, bormoq",
+  "partOfSpeech": "verb",
+  "topic": "motion",
+  "level": 1,
+  "emoji": "👣",
+  "exampleRu": "Хо́чешь пойти́ с на́ми?",
+  "exampleUz": "Biz bilan borishni xohlaysanmi?",
+  "aspect": "pf",
+  "pair": "идти́",
+  "forms": [
+   "пойду́",
+   "пойдёшь",
+   "пойду́т"
+  ],
+  "also": [
+   "пошли",
+   "пошёл",
+   "пойдём"
+  ]
+ },
+ {
+  "id": "poekhatj",
+  "ru": "пое́хать",
+  "uz": "jo'namoq (transportda)",
+  "partOfSpeech": "verb",
+  "topic": "motion",
+  "level": 1,
+  "emoji": "🚙",
+  "exampleRu": "Дава́й пое́дем на такси́.",
+  "exampleUz": "Kel, taksida ketamiz.",
+  "aspect": "pf",
+  "pair": "е́хать",
+  "forms": [
+   "пое́ду",
+   "пое́дешь",
+   "пое́дут"
+  ]
+ },
+ {
+  "id": "priyti",
+  "ru": "прийти́",
+  "uz": "kelmoq (piyoda)",
+  "partOfSpeech": "verb",
+  "topic": "motion",
+  "level": 1,
+  "emoji": "🏠",
+  "exampleRu": "Во ско́лько ты придёшь?",
+  "exampleUz": "Soat nechada kelasan?",
+  "aspect": "pf",
+  "pair": "приходи́ть",
+  "forms": [
+   "приду́",
+   "придёшь",
+   "приду́т"
+  ],
+  "also": [
+   "пришёл",
+   "пришла"
+  ]
+ },
+ {
+  "id": "priekhatj",
+  "ru": "прие́хать",
+  "uz": "kelmoq (transportda)",
+  "partOfSpeech": "verb",
+  "topic": "motion",
+  "level": 1,
+  "emoji": "🚕",
+  "exampleRu": "Мы прие́дем в суббо́ту у́тром.",
+  "exampleUz": "Shanba kuni ertalab boramiz.",
+  "aspect": "pf",
+  "pair": "приезжа́ть",
+  "forms": [
+   "прие́ду",
+   "прие́дешь",
+   "прие́дут"
+  ]
+ },
+ {
+  "id": "prikhoditj",
+  "ru": "приходи́ть",
+  "uz": "kelib turmoq",
+  "partOfSpeech": "verb",
+  "topic": "motion",
+  "level": 2,
+  "emoji": "🔁",
+  "exampleRu": "Он прихо́дит к нам по вечера́м.",
+  "exampleUz": "U kechqurunlari biznikiga kelib turadi.",
+  "aspect": "ipf",
+  "pair": "прийти́",
+  "forms": [
+   "прихожу́",
+   "прихо́дишь",
+   "прихо́дят"
+  ]
+ },
+ {
+  "id": "priezzhatj",
+  "ru": "приезжа́ть",
+  "uz": "kelib turmoq (transportda)",
+  "partOfSpeech": "verb",
+  "topic": "motion",
+  "level": 2,
+  "emoji": "🚐",
+  "exampleRu": "Роди́тели ча́сто приезжа́ют в го́сти.",
+  "exampleUz": "Ota-onam tez-tez mehmonga kelishadi.",
+  "aspect": "ipf",
+  "pair": "прие́хать",
+  "forms": [
+   "приезжа́ю",
+   "приезжа́ешь",
+   "приезжа́ют"
+  ]
+ },
+ {
+  "id": "uyti",
+  "ru": "уйти́",
+  "uz": "ketib qolmoq (piyoda)",
+  "partOfSpeech": "verb",
+  "topic": "motion",
+  "level": 1,
+  "emoji": "🚪",
+  "exampleRu": "Мне ну́жно уйти́ пора́ньше.",
+  "exampleUz": "Ertaroq ketishim kerak.",
+  "aspect": "pf",
+  "pair": "уходи́ть",
+  "forms": [
+   "уйду́",
+   "уйдёшь",
+   "уйду́т"
+  ],
+  "also": [
+   "ушёл",
+   "ушла"
+  ]
+ },
+ {
+  "id": "uekhatj",
+  "ru": "уе́хать",
+  "uz": "ketib qolmoq (transportda)",
+  "partOfSpeech": "verb",
+  "topic": "motion",
+  "level": 1,
+  "emoji": "🛫",
+  "exampleRu": "Он уе́хал в Росси́ю на год.",
+  "exampleUz": "U Rossiyaga bir yilga ketdi.",
+  "aspect": "pf",
+  "pair": "уезжа́ть",
+  "forms": [
+   "уе́ду",
+   "уе́дешь",
+   "уе́дут"
+  ]
+ },
+ {
+  "id": "ukhoditj",
+  "ru": "уходи́ть",
+  "uz": "ketmoq (odatda, hozir)",
+  "partOfSpeech": "verb",
+  "topic": "motion",
+  "level": 1,
+  "emoji": "👋",
+  "exampleRu": "Вы уже́ ухо́дите?",
+  "exampleUz": "Ketyapsizmi?",
+  "aspect": "ipf",
+  "pair": "уйти́",
+  "forms": [
+   "ухожу́",
+   "ухо́дишь",
+   "ухо́дят"
+  ]
+ },
+ {
+  "id": "vyyti",
+  "ru": "вы́йти",
+  "uz": "chiqmoq",
+  "partOfSpeech": "verb",
+  "topic": "motion",
+  "level": 1,
+  "emoji": "🚶‍♀️",
+  "exampleRu": "Я вы́йду че́рез пять мину́т.",
+  "exampleUz": "Besh daqiqadan keyin chiqaman.",
+  "aspect": "pf",
+  "pair": "выходи́ть",
+  "forms": [
+   "вы́йду",
+   "вы́йдешь",
+   "вы́йдут"
+  ],
+  "also": [
+   "вышел",
+   "вышла"
+  ]
+ },
+ {
+  "id": "vykhoditj",
+  "ru": "выходи́ть",
+  "uz": "chiqib turmoq",
+  "partOfSpeech": "verb",
+  "topic": "motion",
+  "level": 2,
+  "emoji": "🚏",
+  "exampleRu": "Вы на сле́дующей выхо́дите?",
+  "exampleUz": "Keyingisida tushasizmi?",
+  "aspect": "ipf",
+  "pair": "вы́йти",
+  "forms": [
+   "выхожу́",
+   "выхо́дишь",
+   "выхо́дят"
+  ],
+  "note": "Avtobus/metroda: «Вы выходите?» — yo'l so'rash."
+ },
+ {
+  "id": "voyti",
+  "ru": "войти́",
+  "uz": "ichkariga kirmoq",
+  "partOfSpeech": "verb",
+  "topic": "motion",
+  "level": 1,
+  "emoji": "🚪",
+  "exampleRu": "Мо́жно войти́ в ко́мнату?",
+  "exampleUz": "Xonaga kirsam maylimi?",
+  "aspect": "pf",
+  "pair": "входи́ть",
+  "forms": [
+   "войду́",
+   "войдёшь",
+   "войду́т"
+  ]
+ },
+ {
+  "id": "zayti",
+  "ru": "зайти́",
+  "uz": "kirib o'tmoq",
+  "partOfSpeech": "verb",
+  "topic": "motion",
+  "level": 1,
+  "emoji": "🏪",
+  "exampleRu": "Мне на́до зайти́ в апте́ку.",
+  "exampleUz": "Dorixonaga kirib o'tishim kerak.",
+  "aspect": "pf",
+  "pair": "заходи́ть",
+  "forms": [
+   "зайду́",
+   "зайдёшь",
+   "зайду́т"
+  ]
+ },
+ {
+  "id": "zakhoditj",
+  "ru": "заходи́ть",
+  "uz": "kirib turmoq",
+  "partOfSpeech": "verb",
+  "topic": "motion",
+  "level": 2,
+  "emoji": "🙋",
+  "exampleRu": "Заходи́, дверь откры́та.",
+  "exampleUz": "Kiraver, eshik ochiq.",
+  "aspect": "ipf",
+  "pair": "зайти́",
+  "forms": [
+   "захожу́",
+   "захо́дишь",
+   "захо́дят"
+  ]
+ },
+ {
+  "id": "zaekhatj",
+  "ru": "зае́хать",
+  "uz": "yo'l-yo'lakay kirib o'tmoq (mashinada)",
+  "partOfSpeech": "verb",
+  "topic": "motion",
+  "level": 2,
+  "emoji": "⛽",
+  "exampleRu": "Дава́й зае́дем за проду́ктами.",
+  "exampleUz": "Kel, mahsulotga kirib o'tamiz.",
+  "aspect": "pf",
+  "pair": "заезжа́ть",
+  "forms": [
+   "зае́ду",
+   "зае́дешь",
+   "зае́дут"
+  ]
+ },
+ {
+  "id": "doyti",
+  "ru": "дойти́",
+  "uz": "yetib bormoq (piyoda)",
+  "partOfSpeech": "verb",
+  "topic": "motion",
+  "level": 1,
+  "emoji": "🏁",
+  "exampleRu": "До па́рка мо́жно дойти́ за де́сять мину́т.",
+  "exampleUz": "Bog'gacha o'n daqiqada yetsa bo'ladi.",
+  "aspect": "pf",
+  "pair": "доходи́ть",
+  "forms": [
+   "дойду́",
+   "дойдёшь",
+   "дойду́т"
+  ]
+ },
+ {
+  "id": "pereyti",
+  "ru": "перейти́",
+  "uz": "kesib o'tmoq; o'tmoq",
+  "partOfSpeech": "verb",
+  "topic": "motion",
+  "level": 2,
+  "emoji": "🚸",
+  "exampleRu": "Помоги́те ба́бушке перейти́ доро́гу.",
+  "exampleUz": "Buvijonga yo'ldan o'tishga yordam bering.",
+  "aspect": "pf",
+  "pair": "переходи́ть",
+  "forms": [
+   "перейду́",
+   "перейдёшь",
+   "перейду́т"
+  ]
+ },
+ {
+  "id": "proyti",
+  "ru": "пройти́",
+  "uz": "o'tmoq",
+  "partOfSpeech": "verb",
+  "topic": "motion",
+  "level": 1,
+  "emoji": "➡️",
+  "exampleRu": "Разреши́те пройти́, пожа́луйста.",
+  "exampleUz": "O'tib olsam, iltimos.",
+  "aspect": "pf",
+  "pair": "проходи́ть",
+  "forms": [
+   "пройду́",
+   "пройдёшь",
+   "пройду́т"
+  ]
+ },
+ {
+  "id": "prokhoditj",
+  "ru": "проходи́ть",
+  "uz": "o'tib turmoq; kirmoq",
+  "partOfSpeech": "verb",
+  "topic": "motion",
+  "level": 2,
+  "emoji": "🛋️",
+  "exampleRu": "Проходи́те, сади́тесь, пожа́луйста.",
+  "exampleUz": "Kiring, o'tiring, iltimos.",
+  "aspect": "ipf",
+  "pair": "пройти́",
+  "forms": [
+   "прохожу́",
+   "прохо́дишь",
+   "прохо́дят"
+  ]
+ },
+ {
+  "id": "oboyti",
+  "ru": "обойти́",
+  "uz": "aylanib o'tmoq",
+  "partOfSpeech": "verb",
+  "topic": "motion",
+  "level": 3,
+  "emoji": "🔄",
+  "exampleRu": "Э́ту лу́жу на́до обойти́.",
+  "exampleUz": "Bu ko'lmakni aylanib o'tish kerak.",
+  "aspect": "pf",
+  "pair": "обходи́ть",
+  "forms": [
+   "обойду́",
+   "обойдёшь",
+   "обойду́т"
+  ]
+ },
+ {
+  "id": "vernutjsya",
+  "ru": "верну́ться",
+  "uz": "qaytib kelmoq",
+  "partOfSpeech": "verb",
+  "topic": "motion",
+  "level": 1,
+  "emoji": "↩️",
+  "exampleRu": "Когда́ вы вернётесь домо́й?",
+  "exampleUz": "Uyga qachon qaytasiz?",
+  "aspect": "pf",
+  "pair": "возвраща́ться",
+  "forms": [
+   "верну́сь",
+   "вернёшься",
+   "верну́тся"
+  ]
+ },
+ {
+  "id": "bezhatj",
+  "ru": "бежа́ть",
+  "uz": "yugurmoq (hozir)",
+  "partOfSpeech": "verb",
+  "topic": "motion",
+  "level": 1,
+  "emoji": "🏃",
+  "exampleRu": "Я бегу́, опа́здываю!",
+  "exampleUz": "Yuguryapman, kechikyapman!",
+  "aspect": "ipf",
+  "pair": "побежа́ть",
+  "forms": [
+   "бегу́",
+   "бежи́шь",
+   "бегу́т"
+  ]
+ },
+ {
+  "id": "begatj",
+  "ru": "бе́гать",
+  "uz": "yugurib turmoq",
+  "partOfSpeech": "verb",
+  "topic": "motion",
+  "level": 2,
+  "emoji": "🏃‍♂️",
+  "exampleRu": "Я бе́гаю по утра́м в па́рке.",
+  "exampleUz": "Ertalablari bog'da yuguraman.",
+  "aspect": "ipf",
+  "pair": "побе́гать",
+  "forms": [
+   "бе́гаю",
+   "бе́гаешь",
+   "бе́гают"
+  ]
+ },
+ {
+  "id": "letetj",
+  "ru": "лете́ть",
+  "uz": "uchmoq (hozir)",
+  "partOfSpeech": "verb",
+  "topic": "motion",
+  "level": 2,
+  "emoji": "✈️",
+  "exampleRu": "Мы лети́м в Стамбу́л.",
+  "exampleUz": "Istanbulga uchyapmiz.",
+  "aspect": "ipf",
+  "pair": "полете́ть",
+  "forms": [
+   "лечу́",
+   "лети́шь",
+   "летя́т"
+  ]
+ },
+ {
+  "id": "letatj",
+  "ru": "лета́ть",
+  "uz": "uchib turmoq",
+  "partOfSpeech": "verb",
+  "topic": "motion",
+  "level": 3,
+  "emoji": "🛩️",
+  "exampleRu": "Я бою́сь лета́ть на самолёте.",
+  "exampleUz": "Samolyotda uchishdan qo'rqaman.",
+  "aspect": "ipf",
+  "pair": "слета́ть",
+  "forms": [
+   "лета́ю",
+   "лета́ешь",
+   "лета́ют"
+  ]
+ },
+ {
+  "id": "priletetj",
+  "ru": "прилете́ть",
+  "uz": "uchib kelmoq",
+  "partOfSpeech": "verb",
+  "topic": "motion",
+  "level": 2,
+  "emoji": "🛬",
+  "exampleRu": "Брат прилети́т в пя́тницу но́чью.",
+  "exampleUz": "Akam juma kuni kechasi uchib keladi.",
+  "aspect": "pf",
+  "pair": "прилета́ть",
+  "forms": [
+   "прилечу́",
+   "прилети́шь",
+   "прилетя́т"
+  ]
+ },
+ {
+  "id": "uletetj",
+  "ru": "улете́ть",
+  "uz": "uchib ketmoq",
+  "partOfSpeech": "verb",
+  "topic": "motion",
+  "level": 3,
+  "emoji": "🛫",
+  "exampleRu": "Они́ улете́ли вчера́ ве́чером.",
+  "exampleUz": "Ular kecha kechqurun uchib ketishdi.",
+  "aspect": "pf",
+  "pair": "улета́ть",
+  "forms": [
+   "улечу́",
+   "улети́шь",
+   "улетя́т"
+  ]
+ },
+ {
+  "id": "nesti",
+  "ru": "нести́",
+  "uz": "ko'tarib bormoq (piyoda)",
+  "partOfSpeech": "verb",
+  "topic": "motion",
+  "level": 2,
+  "emoji": "🧺",
+  "exampleRu": "Что ты несёшь в су́мке?",
+  "exampleUz": "Sumkada nima ko'tarib ketyapsan?",
+  "aspect": "ipf",
+  "pair": "понести́",
+  "forms": [
+   "несу́",
+   "несёшь",
+   "несу́т"
+  ]
+ },
+ {
+  "id": "nositj",
+  "ru": "носи́ть",
+  "uz": "kiyib yurmoq; tashimoq",
+  "partOfSpeech": "verb",
+  "topic": "motion",
+  "level": 2,
+  "emoji": "👓",
+  "exampleRu": "Я ношу́ очки́ с де́тства.",
+  "exampleUz": "Bolaligimdan ko'zoynak taqaman.",
+  "aspect": "ipf",
+  "forms": [
+   "ношу́",
+   "но́сишь",
+   "но́сят"
+  ]
+ },
+ {
+  "id": "vezti",
+  "ru": "везти́",
+  "uz": "olib ketmoq (transportda)",
+  "partOfSpeech": "verb",
+  "topic": "motion",
+  "level": 3,
+  "emoji": "🚚",
+  "exampleRu": "Я везу́ дете́й в шко́лу.",
+  "exampleUz": "Bolalarni maktabga olib ketyapman.",
+  "aspect": "ipf",
+  "pair": "повезти́",
+  "forms": [
+   "везу́",
+   "везёшь",
+   "везу́т"
+  ],
+  "also": [
+   "везу"
+  ]
+ },
+ {
+  "id": "privezti",
+  "ru": "привезти́",
+  "uz": "olib kelmoq (transportda)",
+  "partOfSpeech": "verb",
+  "topic": "motion",
+  "level": 2,
+  "emoji": "📦",
+  "exampleRu": "Когда́ привезу́т ме́бель?",
+  "exampleUz": "Mebelni qachon olib kelishadi?",
+  "aspect": "pf",
+  "pair": "привози́ть",
+  "forms": [
+   "привезу́",
+   "привезёшь",
+   "привезу́т"
+  ]
+ },
+ {
+  "id": "otvezti",
+  "ru": "отвезти́",
+  "uz": "eltib qo'ymoq (transportda)",
+  "partOfSpeech": "verb",
+  "topic": "motion",
+  "level": 2,
+  "emoji": "🚘",
+  "exampleRu": "Мо́жешь отвезти́ меня́ в аэропо́рт?",
+  "exampleUz": "Meni aeroportga eltib qo'ya olasanmi?",
+  "aspect": "pf",
+  "pair": "отвози́ть",
+  "forms": [
+   "отвезу́",
+   "отвезёшь",
+   "отвезу́т"
+  ]
+ },
+ {
+  "id": "vesti",
+  "ru": "вести́",
+  "uz": "yetaklamoq; haydamoq",
+  "partOfSpeech": "verb",
+  "topic": "motion",
+  "level": 3,
+  "emoji": "👨‍👦",
+  "exampleRu": "Она́ хорошо́ ведёт маши́ну.",
+  "exampleUz": "U mashinani yaxshi haydaydi.",
+  "aspect": "ipf",
+  "pair": "повести́",
+  "forms": [
+   "веду́",
+   "ведёшь",
+   "веду́т"
+  ]
+ },
+ {
+  "id": "voditj",
+  "ru": "води́ть",
+  "uz": "haydamoq (umuman)",
+  "partOfSpeech": "verb",
+  "topic": "motion",
+  "level": 2,
+  "emoji": "🚗",
+  "exampleRu": "Ты уме́ешь води́ть маши́ну?",
+  "exampleUz": "Mashina haydashni bilasanmi?",
+  "aspect": "ipf",
+  "forms": [
+   "вожу́",
+   "во́дишь",
+   "во́дят"
+  ]
+ },
+ {
+  "id": "otvesti",
+  "ru": "отвести́",
+  "uz": "yetaklab bormoq",
+  "partOfSpeech": "verb",
+  "topic": "motion",
+  "level": 3,
+  "emoji": "🎒",
+  "exampleRu": "Мне на́до отвести́ сы́на в са́дик.",
+  "exampleUz": "O'g'limni bog'chaga eltishim kerak.",
+  "aspect": "pf",
+  "pair": "отводи́ть",
+  "forms": [
+   "отведу́",
+   "отведёшь",
+   "отведу́т"
+  ]
+ },
+ {
+  "id": "otoyti",
+  "ru": "отойти́",
+  "uz": "chetlanmoq, bir chetga o'tmoq",
+  "partOfSpeech": "verb",
+  "topic": "motion",
+  "level": 3,
+  "emoji": "↔️",
+  "exampleRu": "Я отойду́ на пять мину́т.",
+  "exampleUz": "Besh daqiqaga chiqib kelaman.",
+  "aspect": "pf",
+  "pair": "отходи́ть",
+  "forms": [
+   "отойду́",
+   "отойдёшь",
+   "отойду́т"
+  ]
+ },
+ {
+  "id": "podekhatj",
+  "ru": "подъе́хать",
+  "uz": "yaqinlashib kelmoq (mashinada)",
+  "partOfSpeech": "verb",
+  "topic": "motion",
+  "level": 3,
+  "emoji": "🚖",
+  "exampleRu": "Такси́ подъе́дет че́рез три мину́ты.",
+  "exampleUz": "Taksi uch daqiqadan keyin keladi.",
+  "aspect": "pf",
+  "pair": "подъезжа́ть",
+  "forms": [
+   "подъе́ду",
+   "подъе́дешь",
+   "подъе́дут"
+  ]
+ },
+ {
+  "id": "vyekhatj",
+  "ru": "вы́ехать",
+  "uz": "yo'lga chiqmoq (transportda)",
+  "partOfSpeech": "verb",
+  "topic": "motion",
+  "level": 2,
+  "emoji": "🛣️",
+  "exampleRu": "Мы вы́ехали из до́ма в шесть.",
+  "exampleUz": "Uydan oltida chiqdik.",
+  "aspect": "pf",
+  "pair": "выезжа́ть",
+  "forms": [
+   "вы́еду",
+   "вы́едешь",
+   "вы́едут"
+  ]
+ },
+ {
+  "id": "podnyatjsya",
+  "ru": "подня́ться",
+  "uz": "ko'tarilmoq",
+  "partOfSpeech": "verb",
+  "topic": "motion",
+  "level": 2,
+  "emoji": "🪜",
+  "exampleRu": "Подними́тесь на тре́тий эта́ж.",
+  "exampleUz": "Uchinchi qavatga ko'tariling.",
+  "aspect": "pf",
+  "pair": "поднима́ться",
+  "forms": [
+   "подниму́сь",
+   "подни́мешься",
+   "подни́мутся"
+  ],
+  "also": [
+   "поднимитесь"
+  ]
+ },
+ {
+  "id": "spustitjsya",
+  "ru": "спусти́ться",
+  "uz": "tushmoq (pastga)",
+  "partOfSpeech": "verb",
+  "topic": "motion",
+  "level": 2,
+  "emoji": "⬇️",
+  "exampleRu": "Спусти́сь, пожа́луйста, я внизу́.",
+  "exampleUz": "Tushib kel, iltimos, pastdaman.",
+  "aspect": "pf",
+  "pair": "спуска́ться",
+  "forms": [
+   "спущу́сь",
+   "спу́стишься",
+   "спу́стятся"
+  ],
+  "also": [
+   "спустись"
+  ]
+ },
+ {
+  "id": "plavatj",
+  "ru": "пла́вать",
+  "uz": "suzmoq",
+  "partOfSpeech": "verb",
+  "topic": "motion",
+  "level": 2,
+  "emoji": "🏊",
+  "exampleRu": "Я не уме́ю пла́вать.",
+  "exampleUz": "Men suzishni bilmayman.",
+  "aspect": "ipf",
+  "pair": "попла́вать",
+  "forms": [
+   "пла́ваю",
+   "пла́ваешь",
+   "пла́вают"
+  ]
+ },
+ {
+  "id": "skhoditj",
+  "ru": "сходи́ть",
+  "uz": "borib kelmoq (piyoda)",
+  "partOfSpeech": "verb",
+  "topic": "motion",
+  "level": 3,
+  "emoji": "🥖",
+  "exampleRu": "Сходи́ за хле́бом, пожа́луйста.",
+  "exampleUz": "Nonga borib kel, iltimos.",
+  "aspect": "pf",
+  "pair": "ходи́ть",
+  "forms": [
+   "схожу́",
+   "схо́дишь",
+   "схо́дят"
+  ]
+ },
+ {
+  "id": "sezditj",
+  "ru": "съе́здить",
+  "uz": "borib kelmoq (transportda)",
+  "partOfSpeech": "verb",
+  "topic": "motion",
+  "level": 3,
+  "emoji": "🏔️",
+  "exampleRu": "На выходны́х мы съе́здили в го́ры.",
+  "exampleUz": "Dam olish kunlari tog'ga borib keldik.",
+  "aspect": "pf",
+  "pair": "е́здить",
+  "forms": [
+   "съе́зжу",
+   "съе́здишь",
+   "съе́здят"
+  ]
+ },
+ {
+  "id": "oboytisj",
+  "ru": "обойти́сь",
+  "uz": "...siz eplamoq; tushmoq (narx)",
+  "partOfSpeech": "verb",
+  "topic": "motion",
+  "level": 4,
+  "emoji": "💡",
+  "exampleRu": "Ничего́, обойдёмся без маши́ны.",
+  "exampleUz": "Mayli, mashinasiz ham eplaymiz.",
+  "aspect": "pf",
+  "pair": "обходи́ться",
+  "forms": [
+   "обойду́сь",
+   "обойдёшься",
+   "обойду́тся"
+  ],
+  "also": [
+   "обойдёмся"
+  ]
+ },
+ {
+  "id": "dovesti",
+  "ru": "довести́",
+  "uz": "yetkazib qo'ymoq",
+  "partOfSpeech": "verb",
+  "topic": "motion",
+  "level": 4,
+  "emoji": "🎯",
+  "exampleRu": "Он всегда́ дово́дит де́ло до конца́.",
+  "exampleUz": "U ishni doim oxiriga yetkazadi.",
+  "aspect": "pf",
+  "pair": "доводи́ть",
+  "forms": [
+   "доведу́",
+   "доведёшь",
+   "доведу́т"
+  ],
+  "also": [
+   "доводит"
+  ]
+ },
+ {
+  "id": "razoytisj",
+  "ru": "разойти́сь",
+  "uz": "tarqalmoq; ajrashmoq",
+  "partOfSpeech": "verb",
+  "topic": "motion",
+  "level": 4,
+  "emoji": "↔️",
+  "exampleRu": "Го́сти разошли́сь то́лько к полу́ночи.",
+  "exampleUz": "Mehmonlar faqat yarim tunda tarqalishdi.",
+  "aspect": "pf",
+  "pair": "расходи́ться",
+  "forms": [
+   "разойду́сь",
+   "разойдёшься",
+   "разойду́тся"
+  ],
+  "also": [
+   "разошлись"
+  ]
+ }
+]
