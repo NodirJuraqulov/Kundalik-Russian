@@ -7,7 +7,7 @@ import { blankTarget, checkTyped, containsTarget, expand, formatRu, genderVarian
 const word = (w: Partial<Word>): Word => ({
   id: 'x', ru: 'x', uz: 'x', partOfSpeech: 'noun', topic: 'home', level: 1, emoji: '🏠', exampleRu: '', exampleUz: '', ...w,
 })
-const kitchen = word({ ru: 'ку́хня', gender: 'f', cases: ['ку́хни', 'ку́хне', 'ку́хню', 'ку́хней', 'ку́хне'], place: 'на' })
+const kitchen = word({ ru: 'ку́хня', gender: 'f', cases: ['ку́хни', 'ку́хне', 'ку́хню', 'ку́хней', 'ку́хне'], place: 'на', use: 'place' })
 
 describe('ruscha normallashtirish', () => {
   it('urg‘u belgisi, katta harf va tinish belgisi hisobga olinmaydi', () => {

@@ -94,7 +94,7 @@ function TopicView({ topic }: { topic: TopicId }) {
             options={[
               { value: 'all', label: 'Hammasi' },
               { value: 'new', label: 'Yangi' },
-              { value: 'learning', label: 'O‘rganilmoqda' },
+              { value: 'learning', label: 'Jarayonda' },
               { value: 'mastered', label: 'Mustahkam' },
             ]}
           />

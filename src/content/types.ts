@@ -63,6 +63,8 @@ export interface Word {
   cases?: string[]
   /** Joy otlari: "qayerda" savoliga в yoki на bilan javob beradi. */
   place?: 'в' | 'на'
+  /** Studiyada qaysi bo'sh joyga mos: Дайте… (thing), У меня есть… (own), Я иду в… (place). none — taklif qilinmaydi. */
+  use?: 'thing' | 'own' | 'person' | 'place' | 'none'
   aspect?: Aspect
   /** Aspekt jufti (bir nechta bo'lsa "/" bilan). */
   pair?: string
@@ -98,8 +100,8 @@ export interface StudioSpec {
   template: string
   slot: SlotType
   alternatives: string[]
-  /** Faqat joy / shaxs / narsa otlari. */
-  only?: 'place' | 'person' | 'thing'
+  /** Ma'no bo'yicha: joy / shaxs / sotib olinadigan narsa / "menda bor" bo'ladigan narsa / har qanday aniq ot. */
+  only?: 'place' | 'person' | 'thing' | 'own' | 'any'
 }
 
 export interface Pattern {

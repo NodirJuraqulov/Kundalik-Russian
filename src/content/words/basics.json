@@ -663,7 +663,7 @@
   "topic": "basics",
   "level": 1,
   "emoji": "🧩",
-  "exampleRu": "Я оста́лся дома́, потому́ что боле́л.",
+  "exampleRu": "Я {оста́лся|оста́лась} дома́, потому́ что {боле́л|боле́ла}.",
   "exampleUz": "Uyda qoldim, chunki kasal edim."
  },
  {

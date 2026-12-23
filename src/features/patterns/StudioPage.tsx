@@ -3,7 +3,7 @@ import { useNavigate, useSearchParams } from 'react-router-dom'
 import { BookmarkPlus, CheckCircle2, CircleAlert, Mic, Shuffle } from 'lucide-react'
 import type { Pattern, Word } from '../../content/types'
 import { createRng, shuffle } from '../../core/rng'
-import { capitalize, fillTemplate, previewTemplate, slotLabel, slotMatches, usesPattern, wordCount } from '../../core/studio'
+import { capitalize, fillTemplate, previewTemplate, slotForm, slotLabel, slotMatches, usesPattern, wordCount } from '../../core/studio'
 import { normalize } from '../../core/text'
 import { XP } from '../../core/xp'
 import { useRu } from '../../hooks/useRu'
@@ -202,7 +202,7 @@ function Studio({ patterns }: { patterns: Pattern[] }) {
                     )}
                     title={w.uz}
                   >
-                    <span lang="ru"><Ru>{w.ru}</Ru></span> <span className="font-semibold text-ink-3">· {w.uz}</span>
+                    <span lang="ru"><Ru>{slotForm(template, w)}</Ru></span> <span className="font-semibold text-ink-3">· {w.uz}</span>
                   </button>
                 ))}
                 {candidates.length === 0 && <p className="text-sm text-ink-3">So‘z topilmadi.</p>}

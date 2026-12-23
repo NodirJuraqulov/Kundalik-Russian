@@ -131,7 +131,7 @@ function LessonRow({ state, active, onOpen }: { state: LessonState; active: bool
           <p className="text-xs font-bold text-ink-3">
             {lesson.n}-dars · {topic.emoji} {topic.title}
           </p>
-          <p className="truncate font-extrabold">{lesson.title}</p>
+          <p className="line-clamp-2 font-extrabold leading-snug">{lesson.title}</p>
         </div>
         {status === 'current' && <span className="shrink-0 rounded-full bg-brand px-2.5 py-1 text-xs font-extrabold text-on-brand">Navbatdagi</span>}
         <ChevronRight className="size-5 shrink-0 text-ink-3" aria-hidden />

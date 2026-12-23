@@ -35,6 +35,11 @@ export function fillTemplate(template: string, w: Word): string {
     })
 }
 
+/** So'z shu shablonda qaysi shaklda turadi: {x:pf} uchun есть → съесть. */
+export function slotForm(template: string, w: Word): string {
+  return fillTemplate(template.match(/\{x(?::\w+)?\}/)?.[0] ?? '{x}', w)
+}
+
 /** Tanlanmagan shablonning ko'rinishi: bo'sh joylar ___ bilan. */
 export function previewTemplate(template: string): string {
   return template
@@ -62,6 +67,9 @@ export function slotLabel(spec: StudioSpec, template: string): string {
   }
 }
 
+/** Ham joy, ham "menda bor" bo'ladigan otlar. */
+const PLACE_AND_OWN = new Set(['rabota', 'dacha', 'kvartira', 'balkon', 'vstrecha', 'kontsert', 'trenirovka', 'parkovka', 'komnata', 'dvor'])
+
 /** Studiyada tanlash mumkin bo'lgan so'zlar: slot turi, kelishik va aspektga mos. */
 export function slotMatches(spec: StudioSpec, w: Word): boolean {
   const all = [spec.template, ...spec.alternatives].join(' ')
@@ -74,12 +82,14 @@ export function slotMatches(spec: StudioSpec, w: Word): boolean {
     case 'noun':
       if (w.partOfSpeech !== 'noun' || !w.gender) return false
       if (/\{x:(gen|dat|acc|ins|pre)\}/.test(all) && !w.cases && !w.indeclinable) return false
-      if (spec.only === 'place') return !!w.place
-      if (spec.only === 'person') return !!w.animate
-      if (spec.only === 'thing') return !w.animate && !w.place
+      if (w.use === 'none') return false
+      if (spec.only === 'place') return !!w.place && (w.use === 'place' || PLACE_AND_OWN.has(w.id))
+      if (spec.only === 'person') return w.use === 'person'
+      if (spec.only === 'thing') return w.use === 'thing'
+      if (spec.only === 'own') return w.use === 'thing' || w.use === 'own' || w.use === 'person'
       return true
     case 'adjective':
-      return w.partOfSpeech === 'adjective' && !!w.adj
+      return w.partOfSpeech === 'adjective' && !!w.adj && w.use !== 'none'
     case 'none':
       return false
   }

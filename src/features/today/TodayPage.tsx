@@ -118,7 +118,7 @@ export default function TodayPage() {
             </span>
             <div className="min-w-0 flex-1">
               <p className="text-sm font-bold text-ink-3">Navbatdagi dars · {lesson.lesson.n}/100</p>
-              <p className="truncate font-display text-lg font-extrabold">{lesson.lesson.title}</p>
+              <p className="line-clamp-2 font-display text-lg font-extrabold leading-snug">{lesson.lesson.title}</p>
               <p className="truncate text-sm text-ink-2">{TOPICS[lesson.lesson.topic].title}</p>
             </div>
             <Button variant="soft" disabled={!!busy} onClick={() => void start('lesson', { lessonN: lesson.lesson.n })}>

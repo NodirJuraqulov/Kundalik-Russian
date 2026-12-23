@@ -6,13 +6,13 @@
     </linearGradient>
   </defs>
   <rect width="512" height="512" rx="116" fill="url(#g)"/>
-  <circle cx="372" cy="138" r="46" fill="#F28C28"/>
+  <circle cx="392" cy="118" r="44" fill="#F28C28"/>
   <g stroke="#F28C28" stroke-width="14" stroke-linecap="round">
-    <path d="M372 62v-18M372 232v-18M448 138h18M278 138h18M426 84l13-13M305 205l13-13M426 192l13 13"/>
+    <path d="M392 48v-10M462 118h10M442 68l8-8M442 168l8 8M342 68l-8-8"/>
   </g>
-  <path d="M120 176c0-30 24-54 54-54h132c30 0 54 24 54 54v108c0 30-24 54-54 54h-86l-62 52c-8 7-20 1-20-9v-43h-4c-30 0-54-24-54-54z" fill="#FFFFFF"/>
+  <path d="M144 126h176c30 0 54 24 54 54v112c0 30-24 54-54 54h-92l-66 54c-8 7-20 1-20-9v-45c-29-1-52-25-52-54V180c0-30 24-54 54-54z" fill="#FFFFFF"/>
   <g fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="26">
-    <path d="M176 292V172h34a34 34 0 0 1 0 68h-34" stroke="#166534"/>
-    <path d="M266 212l28 58M322 212l-38 84c-5 11-13 15-24 13" stroke="#F28C28"/>
+    <path d="M152 298V174h36a36 36 0 0 1 0 72h-36" stroke="#166534"/>
+    <path d="M260 214l30 62M320 214l-42 92c-5 11-14 15-26 12" stroke="#F28C28"/>
   </g>
 </svg>
