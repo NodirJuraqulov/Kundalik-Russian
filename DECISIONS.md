@@ -120,4 +120,9 @@ Foydalanuvchi “professional arxitektura” so‘ragani uchun qatlamlar qat’i
 - Vitest: 10 fayl, 88 test.
 - Playwright e2e: 8 ta asosiy oqim va 2 ta jonli sinxronlash testi.
 - Responsiv audit: 6 o‘lcham × 9 sahifa + sessiya + tungi rejim. Skrinshotlar ko‘zdan kechirilib tuzatildi: mavzu sahifasidagi filtr yorliqlari ustma-ust tushishi, dars nomlarining kesilishi, Studiyada so‘zning lug‘at shaklida ko‘rinishi, ikonadagi qiyshiq pufak.
-- Kontent ko‘rib chiqildi: urg‘u xatolari (`никому́`, `полчаса́`, `спало́сь`, `высыпа́юсь`), erkak shaklida qolib ketgan gaplar va studiyadagi bema’ni birikmalar tuzatildi.
+- Lighthouse (jonli sayt, mobil, sekinlashtirilgan tarmoq, 3 marta): Performance 93–95, Accessibility 100, Best Practices 100, SEO 100. Lokal `vite preview` fayllarni siqmaydi, shuning uchun u yerda Performance 84–89 chiqadi.
+- Jonli saytda e2e (sinxronlash va offline bilan): 10/10.
+- Kontent to‘liq o‘qib chiqildi: 1000 so‘z misoli, 75 andoza, 40 sahna. Tuzatilganlar:
+  - urg‘u: `до́ма` (uyda; `дома́` — uylar), `в сре́ду`, `здоро́вы`, `никому́`, `полчаса́`;
+  - “он” haqidagi gapda ayol shakli chiqishi, faqat erkak shaklida qolgan “я” gaplari;
+  - studiyadagi bema’ni birikmalar.

@@ -20,7 +20,7 @@
     "uz": "Hozir bandman."
    },
    {
-    "ru": "Я дома́, приезжа́й.",
+    "ru": "Я до́ма, приезжа́й.",
     "uz": "Uydaman, kelaver."
    },
    {
@@ -1309,7 +1309,7 @@
   "explanation": "O'tgan zamonda «edi» — был (erkak), была (ayol), было (o'rta), были (ko'plik). Urg'uga e'tibor bering: была́, lekin бы́ло, бы́ли.",
   "examples": [
    {
-    "ru": "Вчера́ я {был|была́} дома́.",
+    "ru": "Вчера́ я {был|была́} до́ма.",
     "uz": "Kecha uyda edim."
    },
    {
@@ -1335,13 +1335,13 @@
   ],
   "mistakes": [
    {
-    "wrong": "Я был дома́. (ayol kishi)",
-    "right": "Я была́ дома́.",
+    "wrong": "Я был до́ма. (ayol kishi)",
+    "right": "Я была́ до́ма.",
     "why": "Ayol kishi o'zi haqida «была» deydi."
    },
    {
-    "wrong": "Вчера́ я дома́.",
-    "right": "Вчера́ я {был|была́} дома́.",
+    "wrong": "Вчера́ я до́ма.",
+    "right": "Вчера́ я {был|была́} до́ма.",
     "why": "O'tgan zamonda был / была tushib qolmaydi."
    },
    {
@@ -2335,7 +2335,7 @@
     "uz": "Biz tez-tez mehmonga boramiz."
    },
    {
-    "ru": "Иногда́ я рабо́таю дома́.",
+    "ru": "Иногда́ я рабо́таю до́ма.",
     "uz": "Ba'zan uyda ishlayman."
    },
    {
@@ -2620,7 +2620,7 @@
     "uz": "Charchadim, chunki yomon uxladim."
    },
    {
-    "ru": "Он не звони́т, потому́ что {за́нят|занята́}.",
+    "ru": "Он не звони́т, потому́ что за́нят.",
     "uz": "U qo'ng'iroq qilmayapti, chunki band."
    }
   ],
@@ -2667,7 +2667,7 @@
   "explanation": "«Shuning uchun». Oldin sabab, keyin natija: «Был дождь, поэтому мы остались дома». «Потому что» ning teskarisi.",
   "examples": [
    {
-    "ru": "Был дождь, поэ́тому мы оста́лись дома́.",
+    "ru": "Был дождь, поэ́тому мы оста́лись до́ма.",
     "uz": "Yomg'ir yog'di, shuning uchun uyda qoldik."
    },
    {
@@ -2733,7 +2733,7 @@
   "explanation": "«Agar …, …». Ruschada kelasi ish haqida bo'lsa, ikkala qism ham kelasi zamonda: «Если будет дождь, мы останемся». «То» ni tashlab ketsa bo'ladi.",
   "examples": [
    {
-    "ru": "Е́сли бу́дет дождь, мы оста́немся дома́.",
+    "ru": "Е́сли бу́дет дождь, мы оста́немся до́ма.",
     "uz": "Yomg'ir yog'sa, uyda qolamiz."
    },
    {
@@ -2759,8 +2759,8 @@
   ],
   "mistakes": [
    {
-    "wrong": "Е́сли за́втра дождь есть, мы дома.",
-    "right": "Е́сли за́втра бу́дет дождь, мы бу́дем дома́.",
+    "wrong": "Е́сли за́втра дождь есть, мы до́ма.",
+    "right": "Е́сли за́втра бу́дет дождь, мы бу́дем до́ма.",
     "why": "Kelasi zamon ikkala qismda ham aytiladi."
    },
    {
@@ -2873,8 +2873,8 @@
     "uz": "Bu mening eng sevimli qo'shig'im."
    },
    {
-    "ru": "Где са́мый бли́зкий банкома́т?",
-    "uz": "Eng yaqin bankomat qayerda?"
+    "ru": "Где са́мый дешёвый магази́н?",
+    "uz": "Eng arzon do'kon qayerda?"
    },
    {
     "ru": "Э́то бы́ло са́мое тру́дное.",
@@ -3230,7 +3230,7 @@
     "uz": "Navbatsiz mumkin emas."
    },
    {
-    "ru": "Я не выхожу́ из дома́ без телефо́на.",
+    "ru": "Я не выхожу́ из до́ма без телефо́на.",
     "uz": "Uydan telefonsiz chiqmayman."
    }
   ],
@@ -3348,7 +3348,7 @@
     "uz": "Sovqotyapman, derazani yop."
    },
    {
-    "ru": "Мне ску́чно одному́ дома́.",
+    "ru": "Мне ску́чно {одному́|одно́й} до́ма.",
     "uz": "Uyda yolg'iz zerikyapman."
    },
    {
@@ -3550,7 +3550,7 @@
     "uz": "Senga qo'ng'iroq qilishni unutibman."
    },
    {
-    "ru": "Я {забы́л|забы́ла} телефо́н дома́.",
+    "ru": "Я {забы́л|забы́ла} телефо́н до́ма.",
     "uz": "Telefonimni uyda unutib qoldiribman."
    },
    {
@@ -4023,7 +4023,7 @@
     "uz": "U hali kelmadi."
    },
    {
-    "ru": "Ты уже́ дома́?",
+    "ru": "Ты уже́ до́ма?",
     "uz": "Uyga yetib keldingmi?"
    },
    {
@@ -4576,7 +4576,7 @@
   ],
   "mistakes": [
    {
-    "wrong": "По-моему́ ду́маю, э́то до́рого.",
+    "wrong": "По-мо́ему ду́маю, э́то до́рого.",
     "right": "По-мо́ему, э́то до́рого.",
     "why": "«По-моему» va «я думаю» — bittasi yetadi."
    },
@@ -4906,7 +4906,7 @@
    },
    {
     "ru": "Хотя́ нет, дава́й за́втра.",
-    "uz": "Aytganday, yo'q, ertaga bo'la qolsin."
+    "uz": "Yo'q, yaxshisi, ertaga bo'la qolsin."
    },
    {
     "ru": "Мы пошли́ пешко́м, хотя́ шёл дождь.",
@@ -5037,7 +5037,7 @@
     "uz": "Balki, ertaga uchrasharmiz?"
    },
    {
-    "ru": "Мо́жет, он про́сто {за́нят|занята́}.",
+    "ru": "Мо́жет, он про́сто за́нят.",
     "uz": "Balki, u shunchaki banddir."
    },
    {

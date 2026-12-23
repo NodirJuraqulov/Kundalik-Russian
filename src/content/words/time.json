@@ -29,7 +29,7 @@
   "topic": "time",
   "level": 1,
   "emoji": "📅",
-  "exampleRu": "Сего́дня я рабо́таю дома́.",
+  "exampleRu": "Сего́дня я рабо́таю до́ма.",
   "exampleUz": "Bugun uyda ishlayman.",
   "note": "«Сегодня» — «sevodnya» deb o'qiladi."
  },
@@ -291,13 +291,13 @@
   "topic": "time",
   "level": 1,
   "emoji": "3️⃣",
-  "exampleRu": "В среду́ магази́н закры́т.",
+  "exampleRu": "В сре́ду магази́н закры́т.",
   "exampleUz": "Chorshanba kuni do'kon yopiq.",
   "gender": "f",
   "cases": [
    "среды́",
    "среде́",
-   "среду́",
+   "сре́ду",
    "средо́й",
    "среде́"
   ],
@@ -371,7 +371,7 @@
   "topic": "time",
   "level": 1,
   "emoji": "7️⃣",
-  "exampleRu": "В воскресе́нье все дома́.",
+  "exampleRu": "В воскресе́нье все до́ма.",
   "exampleUz": "Yakshanba kuni hamma uyda.",
   "gender": "n",
   "cases": [

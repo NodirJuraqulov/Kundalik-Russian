@@ -292,7 +292,7 @@
   "topic": "health",
   "level": 2,
   "emoji": "🛌",
-  "exampleRu": "Больно́й ребёнок оста́лся дома́.",
+  "exampleRu": "Больно́й ребёнок оста́лся до́ма.",
   "exampleUz": "Kasal bola uyda qoldi.",
   "adj": [
    "больна́я",
@@ -309,7 +309,7 @@
   "topic": "health",
   "level": 1,
   "emoji": "💪",
-  "exampleRu": "Гла́вное, что́бы де́ти бы́ли здоровы́.",
+  "exampleRu": "Гла́вное, что́бы де́ти бы́ли здоро́вы.",
   "exampleUz": "Eng muhimi, bolalar sog' bo'lsin.",
   "adj": [
    "здоро́вая",
@@ -704,8 +704,8 @@
   "topic": "health",
   "level": 3,
   "emoji": "🧴",
-  "exampleRu": "Мазь на́до ма́зать два ра́за в день.",
-  "exampleUz": "Malhamni kuniga ikki marta surtish kerak.",
+  "exampleRu": "Э́ту мазь на́до наноси́ть два ра́за в день.",
+  "exampleUz": "Bu malhamni kuniga ikki marta surtish kerak.",
   "gender": "f",
   "cases": [
    "ма́зи",
